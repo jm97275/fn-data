@@ -1,18 +1,18 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "latest_sale": "2026-11-28",
   "windows": {
     "this_week": [
-      "2026-11-22",
-      "2026-11-28"
+      "2026-11-23",
+      "2026-11-29"
     ],
     "avg_4wk": [
-      "2026-11-01",
-      "2026-11-28"
+      "2026-11-02",
+      "2026-11-29"
     ],
     "year_ago": [
-      "2025-11-23",
-      "2025-11-29"
+      "2025-11-24",
+      "2025-11-30"
     ]
   },
   "method": "$/cwt, head-weighted across market sales in each window; Medium and Large 1 rows only (no fallback grades), captured since 2026-10-10T15:27:56Z. Regions: all_markets, then states.",
@@ -29,7 +29,7 @@
       "avg_4wk": {
         "steers_500_600": 432.6,
         "steers_600_700": 388.62,
-        "heifers_500_600": 377.58
+        "heifers_500_600": 377.57
       },
       "year_ago": {
         "steers_500_600": null,

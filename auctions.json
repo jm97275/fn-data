@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T22:59:12Z",
+  "fetched_at": "2026-11-29T01:38:18Z",
   "markets": [
     {
       "slug": "1979",
@@ -4940,89 +4940,83 @@
       "state": "KY",
       "lat": 37.0865,
       "lon": -84.6054,
-      "sale_date": "2026-11-21",
-      "receipts": 692,
+      "sale_date": "2026-11-28",
+      "receipts": 291,
       "feeder_steers": {
-        "5_6": {
-          "avg": 399.73,
-          "low": 372.0,
-          "high": 415.0,
-          "head": 19
-        },
         "7_8": {
-          "avg": 359.34,
-          "low": 311.0,
-          "high": 364.0,
-          "head": 154
-        },
-        "4_5": {
-          "avg": 413.83,
-          "low": 400.0,
-          "high": 440.0,
-          "head": 12
-        },
-        "6_7": {
-          "avg": 361.46,
-          "low": 330.0,
-          "high": 371.0,
-          "head": 7
-        },
-        "3_4": {
-          "avg": 463.53,
-          "low": 450.0,
-          "high": 500.0,
-          "head": 6
+          "avg": 360.75,
+          "low": 360.75,
+          "high": 360.75,
+          "head": 75
         },
         "8_9": {
-          "avg": 292.5,
-          "low": 285.0,
-          "high": 307.5,
-          "head": 3
+          "avg": 334.5,
+          "low": 334.5,
+          "high": 334.5,
+          "head": 65
+        },
+        "4_5": {
+          "avg": 430.0,
+          "low": 430.0,
+          "high": 430.0,
+          "head": 1
+        },
+        "5_6": {
+          "avg": 397.0,
+          "low": 397.0,
+          "high": 397.0,
+          "head": 1
+        },
+        "6_7": {
+          "avg": 350.0,
+          "low": 350.0,
+          "high": 350.0,
+          "head": 1
         }
       },
       "feeder_heifers": {
         "7_8": {
-          "avg": 268.57,
-          "low": 250.0,
-          "high": 285.0,
-          "head": 21
+          "avg": 325.0,
+          "low": 325.0,
+          "high": 325.0,
+          "head": 77
         },
         "5_6": {
-          "avg": 331.9,
-          "low": 305.0,
-          "high": 355.0,
-          "head": 52
-        },
-        "3_4": {
-          "avg": 395.72,
-          "low": 377.5,
-          "high": 425.0,
-          "head": 15
-        },
-        "4_5": {
-          "avg": 361.11,
-          "low": 340.0,
-          "high": 385.0,
-          "head": 30
-        },
-        "6_7": {
-          "avg": 296.56,
-          "low": 270.0,
-          "high": 317.5,
-          "head": 27
+          "avg": 340.05,
+          "low": 338.0,
+          "high": 342.0,
+          "head": 4
         },
         "8_9": {
-          "avg": 302.05,
-          "low": 240.0,
-          "high": 303.0,
-          "head": 66
+          "avg": 285.0,
+          "low": 285.0,
+          "high": 285.0,
+          "head": 4
+        },
+        "6_7": {
+          "avg": 316.28,
+          "low": 300.0,
+          "high": 320.0,
+          "head": 8
+        },
+        "4_5": {
+          "avg": 353.99,
+          "low": 343.0,
+          "high": 368.0,
+          "head": 8
+        },
+        "3_4": {
+          "avg": 390.24,
+          "low": 365.0,
+          "high": 400.0,
+          "head": 5
         }
       },
       "slaughter_cows": {
-        "avg": 118.78,
-        "head": 41
+        "avg": 118.72,
+        "head": 39
       },
-      "five_wt_steer_avg": 399.73,
+      "five_wt_steer_avg": 397.0,
       "grade_used": "medium and large 1-2",
       "grade_fallback": true
     },
@@ -5292,32 +5286,6 @@
       "five_wt_steer_avg": 358.86,
       "grade_used": "medium and large 1-2",
       "grade_fallback": true
-    },
-    {
-      "slug": "1810",
-      "name": "Eastern MO Commission Company",
-      "city": "Bowling Green",
-      "state": "MO",
-      "lat": 39.3448,
-      "lon": -91.2025,
-      "sale_date": "2026-11-20",
-      "receipts": 380,
-      "feeder_steers": {},
-      "feeder_heifers": {
-        "5_6": {
-          "avg": 368.94,
-          "low": 367.5,
-          "high": 370.0,
-          "head": 7
-        }
-      },
-      "slaughter_cows": {
-        "avg": 117.51,
-        "head": 143
-      },
-      "five_wt_steer_avg": null,
-      "grade_used": "Medium and Large 1",
-      "grade_fallback": false
     },
     {
       "slug": "1811",
@@ -13412,6 +13380,81 @@
       "five_wt_steer_avg": 390.0,
       "grade_used": "medium 1 / large 1",
       "grade_fallback": true
+    },
+    {
+      "slug": "1879",
+      "name": "Weston Livestock Marketing",
+      "city": "Weston",
+      "state": "WV",
+      "lat": 39.0388,
+      "lon": -80.4622,
+      "sale_date": "2026-11-21",
+      "receipts": 126,
+      "feeder_steers": {
+        "3_4": {
+          "avg": 375.24,
+          "low": 340.0,
+          "high": 410.0,
+          "head": 2
+        },
+        "4_5": {
+          "avg": 397.54,
+          "low": 380.0,
+          "high": 410.0,
+          "head": 4
+        },
+        "6_7": {
+          "avg": 375.0,
+          "low": 375.0,
+          "high": 375.0,
+          "head": 2
+        },
+        "5_6": {
+          "avg": 411.0,
+          "low": 411.0,
+          "high": 411.0,
+          "head": 4
+        }
+      },
+      "feeder_heifers": {
+        "4_5": {
+          "avg": 340.96,
+          "low": 320.0,
+          "high": 380.0,
+          "head": 6
+        },
+        "5_6": {
+          "avg": 323.44,
+          "low": 310.0,
+          "high": 345.0,
+          "head": 5
+        },
+        "6_7": {
+          "avg": 313.5,
+          "low": 301.0,
+          "high": 317.5,
+          "head": 6
+        },
+        "7_8": {
+          "avg": 267.5,
+          "low": 250.0,
+          "high": 285.0,
+          "head": 2
+        },
+        "8_9": {
+          "avg": 260.0,
+          "low": 260.0,
+          "high": 260.0,
+          "head": 2
+        }
+      },
+      "slaughter_cows": {
+        "avg": 101.13,
+        "head": 15
+      },
+      "five_wt_steer_avg": 411.0,
+      "grade_used": "Medium and Large 1",
+      "grade_fallback": false
     },
     {
       "slug": "2104",

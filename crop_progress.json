@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:34:59.133797",
+  "updated": "2026-11-29T01:13:55.186246",
   "year": 2026,
   "pasture": {
     "UT": {
@@ -436,31 +436,79 @@
     }
   },
   "crops": {
-    "NY": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 11,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
-      }
-    },
-    "UT": {
+    "LA": {
       "wheat": {
         "pct_planted": null,
         "pct_good_excellent": 0,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
+        "week_ending": "2026-06-07",
+        "condition_week": "2026-06-07"
       }
     },
-    "ID": {
+    "NM": {
       "wheat": {
         "pct_planted": null,
-        "pct_good_excellent": 6,
+        "pct_good_excellent": 12,
         "week_ending": "2026-11-22",
         "condition_week": "2026-11-22"
       }
     },
-    "MO": {
+    "ND": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 2,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
+    "SD": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 8,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
+    "CO": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 19,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
+    "DE": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 4,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
+    "AZ": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 37,
+        "week_ending": "2026-06-07",
+        "condition_week": "2026-06-07"
+      }
+    },
+    "MT": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 1,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
+    "KY": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 4,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
+    "TX": {
       "wheat": {
         "pct_planted": null,
         "pct_good_excellent": 14,
@@ -476,34 +524,18 @@
         "condition_week": "2026-11-22"
       }
     },
-    "IN": {
+    "NJ": {
       "wheat": {
         "pct_planted": null,
-        "pct_good_excellent": 11,
+        "pct_good_excellent": 2,
         "week_ending": "2026-11-22",
         "condition_week": "2026-11-22"
       }
     },
-    "NM": {
+    "OK": {
       "wheat": {
         "pct_planted": null,
-        "pct_good_excellent": 12,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
-      }
-    },
-    "NC": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 16,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
-      }
-    },
-    "IL": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 10,
+        "pct_good_excellent": 5,
         "week_ending": "2026-11-22",
         "condition_week": "2026-11-22"
       }
@@ -516,10 +548,114 @@
         "condition_week": "2026-11-22"
       }
     },
+    "OH": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 8,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
+    "WV": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 1,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
+    "WY": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 0,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
+    "VA": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 5,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
+    "MN": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 6,
+        "week_ending": "2026-08-23",
+        "condition_week": "2026-08-23"
+      }
+    },
+    "MD": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 3,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
+    "ID": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 6,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
+    "WA": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 6,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
+    "CA": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 5,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
+    "MO": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 14,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
+    "OR": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 14,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
     "KS": {
       "wheat": {
         "pct_planted": null,
         "pct_good_excellent": 14,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-22"
+      }
+    },
+    "GA": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 2,
+        "week_ending": "2026-05-31",
+        "condition_week": "2026-05-31"
+      }
+    },
+    "WI": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 19,
         "week_ending": "2026-11-22",
         "condition_week": "2026-11-22"
       }
@@ -532,47 +668,39 @@
         "condition_week": "2026-11-22"
       }
     },
-    "MD": {
+    "NC": {
       "wheat": {
         "pct_planted": null,
-        "pct_good_excellent": 3,
+        "pct_good_excellent": 16,
         "week_ending": "2026-11-22",
         "condition_week": "2026-11-22"
       }
     },
-    "LA": {
+    "IN": {
       "wheat": {
         "pct_planted": null,
-        "pct_good_excellent": 0,
-        "week_ending": "2026-06-07",
-        "condition_week": "2026-06-07"
-      }
-    },
-    "KY": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 4,
+        "pct_good_excellent": 11,
         "week_ending": "2026-11-22",
         "condition_week": "2026-11-22"
       }
     },
-    "DE": {
+    "MS": {
       "wheat": {
         "pct_planted": null,
-        "pct_good_excellent": 4,
+        "pct_good_excellent": 12,
+        "week_ending": "2026-06-14",
+        "condition_week": "2026-06-14"
+      }
+    },
+    "AL": {
+      "wheat": {
+        "pct_planted": null,
+        "pct_good_excellent": 22,
         "week_ending": "2026-11-22",
         "condition_week": "2026-11-22"
       }
     },
-    "OH": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 8,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
-      }
-    },
-    "WY": {
+    "UT": {
       "wheat": {
         "pct_planted": null,
         "pct_good_excellent": 0,
@@ -588,66 +716,10 @@
         "condition_week": "2026-11-22"
       }
     },
-    "WA": {
+    "IL": {
       "wheat": {
         "pct_planted": null,
-        "pct_good_excellent": 6,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
-      }
-    },
-    "GA": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 2,
-        "week_ending": "2026-05-31",
-        "condition_week": "2026-05-31"
-      }
-    },
-    "WV": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 1,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
-      }
-    },
-    "CA": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 5,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
-      }
-    },
-    "WI": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 19,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
-      }
-    },
-    "MI": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 4,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
-      }
-    },
-    "SD": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 8,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
-      }
-    },
-    "TX": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 14,
+        "pct_good_excellent": 10,
         "week_ending": "2026-11-22",
         "condition_week": "2026-11-22"
       }
@@ -660,90 +732,18 @@
         "condition_week": "2026-06-14"
       }
     },
-    "VA": {
+    "MI": {
       "wheat": {
         "pct_planted": null,
-        "pct_good_excellent": 5,
+        "pct_good_excellent": 4,
         "week_ending": "2026-11-22",
         "condition_week": "2026-11-22"
       }
     },
-    "AL": {
+    "NY": {
       "wheat": {
         "pct_planted": null,
-        "pct_good_excellent": 22,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
-      }
-    },
-    "OK": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 5,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
-      }
-    },
-    "MT": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 1,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
-      }
-    },
-    "MN": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 6,
-        "week_ending": "2026-08-23",
-        "condition_week": "2026-08-23"
-      }
-    },
-    "ND": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 2,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
-      }
-    },
-    "NJ": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 2,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
-      }
-    },
-    "CO": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 19,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-22"
-      }
-    },
-    "AZ": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 37,
-        "week_ending": "2026-06-07",
-        "condition_week": "2026-06-07"
-      }
-    },
-    "MS": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 12,
-        "week_ending": "2026-06-14",
-        "condition_week": "2026-06-14"
-      }
-    },
-    "OR": {
-      "wheat": {
-        "pct_planted": null,
-        "pct_good_excellent": 14,
+        "pct_good_excellent": 11,
         "week_ending": "2026-11-22",
         "condition_week": "2026-11-22"
       }
