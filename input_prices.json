@@ -1,13 +1,13 @@
 {
-  "last_fetched": "2026-11-27T00:00:59.054028",
+  "last_fetched": "2026-12-01T06:06:10.728087",
   "state": "OR",
   "input_prices": {
     "hay_alfalfa": {
       "name": "Alfalfa Hay",
-      "latest": 195.0,
-      "month": "2026-09",
-      "year_ago": 190.0,
-      "pct_change": 2.6,
+      "latest": 200.0,
+      "month": "2026-10",
+      "year_ago": 185.0,
+      "pct_change": 8.1,
       "state": "OR",
       "archetypes": [
         "cattle",
@@ -15,10 +15,6 @@
         "mixed"
       ],
       "history": [
-        {
-          "month": "2024-10",
-          "value": 215.0
-        },
         {
           "month": "2024-11",
           "value": 215.0
@@ -110,25 +106,25 @@
         {
           "month": "2026-09",
           "value": 195.0
+        },
+        {
+          "month": "2026-10",
+          "value": 200.0
         }
       ]
     },
     "hay_other": {
       "name": "Other Hay",
-      "latest": 210.0,
-      "month": "2026-09",
+      "latest": 205.0,
+      "month": "2026-10",
       "year_ago": 210.0,
-      "pct_change": 0.0,
+      "pct_change": -2.4,
       "state": "OR",
       "archetypes": [
         "cattle",
         "mixed"
       ],
       "history": [
-        {
-          "month": "2024-10",
-          "value": 215.0
-        },
         {
           "month": "2024-11",
           "value": 215.0
@@ -220,6 +216,10 @@
         {
           "month": "2026-09",
           "value": 210.0
+        },
+        {
+          "month": "2026-10",
+          "value": 205.0
         }
       ]
     }

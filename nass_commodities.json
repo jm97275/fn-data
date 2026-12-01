@@ -1,13 +1,13 @@
 {
-  "generated": "2026-11-27T02:44:49.608620",
+  "generated": "2026-12-01T06:17:23.853754",
   "commodities": {
     "peanuts": {
       "name": "Peanuts",
       "unit": "$/lb",
       "fmt": "lb",
       "latest": 0.226,
-      "latest_date": "2026-09-15",
-      "avg5": 0.2556,
+      "latest_date": "2026-10-15",
+      "avg5": 0.2551,
       "change": 0,
       "archetypes": [
         "grain"
@@ -288,6 +288,10 @@
         {
           "date": "2026-09-15",
           "price": 0.226
+        },
+        {
+          "date": "2026-10-15",
+          "price": 0.226
         }
       ]
     },
@@ -295,9 +299,9 @@
       "name": "Barley",
       "unit": "$/bu",
       "fmt": "bu",
-      "latest": 5.58,
-      "latest_date": "2026-09-15",
-      "avg5": 6.4097,
+      "latest": 5.3,
+      "latest_date": "2026-10-15",
+      "avg5": 6.3908,
       "change": 0,
       "archetypes": [
         "grain"
@@ -578,6 +582,10 @@
         {
           "date": "2026-09-15",
           "price": 5.58
+        },
+        {
+          "date": "2026-10-15",
+          "price": 5.3
         }
       ]
     },
@@ -585,9 +593,9 @@
       "name": "Sunflowers",
       "unit": "$/cwt",
       "fmt": "cwt",
-      "latest": 29.1,
-      "latest_date": "2026-09-15",
-      "avg5": 26.4569,
+      "latest": 25.5,
+      "latest_date": "2026-10-15",
+      "avg5": 26.4407,
       "change": 0,
       "archetypes": [
         "grain"
@@ -868,6 +876,10 @@
         {
           "date": "2026-09-15",
           "price": 29.1
+        },
+        {
+          "date": "2026-10-15",
+          "price": 25.5
         }
       ]
     },
@@ -875,9 +887,9 @@
       "name": "Canola",
       "unit": "$/cwt",
       "fmt": "cwt",
-      "latest": 23.2,
-      "latest_date": "2026-09-15",
-      "avg5": 26.131,
+      "latest": 24.0,
+      "latest_date": "2026-10-15",
+      "avg5": 26.0949,
       "change": 0,
       "archetypes": [
         "grain"
@@ -1158,6 +1170,10 @@
         {
           "date": "2026-09-15",
           "price": 23.2
+        },
+        {
+          "date": "2026-10-15",
+          "price": 24.0
         }
       ]
     },
@@ -1165,9 +1181,9 @@
       "name": "Sorghum",
       "unit": "$/cwt",
       "fmt": "cwt",
-      "latest": 8.09,
-      "latest_date": "2026-09-15",
-      "avg5": 9.1067,
+      "latest": 7.21,
+      "latest_date": "2026-10-15",
+      "avg5": 9.0746,
       "change": 0,
       "archetypes": [
         "grain"
@@ -1448,6 +1464,10 @@
         {
           "date": "2026-09-15",
           "price": 8.09
+        },
+        {
+          "date": "2026-10-15",
+          "price": 7.21
         }
       ]
     }
