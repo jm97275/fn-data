@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T17:45:57Z",
+  "fetched_at": "2026-12-03T20:32:17Z",
   "markets": [
     {
       "slug": "1979",
@@ -2929,6 +2929,32 @@
       },
       "slaughter_cows": null,
       "five_wt_steer_avg": 412.04,
+      "grade_used": "Medium and Large 1",
+      "grade_fallback": false
+    },
+    {
+      "slug": "1970",
+      "name": "Shipshewana Livestock Auction",
+      "city": "Shipshewana",
+      "state": "IN",
+      "lat": 41.6743,
+      "lon": -85.5765,
+      "sale_date": "2026-12-02",
+      "receipts": 845,
+      "feeder_steers": {
+        "4_5": {
+          "avg": 350.0,
+          "low": 350.0,
+          "high": 350.0,
+          "head": 4
+        }
+      },
+      "feeder_heifers": {},
+      "slaughter_cows": {
+        "avg": 109.17,
+        "head": 194
+      },
+      "five_wt_steer_avg": 350.0,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
