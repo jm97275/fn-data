@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T02:15:18Z",
+  "fetched_at": "2026-12-05T22:38:11Z",
   "markets": [
     {
       "slug": "1979",
@@ -712,6 +712,93 @@
         "head": 40
       },
       "five_wt_steer_avg": 420.72,
+      "grade_used": "Medium and Large 1",
+      "grade_fallback": false
+    },
+    {
+      "slug": "2059",
+      "name": "Ash Flat Livestock Auction",
+      "city": "Ash Flat",
+      "state": "AR",
+      "lat": 36.2366,
+      "lon": -91.6065,
+      "sale_date": "2026-12-04",
+      "receipts": 1136,
+      "feeder_steers": {
+        "5_6": {
+          "avg": 389.81,
+          "low": 340.0,
+          "high": 445.0,
+          "head": 28
+        },
+        "7_8": {
+          "avg": 337.0,
+          "low": 317.5,
+          "high": 353.0,
+          "head": 32
+        },
+        "8_9": {
+          "avg": 310.0,
+          "low": 300.0,
+          "high": 320.0,
+          "head": 2
+        },
+        "6_7": {
+          "avg": 362.33,
+          "low": 330.0,
+          "high": 383.0,
+          "head": 64
+        },
+        "4_5": {
+          "avg": 428.13,
+          "low": 400.0,
+          "high": 480.0,
+          "head": 23
+        },
+        "3_4": {
+          "avg": 460.94,
+          "low": 430.0,
+          "high": 520.0,
+          "head": 17
+        }
+      },
+      "feeder_heifers": {
+        "7_8": {
+          "avg": 307.62,
+          "low": 280.0,
+          "high": 324.0,
+          "head": 15
+        },
+        "4_5": {
+          "avg": 377.4,
+          "low": 350.0,
+          "high": 430.0,
+          "head": 17
+        },
+        "6_7": {
+          "avg": 326.84,
+          "low": 320.0,
+          "high": 330.0,
+          "head": 37
+        },
+        "5_6": {
+          "avg": 340.23,
+          "low": 310.0,
+          "high": 350.0,
+          "head": 58
+        },
+        "3_4": {
+          "avg": 443.33,
+          "low": 360.0,
+          "high": 470.0,
+          "head": 9
+        }
+      },
+      "slaughter_cows": {
+        "avg": 104.4,
+        "head": 31
+      },
+      "five_wt_steer_avg": 389.81,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -10027,6 +10114,87 @@
       "grade_fallback": false
     },
     {
+      "slug": "1783",
+      "name": "Cattlemen's Livestock Auction",
+      "city": "Belen",
+      "state": "NM",
+      "lat": 34.7666,
+      "lon": -106.8085,
+      "sale_date": "2026-12-04",
+      "receipts": 558,
+      "feeder_steers": {
+        "7_8": {
+          "avg": 321.61,
+          "low": 297.5,
+          "high": 355.0,
+          "head": 11
+        },
+        "4_5": {
+          "avg": 448.94,
+          "low": 425.0,
+          "high": 475.0,
+          "head": 22
+        },
+        "5_6": {
+          "avg": 404.51,
+          "low": 365.0,
+          "high": 420.0,
+          "head": 36
+        },
+        "8_9": {
+          "avg": 270.0,
+          "low": 270.0,
+          "high": 270.0,
+          "head": 1
+        },
+        "3_4": {
+          "avg": 463.88,
+          "low": 445.0,
+          "high": 475.0,
+          "head": 9
+        },
+        "6_7": {
+          "avg": 361.78,
+          "low": 317.0,
+          "high": 392.0,
+          "head": 46
+        }
+      },
+      "feeder_heifers": {
+        "3_4": {
+          "avg": 427.2,
+          "low": 415.0,
+          "high": 450.0,
+          "head": 17
+        },
+        "4_5": {
+          "avg": 370.6,
+          "low": 350.0,
+          "high": 395.0,
+          "head": 6
+        },
+        "5_6": {
+          "avg": 348.35,
+          "low": 335.0,
+          "high": 365.0,
+          "head": 19
+        },
+        "6_7": {
+          "avg": 313.75,
+          "low": 310.0,
+          "high": 320.0,
+          "head": 4
+        }
+      },
+      "slaughter_cows": {
+        "avg": 140.5,
+        "head": 113
+      },
+      "five_wt_steer_avg": 404.51,
+      "grade_used": "Medium and Large 1",
+      "grade_fallback": false
+    },
+    {
       "slug": "1781",
       "name": "Clovis Livestock Auction",
       "city": "Clovis",
@@ -11355,86 +11523,80 @@
       "state": "SD",
       "lat": 45.4647,
       "lon": -98.4681,
-      "sale_date": "2026-12-02",
-      "receipts": 4142,
+      "sale_date": "2026-12-05",
+      "receipts": 2895,
       "feeder_steers": {
-        "4_5": {
-          "avg": 482.81,
-          "low": 440.0,
-          "high": 527.5,
-          "head": 84
-        },
         "6_7": {
-          "avg": 405.98,
-          "low": 367.0,
-          "high": 432.0,
-          "head": 170
-        },
-        "3_4": {
-          "avg": 562.06,
-          "low": 561.0,
-          "high": 570.0,
-          "head": 32
-        },
-        "5_6": {
-          "avg": 468.93,
-          "low": 432.0,
-          "high": 502.0,
-          "head": 345
+          "avg": 400.57,
+          "low": 355.0,
+          "high": 439.0,
+          "head": 488
         },
         "8_9": {
-          "avg": 347.3,
-          "low": 346.0,
-          "high": 352.5,
-          "head": 160
+          "avg": 355.5,
+          "low": 339.5,
+          "high": 362.0,
+          "head": 169
         },
         "7_8": {
-          "avg": 352.77,
-          "low": 336.0,
-          "high": 368.0,
-          "head": 41
+          "avg": 371.06,
+          "low": 339.0,
+          "high": 387.0,
+          "head": 326
+        },
+        "3_4": {
+          "avg": 586.15,
+          "low": 585.0,
+          "high": 587.0,
+          "head": 26
+        },
+        "5_6": {
+          "avg": 442.31,
+          "low": 397.5,
+          "high": 506.0,
+          "head": 368
+        },
+        "4_5": {
+          "avg": 519.21,
+          "low": 485.0,
+          "high": 527.5,
+          "head": 178
         }
       },
       "feeder_heifers": {
+        "6_7": {
+          "avg": 360.02,
+          "low": 322.0,
+          "high": 397.0,
+          "head": 277
+        },
         "4_5": {
-          "avg": 434.22,
-          "low": 400.0,
-          "high": 482.5,
-          "head": 89
+          "avg": 447.32,
+          "low": 383.0,
+          "high": 482.0,
+          "head": 160
         },
         "5_6": {
-          "avg": 404.86,
-          "low": 375.0,
-          "high": 412.0,
-          "head": 206
-        },
-        "6_7": {
-          "avg": 354.04,
-          "low": 322.5,
-          "high": 386.0,
-          "head": 94
-        },
-        "7_8": {
-          "avg": 319.09,
-          "low": 296.0,
-          "high": 325.0,
-          "head": 80
-        },
-        "8_9": {
-          "avg": 297.46,
-          "low": 293.5,
-          "high": 308.0,
-          "head": 346
+          "avg": 395.39,
+          "low": 354.0,
+          "high": 430.0,
+          "head": 270
         },
         "3_4": {
-          "avg": 453.99,
-          "low": 450.0,
-          "high": 457.5,
-          "head": 32
+          "avg": 512.5,
+          "low": 512.5,
+          "high": 512.5,
+          "head": 25
+        },
+        "7_8": {
+          "avg": 323.66,
+          "low": 309.0,
+          "high": 339.0,
+          "head": 212
         }
       },
       "slaughter_cows": null,
-      "five_wt_steer_avg": 468.93,
+      "five_wt_steer_avg": 442.31,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -11760,6 +11922,87 @@
       "grade_fallback": true
     },
     {
+      "slug": "2061",
+      "name": "Crossville Stockyard",
+      "city": "Crossville",
+      "state": "TN",
+      "lat": 35.9534,
+      "lon": -85.0302,
+      "sale_date": "2026-12-05",
+      "receipts": 158,
+      "feeder_steers": {
+        "5_6": {
+          "avg": 344.21,
+          "low": 313.0,
+          "high": 372.0,
+          "head": 15
+        },
+        "3_4": {
+          "avg": 475.0,
+          "low": 475.0,
+          "high": 475.0,
+          "head": 2
+        },
+        "4_5": {
+          "avg": 444.03,
+          "low": 415.0,
+          "high": 480.0,
+          "head": 10
+        },
+        "6_7": {
+          "avg": 319.37,
+          "low": 305.0,
+          "high": 324.0,
+          "head": 4
+        },
+        "7_8": {
+          "avg": 307.5,
+          "low": 300.0,
+          "high": 315.0,
+          "head": 2
+        }
+      },
+      "feeder_heifers": {
+        "3_4": {
+          "avg": 362.0,
+          "low": 362.0,
+          "high": 362.0,
+          "head": 1
+        },
+        "6_7": {
+          "avg": 302.96,
+          "low": 284.0,
+          "high": 329.0,
+          "head": 8
+        },
+        "4_5": {
+          "avg": 340.13,
+          "low": 304.0,
+          "high": 362.0,
+          "head": 10
+        },
+        "7_8": {
+          "avg": 277.1,
+          "low": 250.0,
+          "high": 288.0,
+          "head": 5
+        },
+        "5_6": {
+          "avg": 317.9,
+          "low": 309.0,
+          "high": 339.0,
+          "head": 15
+        }
+      },
+      "slaughter_cows": {
+        "avg": 120.57,
+        "head": 31
+      },
+      "five_wt_steer_avg": 344.21,
+      "grade_used": "Medium and Large 1",
+      "grade_fallback": false
+    },
+    {
       "slug": "2064",
       "name": "Dickson Regional Livestock Center",
       "city": "Dickson",
@@ -11936,6 +12179,81 @@
         "head": 53
       },
       "five_wt_steer_avg": 362.5,
+      "grade_used": "Medium and Large 1",
+      "grade_fallback": false
+    },
+    {
+      "slug": "2070",
+      "name": "Volunteer Stockyards",
+      "city": "Greeneville",
+      "state": "TN",
+      "lat": 36.168,
+      "lon": -82.8197,
+      "sale_date": "2026-12-05",
+      "receipts": 253,
+      "feeder_steers": {
+        "4_5": {
+          "avg": 365.0,
+          "low": 355.0,
+          "high": 380.0,
+          "head": 5
+        },
+        "6_7": {
+          "avg": 336.32,
+          "low": 310.0,
+          "high": 342.0,
+          "head": 6
+        },
+        "3_4": {
+          "avg": 435.0,
+          "low": 430.0,
+          "high": 465.0,
+          "head": 7
+        },
+        "5_6": {
+          "avg": 341.99,
+          "low": 325.0,
+          "high": 360.0,
+          "head": 11
+        },
+        "7_8": {
+          "avg": 302.5,
+          "low": 300.0,
+          "high": 310.0,
+          "head": 8
+        }
+      },
+      "feeder_heifers": {
+        "4_5": {
+          "avg": 329.78,
+          "low": 310.0,
+          "high": 375.0,
+          "head": 16
+        },
+        "3_4": {
+          "avg": 350.28,
+          "low": 290.0,
+          "high": 400.0,
+          "head": 9
+        },
+        "6_7": {
+          "avg": 288.74,
+          "low": 270.0,
+          "high": 310.0,
+          "head": 4
+        },
+        "5_6": {
+          "avg": 299.07,
+          "low": 285.0,
+          "high": 330.0,
+          "head": 10
+        }
+      },
+      "slaughter_cows": {
+        "avg": 116.41,
+        "head": 9
+      },
+      "five_wt_steer_avg": 341.99,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -13798,6 +14116,38 @@
       "five_wt_steer_avg": 390.0,
       "grade_used": "medium 1 / large 1",
       "grade_fallback": true
+    },
+    {
+      "slug": "1876",
+      "name": "Preston Farmers Market",
+      "city": "Terra Alta",
+      "state": "WV",
+      "lat": 39.4443,
+      "lon": -79.5436,
+      "sale_date": "2026-12-04",
+      "receipts": 0,
+      "feeder_steers": {},
+      "feeder_heifers": {
+        "4_5": {
+          "avg": 343.33,
+          "low": 335.0,
+          "high": 360.0,
+          "head": 3
+        },
+        "5_6": {
+          "avg": 310.0,
+          "low": 310.0,
+          "high": 310.0,
+          "head": 1
+        }
+      },
+      "slaughter_cows": {
+        "avg": 123.87,
+        "head": 7
+      },
+      "five_wt_steer_avg": null,
+      "grade_used": "Medium and Large 1",
+      "grade_fallback": false
     },
     {
       "slug": "2104",
