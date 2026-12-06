@@ -1,187 +1,7 @@
 {
-  "updated": "2026-12-05T22:28:26.357719",
+  "updated": "2026-12-06T01:20:03.361901",
   "year": 2026,
   "pasture": {
-    "PA": {
-      "pct_good_excellent": 81,
-      "pct_good": 68,
-      "pct_excellent": 13,
-      "pct_fair": 17,
-      "pct_poor": 2,
-      "pct_very_poor": 0,
-      "week_ending": "2026-10-25"
-    },
-    "GA": {
-      "pct_good_excellent": 21,
-      "pct_good": 19,
-      "pct_excellent": 2,
-      "pct_fair": 40,
-      "pct_poor": 24,
-      "pct_very_poor": 15,
-      "week_ending": "2026-11-29"
-    },
-    "WV": {
-      "pct_good_excellent": 40,
-      "pct_good": 36,
-      "pct_excellent": 4,
-      "pct_fair": 35,
-      "pct_poor": 22,
-      "pct_very_poor": 3,
-      "week_ending": "2026-11-08"
-    },
-    "AL": {
-      "pct_good_excellent": 41,
-      "pct_good": 38,
-      "pct_excellent": 3,
-      "pct_fair": 36,
-      "pct_poor": 18,
-      "pct_very_poor": 5,
-      "week_ending": "2026-11-29"
-    },
-    "TN": {
-      "pct_good_excellent": 19,
-      "pct_good": 17,
-      "pct_excellent": 2,
-      "pct_fair": 32,
-      "pct_poor": 25,
-      "pct_very_poor": 24,
-      "week_ending": "2026-11-29"
-    },
-    "MS": {
-      "pct_good_excellent": 17,
-      "pct_good": 16,
-      "pct_excellent": 1,
-      "pct_fair": 30,
-      "pct_poor": 27,
-      "pct_very_poor": 26,
-      "week_ending": "2026-10-25"
-    },
-    "NY": {
-      "pct_good_excellent": 74,
-      "pct_good": 69,
-      "pct_excellent": 5,
-      "pct_fair": 21,
-      "pct_poor": 5,
-      "pct_very_poor": 0,
-      "week_ending": "2026-10-25"
-    },
-    "OK": {
-      "pct_good_excellent": 22,
-      "pct_good": 19,
-      "pct_excellent": 3,
-      "pct_fair": 40,
-      "pct_poor": 26,
-      "pct_very_poor": 12,
-      "week_ending": "2026-11-29"
-    },
-    "NC": {
-      "pct_good_excellent": 36,
-      "pct_good": 35,
-      "pct_excellent": 1,
-      "pct_fair": 53,
-      "pct_poor": 10,
-      "pct_very_poor": 1,
-      "week_ending": "2026-10-25"
-    },
-    "AZ": {
-      "pct_good_excellent": 42,
-      "pct_good": 36,
-      "pct_excellent": 6,
-      "pct_fair": 24,
-      "pct_poor": 18,
-      "pct_very_poor": 16,
-      "week_ending": "2026-11-29"
-    },
-    "KY": {
-      "pct_good_excellent": 35,
-      "pct_good": 32,
-      "pct_excellent": 3,
-      "pct_fair": 28,
-      "pct_poor": 22,
-      "pct_very_poor": 15,
-      "week_ending": "2026-11-29"
-    },
-    "NM": {
-      "pct_good_excellent": 15,
-      "pct_good": 2,
-      "pct_excellent": 13,
-      "pct_fair": 33,
-      "pct_poor": 35,
-      "pct_very_poor": 17,
-      "week_ending": "2026-10-25"
-    },
-    "WA": {
-      "pct_good_excellent": 50,
-      "pct_good": 50,
-      "pct_excellent": 0,
-      "pct_fair": 23,
-      "pct_poor": 16,
-      "pct_very_poor": 11,
-      "week_ending": "2026-11-29"
-    },
-    "MI": {
-      "pct_good_excellent": 32,
-      "pct_good": 29,
-      "pct_excellent": 3,
-      "pct_fair": 47,
-      "pct_poor": 18,
-      "pct_very_poor": 3,
-      "week_ending": "2026-11-29"
-    },
-    "SC": {
-      "pct_good_excellent": 8,
-      "pct_good": 7,
-      "pct_excellent": 1,
-      "pct_fair": 28,
-      "pct_poor": 39,
-      "pct_very_poor": 25,
-      "week_ending": "2026-11-29"
-    },
-    "MA": {
-      "pct_good_excellent": 40,
-      "pct_good": 40,
-      "pct_excellent": 0,
-      "pct_fair": 45,
-      "pct_poor": 10,
-      "pct_very_poor": 5,
-      "week_ending": "2026-11-29"
-    },
-    "ID": {
-      "pct_good_excellent": 31,
-      "pct_good": 24,
-      "pct_excellent": 7,
-      "pct_fair": 42,
-      "pct_poor": 17,
-      "pct_very_poor": 10,
-      "week_ending": "2026-11-29"
-    },
-    "MD": {
-      "pct_good_excellent": 75,
-      "pct_good": 69,
-      "pct_excellent": 6,
-      "pct_fair": 18,
-      "pct_poor": 5,
-      "pct_very_poor": 2,
-      "week_ending": "2026-11-29"
-    },
-    "RI": {
-      "pct_good_excellent": 35,
-      "pct_good": 35,
-      "pct_excellent": 0,
-      "pct_fair": 40,
-      "pct_poor": 15,
-      "pct_very_poor": 10,
-      "week_ending": "2026-11-29"
-    },
-    "ND": {
-      "pct_good_excellent": 27,
-      "pct_good": 26,
-      "pct_excellent": 1,
-      "pct_fair": 33,
-      "pct_poor": 23,
-      "pct_very_poor": 17,
-      "week_ending": "2026-11-29"
-    },
     "KS": {
       "pct_good_excellent": 38,
       "pct_good": 35,
@@ -189,231 +9,6 @@
       "pct_fair": 39,
       "pct_poor": 14,
       "pct_very_poor": 9,
-      "week_ending": "2026-11-29"
-    },
-    "FL": {
-      "pct_good_excellent": 36,
-      "pct_good": 36,
-      "pct_excellent": 0,
-      "pct_fair": 33,
-      "pct_poor": 30,
-      "pct_very_poor": 1,
-      "week_ending": "2026-10-25"
-    },
-    "NE": {
-      "pct_good_excellent": 30,
-      "pct_good": 23,
-      "pct_excellent": 7,
-      "pct_fair": 22,
-      "pct_poor": 21,
-      "pct_very_poor": 27,
-      "week_ending": "2026-11-29"
-    },
-    "MO": {
-      "pct_good_excellent": 28,
-      "pct_good": 26,
-      "pct_excellent": 2,
-      "pct_fair": 33,
-      "pct_poor": 28,
-      "pct_very_poor": 11,
-      "week_ending": "2026-10-25"
-    },
-    "VA": {
-      "pct_good_excellent": 24,
-      "pct_good": 22,
-      "pct_excellent": 2,
-      "pct_fair": 34,
-      "pct_poor": 29,
-      "pct_very_poor": 13,
-      "week_ending": "2026-11-29"
-    },
-    "NJ": {
-      "pct_good_excellent": 78,
-      "pct_good": 73,
-      "pct_excellent": 5,
-      "pct_fair": 20,
-      "pct_poor": 1,
-      "pct_very_poor": 1,
-      "week_ending": "2026-10-25"
-    },
-    "CT": {
-      "pct_good_excellent": 40,
-      "pct_good": 40,
-      "pct_excellent": 0,
-      "pct_fair": 42,
-      "pct_poor": 11,
-      "pct_very_poor": 7,
-      "week_ending": "2026-11-29"
-    },
-    "TX": {
-      "pct_good_excellent": 20,
-      "pct_good": 18,
-      "pct_excellent": 2,
-      "pct_fair": 35,
-      "pct_poor": 28,
-      "pct_very_poor": 17,
-      "week_ending": "2026-10-25"
-    },
-    "MT": {
-      "pct_good_excellent": 15,
-      "pct_good": 15,
-      "pct_excellent": 0,
-      "pct_fair": 30,
-      "pct_poor": 27,
-      "pct_very_poor": 28,
-      "week_ending": "2026-11-29"
-    },
-    "OH": {
-      "pct_good_excellent": 75,
-      "pct_good": 75,
-      "pct_excellent": 0,
-      "pct_fair": 22,
-      "pct_poor": 3,
-      "pct_very_poor": 0,
-      "week_ending": "2026-11-29"
-    },
-    "IN": {
-      "pct_good_excellent": 52,
-      "pct_good": 48,
-      "pct_excellent": 4,
-      "pct_fair": 34,
-      "pct_poor": 10,
-      "pct_very_poor": 4,
-      "week_ending": "2026-10-25"
-    },
-    "UT": {
-      "pct_good_excellent": 57,
-      "pct_good": 52,
-      "pct_excellent": 5,
-      "pct_fair": 25,
-      "pct_poor": 17,
-      "pct_very_poor": 1,
-      "week_ending": "2026-11-29"
-    },
-    "CA": {
-      "pct_good_excellent": 70,
-      "pct_good": 60,
-      "pct_excellent": 10,
-      "pct_fair": 5,
-      "pct_poor": 25,
-      "pct_very_poor": 0,
-      "week_ending": "2026-11-29"
-    },
-    "DE": {
-      "pct_good_excellent": 13,
-      "pct_good": 13,
-      "pct_excellent": 0,
-      "pct_fair": 46,
-      "pct_poor": 36,
-      "pct_very_poor": 5,
-      "week_ending": "2026-11-29"
-    },
-    "NV": {
-      "pct_good_excellent": 25,
-      "pct_good": 20,
-      "pct_excellent": 5,
-      "pct_fair": 45,
-      "pct_poor": 30,
-      "pct_very_poor": 0,
-      "week_ending": "2026-11-29"
-    },
-    "LA": {
-      "pct_good_excellent": 26,
-      "pct_good": 26,
-      "pct_excellent": 0,
-      "pct_fair": 36,
-      "pct_poor": 22,
-      "pct_very_poor": 16,
-      "week_ending": "2026-10-25"
-    },
-    "AR": {
-      "pct_good_excellent": 3,
-      "pct_good": 3,
-      "pct_excellent": 0,
-      "pct_fair": 19,
-      "pct_poor": 26,
-      "pct_very_poor": 52,
-      "week_ending": "2026-11-29"
-    },
-    "WY": {
-      "pct_good_excellent": 1,
-      "pct_good": 1,
-      "pct_excellent": 0,
-      "pct_fair": 21,
-      "pct_poor": 24,
-      "pct_very_poor": 54,
-      "week_ending": "2026-11-29"
-    },
-    "MN": {
-      "pct_good_excellent": 30,
-      "pct_good": 26,
-      "pct_excellent": 4,
-      "pct_fair": 38,
-      "pct_poor": 20,
-      "pct_very_poor": 12,
-      "week_ending": "2026-10-25"
-    },
-    "NH": {
-      "pct_good_excellent": 30,
-      "pct_good": 30,
-      "pct_excellent": 0,
-      "pct_fair": 55,
-      "pct_poor": 14,
-      "pct_very_poor": 1,
-      "week_ending": "2026-11-29"
-    },
-    "VT": {
-      "pct_good_excellent": 20,
-      "pct_good": 20,
-      "pct_excellent": 0,
-      "pct_fair": 20,
-      "pct_poor": 50,
-      "pct_very_poor": 10,
-      "week_ending": "2026-11-29"
-    },
-    "WI": {
-      "pct_good_excellent": 40,
-      "pct_good": 34,
-      "pct_excellent": 6,
-      "pct_fair": 36,
-      "pct_poor": 16,
-      "pct_very_poor": 8,
-      "week_ending": "2026-10-25"
-    },
-    "IL": {
-      "pct_good_excellent": 33,
-      "pct_good": 28,
-      "pct_excellent": 5,
-      "pct_fair": 33,
-      "pct_poor": 22,
-      "pct_very_poor": 12,
-      "week_ending": "2026-10-25"
-    },
-    "OR": {
-      "pct_good_excellent": 26,
-      "pct_good": 25,
-      "pct_excellent": 1,
-      "pct_fair": 37,
-      "pct_poor": 27,
-      "pct_very_poor": 10,
-      "week_ending": "2026-11-29"
-    },
-    "SD": {
-      "pct_good_excellent": 16,
-      "pct_good": 15,
-      "pct_excellent": 1,
-      "pct_fair": 31,
-      "pct_poor": 31,
-      "pct_very_poor": 22,
-      "week_ending": "2026-10-25"
-    },
-    "CO": {
-      "pct_good_excellent": 18,
-      "pct_good": 15,
-      "pct_excellent": 3,
-      "pct_fair": 37,
-      "pct_poor": 35,
-      "pct_very_poor": 10,
       "week_ending": "2026-11-29"
     },
     "ME": {
@@ -425,6 +20,15 @@
       "pct_very_poor": 9,
       "week_ending": "2026-11-29"
     },
+    "MT": {
+      "pct_good_excellent": 15,
+      "pct_good": 15,
+      "pct_excellent": 0,
+      "pct_fair": 30,
+      "pct_poor": 27,
+      "pct_very_poor": 28,
+      "week_ending": "2026-11-29"
+    },
     "IA": {
       "pct_good_excellent": 69,
       "pct_good": 59,
@@ -433,71 +37,543 @@
       "pct_poor": 5,
       "pct_very_poor": 1,
       "week_ending": "2026-10-25"
+    },
+    "IN": {
+      "pct_good_excellent": 52,
+      "pct_good": 48,
+      "pct_excellent": 4,
+      "pct_fair": 34,
+      "pct_poor": 10,
+      "pct_very_poor": 4,
+      "week_ending": "2026-10-25"
+    },
+    "WY": {
+      "pct_good_excellent": 1,
+      "pct_good": 1,
+      "pct_excellent": 0,
+      "pct_fair": 21,
+      "pct_poor": 24,
+      "pct_very_poor": 54,
+      "week_ending": "2026-11-29"
+    },
+    "OK": {
+      "pct_good_excellent": 22,
+      "pct_good": 19,
+      "pct_excellent": 3,
+      "pct_fair": 40,
+      "pct_poor": 26,
+      "pct_very_poor": 12,
+      "week_ending": "2026-11-29"
+    },
+    "MI": {
+      "pct_good_excellent": 32,
+      "pct_good": 29,
+      "pct_excellent": 3,
+      "pct_fair": 47,
+      "pct_poor": 18,
+      "pct_very_poor": 3,
+      "week_ending": "2026-11-29"
+    },
+    "AL": {
+      "pct_good_excellent": 41,
+      "pct_good": 38,
+      "pct_excellent": 3,
+      "pct_fair": 36,
+      "pct_poor": 18,
+      "pct_very_poor": 5,
+      "week_ending": "2026-11-29"
+    },
+    "SC": {
+      "pct_good_excellent": 8,
+      "pct_good": 7,
+      "pct_excellent": 1,
+      "pct_fair": 28,
+      "pct_poor": 39,
+      "pct_very_poor": 25,
+      "week_ending": "2026-11-29"
+    },
+    "MN": {
+      "pct_good_excellent": 30,
+      "pct_good": 26,
+      "pct_excellent": 4,
+      "pct_fair": 38,
+      "pct_poor": 20,
+      "pct_very_poor": 12,
+      "week_ending": "2026-10-25"
+    },
+    "ND": {
+      "pct_good_excellent": 27,
+      "pct_good": 26,
+      "pct_excellent": 1,
+      "pct_fair": 33,
+      "pct_poor": 23,
+      "pct_very_poor": 17,
+      "week_ending": "2026-11-29"
+    },
+    "MO": {
+      "pct_good_excellent": 28,
+      "pct_good": 26,
+      "pct_excellent": 2,
+      "pct_fair": 33,
+      "pct_poor": 28,
+      "pct_very_poor": 11,
+      "week_ending": "2026-10-25"
+    },
+    "NJ": {
+      "pct_good_excellent": 78,
+      "pct_good": 73,
+      "pct_excellent": 5,
+      "pct_fair": 20,
+      "pct_poor": 1,
+      "pct_very_poor": 1,
+      "week_ending": "2026-10-25"
+    },
+    "VT": {
+      "pct_good_excellent": 20,
+      "pct_good": 20,
+      "pct_excellent": 0,
+      "pct_fair": 20,
+      "pct_poor": 50,
+      "pct_very_poor": 10,
+      "week_ending": "2026-11-29"
+    },
+    "VA": {
+      "pct_good_excellent": 24,
+      "pct_good": 22,
+      "pct_excellent": 2,
+      "pct_fair": 34,
+      "pct_poor": 29,
+      "pct_very_poor": 13,
+      "week_ending": "2026-11-29"
+    },
+    "CO": {
+      "pct_good_excellent": 18,
+      "pct_good": 15,
+      "pct_excellent": 3,
+      "pct_fair": 37,
+      "pct_poor": 35,
+      "pct_very_poor": 10,
+      "week_ending": "2026-11-29"
+    },
+    "CT": {
+      "pct_good_excellent": 40,
+      "pct_good": 40,
+      "pct_excellent": 0,
+      "pct_fair": 42,
+      "pct_poor": 11,
+      "pct_very_poor": 7,
+      "week_ending": "2026-11-29"
+    },
+    "NM": {
+      "pct_good_excellent": 15,
+      "pct_good": 2,
+      "pct_excellent": 13,
+      "pct_fair": 33,
+      "pct_poor": 35,
+      "pct_very_poor": 17,
+      "week_ending": "2026-10-25"
+    },
+    "KY": {
+      "pct_good_excellent": 35,
+      "pct_good": 32,
+      "pct_excellent": 3,
+      "pct_fair": 28,
+      "pct_poor": 22,
+      "pct_very_poor": 15,
+      "week_ending": "2026-11-29"
+    },
+    "IL": {
+      "pct_good_excellent": 33,
+      "pct_good": 28,
+      "pct_excellent": 5,
+      "pct_fair": 33,
+      "pct_poor": 22,
+      "pct_very_poor": 12,
+      "week_ending": "2026-10-25"
+    },
+    "MA": {
+      "pct_good_excellent": 40,
+      "pct_good": 40,
+      "pct_excellent": 0,
+      "pct_fair": 45,
+      "pct_poor": 10,
+      "pct_very_poor": 5,
+      "week_ending": "2026-11-29"
+    },
+    "TX": {
+      "pct_good_excellent": 20,
+      "pct_good": 18,
+      "pct_excellent": 2,
+      "pct_fair": 35,
+      "pct_poor": 28,
+      "pct_very_poor": 17,
+      "week_ending": "2026-10-25"
+    },
+    "LA": {
+      "pct_good_excellent": 26,
+      "pct_good": 26,
+      "pct_excellent": 0,
+      "pct_fair": 36,
+      "pct_poor": 22,
+      "pct_very_poor": 16,
+      "week_ending": "2026-10-25"
+    },
+    "WA": {
+      "pct_good_excellent": 50,
+      "pct_good": 50,
+      "pct_excellent": 0,
+      "pct_fair": 23,
+      "pct_poor": 16,
+      "pct_very_poor": 11,
+      "week_ending": "2026-11-29"
+    },
+    "DE": {
+      "pct_good_excellent": 13,
+      "pct_good": 13,
+      "pct_excellent": 0,
+      "pct_fair": 46,
+      "pct_poor": 36,
+      "pct_very_poor": 5,
+      "week_ending": "2026-11-29"
+    },
+    "NE": {
+      "pct_good_excellent": 30,
+      "pct_good": 23,
+      "pct_excellent": 7,
+      "pct_fair": 22,
+      "pct_poor": 21,
+      "pct_very_poor": 27,
+      "week_ending": "2026-11-29"
+    },
+    "WI": {
+      "pct_good_excellent": 40,
+      "pct_good": 34,
+      "pct_excellent": 6,
+      "pct_fair": 36,
+      "pct_poor": 16,
+      "pct_very_poor": 8,
+      "week_ending": "2026-10-25"
+    },
+    "NH": {
+      "pct_good_excellent": 30,
+      "pct_good": 30,
+      "pct_excellent": 0,
+      "pct_fair": 55,
+      "pct_poor": 14,
+      "pct_very_poor": 1,
+      "week_ending": "2026-11-29"
+    },
+    "GA": {
+      "pct_good_excellent": 21,
+      "pct_good": 19,
+      "pct_excellent": 2,
+      "pct_fair": 40,
+      "pct_poor": 24,
+      "pct_very_poor": 15,
+      "week_ending": "2026-11-29"
+    },
+    "MD": {
+      "pct_good_excellent": 75,
+      "pct_good": 69,
+      "pct_excellent": 6,
+      "pct_fair": 18,
+      "pct_poor": 5,
+      "pct_very_poor": 2,
+      "week_ending": "2026-11-29"
+    },
+    "NC": {
+      "pct_good_excellent": 36,
+      "pct_good": 35,
+      "pct_excellent": 1,
+      "pct_fair": 53,
+      "pct_poor": 10,
+      "pct_very_poor": 1,
+      "week_ending": "2026-10-25"
+    },
+    "RI": {
+      "pct_good_excellent": 35,
+      "pct_good": 35,
+      "pct_excellent": 0,
+      "pct_fair": 40,
+      "pct_poor": 15,
+      "pct_very_poor": 10,
+      "week_ending": "2026-11-29"
+    },
+    "WV": {
+      "pct_good_excellent": 40,
+      "pct_good": 36,
+      "pct_excellent": 4,
+      "pct_fair": 35,
+      "pct_poor": 22,
+      "pct_very_poor": 3,
+      "week_ending": "2026-11-08"
+    },
+    "PA": {
+      "pct_good_excellent": 81,
+      "pct_good": 68,
+      "pct_excellent": 13,
+      "pct_fair": 17,
+      "pct_poor": 2,
+      "pct_very_poor": 0,
+      "week_ending": "2026-10-25"
+    },
+    "ID": {
+      "pct_good_excellent": 31,
+      "pct_good": 24,
+      "pct_excellent": 7,
+      "pct_fair": 42,
+      "pct_poor": 17,
+      "pct_very_poor": 10,
+      "week_ending": "2026-11-29"
+    },
+    "AZ": {
+      "pct_good_excellent": 42,
+      "pct_good": 36,
+      "pct_excellent": 6,
+      "pct_fair": 24,
+      "pct_poor": 18,
+      "pct_very_poor": 16,
+      "week_ending": "2026-11-29"
+    },
+    "CA": {
+      "pct_good_excellent": 70,
+      "pct_good": 60,
+      "pct_excellent": 10,
+      "pct_fair": 5,
+      "pct_poor": 25,
+      "pct_very_poor": 0,
+      "week_ending": "2026-11-29"
+    },
+    "OH": {
+      "pct_good_excellent": 75,
+      "pct_good": 75,
+      "pct_excellent": 0,
+      "pct_fair": 22,
+      "pct_poor": 3,
+      "pct_very_poor": 0,
+      "week_ending": "2026-11-29"
+    },
+    "NY": {
+      "pct_good_excellent": 74,
+      "pct_good": 69,
+      "pct_excellent": 5,
+      "pct_fair": 21,
+      "pct_poor": 5,
+      "pct_very_poor": 0,
+      "week_ending": "2026-10-25"
+    },
+    "SD": {
+      "pct_good_excellent": 16,
+      "pct_good": 15,
+      "pct_excellent": 1,
+      "pct_fair": 31,
+      "pct_poor": 31,
+      "pct_very_poor": 22,
+      "week_ending": "2026-10-25"
+    },
+    "FL": {
+      "pct_good_excellent": 36,
+      "pct_good": 36,
+      "pct_excellent": 0,
+      "pct_fair": 33,
+      "pct_poor": 30,
+      "pct_very_poor": 1,
+      "week_ending": "2026-10-25"
+    },
+    "MS": {
+      "pct_good_excellent": 17,
+      "pct_good": 16,
+      "pct_excellent": 1,
+      "pct_fair": 30,
+      "pct_poor": 27,
+      "pct_very_poor": 26,
+      "week_ending": "2026-10-25"
+    },
+    "NV": {
+      "pct_good_excellent": 25,
+      "pct_good": 20,
+      "pct_excellent": 5,
+      "pct_fair": 45,
+      "pct_poor": 30,
+      "pct_very_poor": 0,
+      "week_ending": "2026-11-29"
+    },
+    "OR": {
+      "pct_good_excellent": 26,
+      "pct_good": 25,
+      "pct_excellent": 1,
+      "pct_fair": 37,
+      "pct_poor": 27,
+      "pct_very_poor": 10,
+      "week_ending": "2026-11-29"
+    },
+    "UT": {
+      "pct_good_excellent": 57,
+      "pct_good": 52,
+      "pct_excellent": 5,
+      "pct_fair": 25,
+      "pct_poor": 17,
+      "pct_very_poor": 1,
+      "week_ending": "2026-11-29"
+    },
+    "AR": {
+      "pct_good_excellent": 3,
+      "pct_good": 3,
+      "pct_excellent": 0,
+      "pct_fair": 19,
+      "pct_poor": 26,
+      "pct_very_poor": 52,
+      "week_ending": "2026-11-29"
+    },
+    "TN": {
+      "pct_good_excellent": 19,
+      "pct_good": 17,
+      "pct_excellent": 2,
+      "pct_fair": 32,
+      "pct_poor": 25,
+      "pct_very_poor": 24,
+      "week_ending": "2026-11-29"
     }
   },
   "crops": {
-    "PA": {
+    "KS": {
       "corn": {
-        "pct_planted": 99,
-        "pct_good_excellent": 86,
-        "week_ending": "2026-06-21",
+        "pct_planted": 98,
+        "pct_good_excellent": 40,
+        "week_ending": "2026-06-14",
         "condition_week": "2026-10-25"
       },
       "soybeans": {
-        "pct_planted": 99,
-        "pct_good_excellent": 90,
-        "week_ending": "2026-07-12",
-        "condition_week": "2026-11-22"
+        "pct_planted": 97,
+        "pct_good_excellent": 32,
+        "week_ending": "2026-07-05",
+        "condition_week": "2026-10-25"
       },
       "wheat": {
-        "pct_planted": 87,
-        "pct_good_excellent": 87,
+        "pct_planted": 97,
+        "pct_good_excellent": 65,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-29"
+      },
+      "cotton": {
+        "pct_planted": 99,
+        "pct_good_excellent": 17,
+        "week_ending": "2026-06-28",
+        "condition_week": "2026-11-15"
+      }
+    },
+    "ME": {
+      "corn": {
+        "pct_planted": 89,
+        "pct_good_excellent": 67,
+        "week_ending": "2026-06-21",
+        "condition_week": "2026-10-25"
+      }
+    },
+    "MT": {
+      "corn": {
+        "pct_planted": 95,
+        "pct_good_excellent": 60,
+        "week_ending": "2026-06-21",
+        "condition_week": "2026-11-01"
+      },
+      "wheat": {
+        "pct_planted": 100,
+        "pct_good_excellent": 57,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "IA": {
+      "corn": {
+        "pct_planted": 98,
+        "pct_good_excellent": 73,
+        "week_ending": "2026-06-07",
+        "condition_week": "2026-10-25"
+      },
+      "soybeans": {
+        "pct_planted": 98,
+        "pct_good_excellent": 69,
+        "week_ending": "2026-06-14",
+        "condition_week": "2026-10-11"
+      }
+    },
+    "IN": {
+      "corn": {
+        "pct_planted": 100,
+        "pct_good_excellent": 64,
+        "week_ending": "2026-06-28",
+        "condition_week": "2026-10-25"
+      },
+      "soybeans": {
+        "pct_planted": 100,
+        "pct_good_excellent": 65,
+        "week_ending": "2026-06-28",
+        "condition_week": "2026-10-18"
+      },
+      "wheat": {
+        "pct_planted": 97,
+        "pct_good_excellent": 66,
         "week_ending": "2026-11-29",
         "condition_week": "2026-11-29"
       }
     },
-    "GA": {
+    "WY": {
       "corn": {
         "pct_planted": 95,
-        "pct_good_excellent": 60,
-        "week_ending": "2026-05-10",
-        "condition_week": "2026-08-23"
-      },
-      "soybeans": {
-        "pct_planted": 96,
-        "pct_good_excellent": 52,
-        "week_ending": "2026-06-21",
-        "condition_week": "2026-10-18"
+        "pct_good_excellent": 45,
+        "week_ending": "2026-06-07",
+        "condition_week": "2026-11-15"
       },
       "wheat": {
-        "pct_planted": 69,
-        "pct_good_excellent": 30,
-        "week_ending": "2026-11-29",
-        "condition_week": "2026-05-31"
-      },
-      "cotton": {
-        "pct_planted": 100,
-        "pct_good_excellent": 54,
-        "week_ending": "2026-06-28",
-        "condition_week": "2026-11-01"
+        "pct_planted": 95,
+        "pct_good_excellent": 4,
+        "week_ending": "2026-10-11",
+        "condition_week": "2026-11-29"
       }
     },
-    "WV": {
+    "OK": {
       "corn": {
+        "pct_planted": 97,
+        "pct_good_excellent": 42,
+        "week_ending": "2026-06-14",
+        "condition_week": "2026-09-13"
+      },
+      "soybeans": {
+        "pct_planted": 97,
+        "pct_good_excellent": 21,
+        "week_ending": "2026-07-19",
+        "condition_week": "2026-11-08"
+      },
+      "wheat": {
+        "pct_planted": 87,
+        "pct_good_excellent": 47,
+        "week_ending": "2026-11-29",
+        "condition_week": "2026-11-29"
+      },
+      "cotton": {
         "pct_planted": 99,
-        "pct_good_excellent": 61,
+        "pct_good_excellent": 6,
+        "week_ending": "2026-07-05",
+        "condition_week": "2026-11-08"
+      }
+    },
+    "MI": {
+      "corn": {
+        "pct_planted": 100,
+        "pct_good_excellent": 52,
         "week_ending": "2026-06-21",
         "condition_week": "2026-11-08"
       },
       "soybeans": {
-        "pct_planted": 95,
-        "pct_good_excellent": 71,
-        "week_ending": "2026-06-28",
-        "condition_week": "2026-11-08"
+        "pct_planted": 100,
+        "pct_good_excellent": 51,
+        "week_ending": "2026-06-21",
+        "condition_week": "2026-11-01"
       },
       "wheat": {
-        "pct_planted": 96,
-        "pct_good_excellent": 54,
+        "pct_planted": 100,
+        "pct_good_excellent": 77,
         "week_ending": "2026-11-22",
         "condition_week": "2026-11-29"
       }
@@ -528,190 +604,6 @@
         "condition_week": "2026-11-15"
       }
     },
-    "TN": {
-      "corn": {
-        "pct_planted": 98,
-        "pct_good_excellent": 81,
-        "week_ending": "2026-06-07",
-        "condition_week": "2026-10-25"
-      },
-      "soybeans": {
-        "pct_planted": 96,
-        "pct_good_excellent": 71,
-        "week_ending": "2026-06-21",
-        "condition_week": "2026-10-11"
-      },
-      "wheat": {
-        "pct_planted": 95,
-        "pct_good_excellent": 53,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-29"
-      },
-      "cotton": {
-        "pct_planted": 99,
-        "pct_good_excellent": 57,
-        "week_ending": "2026-06-28",
-        "condition_week": "2026-10-25"
-      }
-    },
-    "MS": {
-      "corn": {
-        "pct_planted": 100,
-        "pct_good_excellent": 73,
-        "week_ending": "2026-05-17",
-        "condition_week": "2026-08-23"
-      },
-      "soybeans": {
-        "pct_planted": 100,
-        "pct_good_excellent": 69,
-        "week_ending": "2026-06-21",
-        "condition_week": "2026-10-11"
-      },
-      "wheat": {
-        "pct_planted": 90,
-        "pct_good_excellent": 47,
-        "week_ending": "2026-11-29",
-        "condition_week": "2026-06-14"
-      },
-      "cotton": {
-        "pct_planted": 100,
-        "pct_good_excellent": 40,
-        "week_ending": "2026-06-28",
-        "condition_week": "2026-10-25"
-      }
-    },
-    "NY": {
-      "corn": {
-        "pct_planted": 94,
-        "pct_good_excellent": 89,
-        "week_ending": "2026-07-05",
-        "condition_week": "2026-10-25"
-      },
-      "soybeans": {
-        "pct_planted": 96,
-        "pct_good_excellent": 41,
-        "week_ending": "2026-07-12",
-        "condition_week": "2026-11-22"
-      },
-      "wheat": {
-        "pct_planted": 82,
-        "pct_good_excellent": 57,
-        "week_ending": "2026-11-29",
-        "condition_week": "2026-11-29"
-      }
-    },
-    "OK": {
-      "corn": {
-        "pct_planted": 97,
-        "pct_good_excellent": 42,
-        "week_ending": "2026-06-14",
-        "condition_week": "2026-09-13"
-      },
-      "soybeans": {
-        "pct_planted": 97,
-        "pct_good_excellent": 21,
-        "week_ending": "2026-07-19",
-        "condition_week": "2026-11-08"
-      },
-      "wheat": {
-        "pct_planted": 87,
-        "pct_good_excellent": 47,
-        "week_ending": "2026-11-29",
-        "condition_week": "2026-11-29"
-      },
-      "cotton": {
-        "pct_planted": 99,
-        "pct_good_excellent": 6,
-        "week_ending": "2026-07-05",
-        "condition_week": "2026-11-08"
-      }
-    },
-    "NC": {
-      "corn": {
-        "pct_planted": 100,
-        "pct_good_excellent": 14,
-        "week_ending": "2026-06-07",
-        "condition_week": "2026-10-25"
-      },
-      "soybeans": {
-        "pct_planted": 95,
-        "pct_good_excellent": 64,
-        "week_ending": "2026-06-21",
-        "condition_week": "2026-11-01"
-      },
-      "wheat": {
-        "pct_planted": 93,
-        "pct_good_excellent": 74,
-        "week_ending": "2026-11-29",
-        "condition_week": "2026-11-29"
-      },
-      "cotton": {
-        "pct_planted": 98,
-        "pct_good_excellent": 72,
-        "week_ending": "2026-06-28",
-        "condition_week": "2026-10-25"
-      }
-    },
-    "KY": {
-      "corn": {
-        "pct_planted": 100,
-        "pct_good_excellent": 79,
-        "week_ending": "2026-06-07",
-        "condition_week": "2026-10-25"
-      },
-      "soybeans": {
-        "pct_planted": 95,
-        "pct_good_excellent": 65,
-        "week_ending": "2026-06-21",
-        "condition_week": "2026-10-18"
-      },
-      "wheat": {
-        "pct_planted": 96,
-        "pct_good_excellent": 67,
-        "week_ending": "2026-11-29",
-        "condition_week": "2026-11-29"
-      }
-    },
-    "NM": {
-      "corn": {
-        "pct_planted": 99,
-        "pct_good_excellent": 24,
-        "week_ending": "2026-06-21",
-        "condition_week": "2026-11-15"
-      },
-      "wheat": {
-        "pct_planted": 82,
-        "pct_good_excellent": 88,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-29"
-      },
-      "cotton": {
-        "pct_planted": 97,
-        "pct_good_excellent": 1,
-        "week_ending": "2026-06-07",
-        "condition_week": "2026-11-29"
-      }
-    },
-    "MI": {
-      "corn": {
-        "pct_planted": 100,
-        "pct_good_excellent": 52,
-        "week_ending": "2026-06-21",
-        "condition_week": "2026-11-08"
-      },
-      "soybeans": {
-        "pct_planted": 100,
-        "pct_good_excellent": 51,
-        "week_ending": "2026-06-21",
-        "condition_week": "2026-11-01"
-      },
-      "wheat": {
-        "pct_planted": 100,
-        "pct_good_excellent": 77,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-29"
-      }
-    },
     "SC": {
       "corn": {
         "pct_planted": 98,
@@ -738,40 +630,24 @@
         "condition_week": "2026-11-08"
       }
     },
-    "MA": {
-      "corn": {
-        "pct_planted": 95,
-        "pct_good_excellent": 95,
-        "week_ending": "2026-06-21",
-        "condition_week": "2026-10-11"
-      }
-    },
-    "MD": {
+    "MN": {
       "corn": {
         "pct_planted": 99,
-        "pct_good_excellent": 56,
-        "week_ending": "2026-05-24",
-        "condition_week": "2026-10-04"
+        "pct_good_excellent": 64,
+        "week_ending": "2026-06-07",
+        "condition_week": "2026-10-25"
       },
       "soybeans": {
-        "pct_planted": 95,
-        "pct_good_excellent": 73,
+        "pct_planted": 99,
+        "pct_good_excellent": 61,
         "week_ending": "2026-06-14",
-        "condition_week": "2026-11-01"
+        "condition_week": "2026-10-11"
       },
       "wheat": {
-        "pct_planted": 97,
-        "pct_good_excellent": 57,
-        "week_ending": "2026-11-15",
-        "condition_week": "2026-11-29"
-      }
-    },
-    "RI": {
-      "corn": {
-        "pct_planted": 100,
-        "pct_good_excellent": 100,
-        "week_ending": "2026-06-21",
-        "condition_week": "2026-10-11"
+        "pct_planted": 99,
+        "pct_good_excellent": 91,
+        "week_ending": "2026-06-07",
+        "condition_week": "2026-08-23"
       }
     },
     "ND": {
@@ -790,52 +666,6 @@
       "wheat": {
         "pct_planted": 100,
         "pct_good_excellent": 52,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-29"
-      }
-    },
-    "KS": {
-      "corn": {
-        "pct_planted": 98,
-        "pct_good_excellent": 40,
-        "week_ending": "2026-06-14",
-        "condition_week": "2026-10-25"
-      },
-      "soybeans": {
-        "pct_planted": 97,
-        "pct_good_excellent": 32,
-        "week_ending": "2026-07-05",
-        "condition_week": "2026-10-25"
-      },
-      "wheat": {
-        "pct_planted": 97,
-        "pct_good_excellent": 65,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-29"
-      },
-      "cotton": {
-        "pct_planted": 99,
-        "pct_good_excellent": 17,
-        "week_ending": "2026-06-28",
-        "condition_week": "2026-11-15"
-      }
-    },
-    "NE": {
-      "corn": {
-        "pct_planted": 100,
-        "pct_good_excellent": 41,
-        "week_ending": "2026-06-14",
-        "condition_week": "2026-10-25"
-      },
-      "soybeans": {
-        "pct_planted": 98,
-        "pct_good_excellent": 53,
-        "week_ending": "2026-06-14",
-        "condition_week": "2026-10-18"
-      },
-      "wheat": {
-        "pct_planted": 100,
-        "pct_good_excellent": 63,
         "week_ending": "2026-11-22",
         "condition_week": "2026-11-29"
       }
@@ -866,6 +696,34 @@
         "condition_week": "2026-10-25"
       }
     },
+    "NJ": {
+      "corn": {
+        "pct_planted": 95,
+        "pct_good_excellent": 91,
+        "week_ending": "2026-06-07",
+        "condition_week": "2026-10-25"
+      },
+      "soybeans": {
+        "pct_planted": 95,
+        "pct_good_excellent": 92,
+        "week_ending": "2026-06-28",
+        "condition_week": "2026-11-22"
+      },
+      "wheat": {
+        "pct_planted": 95,
+        "pct_good_excellent": 94,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "VT": {
+      "corn": {
+        "pct_planted": 100,
+        "pct_good_excellent": 79,
+        "week_ending": "2026-06-21",
+        "condition_week": "2026-10-11"
+      }
+    },
     "VA": {
       "corn": {
         "pct_planted": 96,
@@ -892,27 +750,89 @@
         "condition_week": "2026-11-01"
       }
     },
-    "NJ": {
+    "CO": {
       "corn": {
-        "pct_planted": 95,
-        "pct_good_excellent": 91,
+        "pct_planted": 98,
+        "pct_good_excellent": 27,
         "week_ending": "2026-06-07",
         "condition_week": "2026-10-25"
       },
-      "soybeans": {
-        "pct_planted": 95,
-        "pct_good_excellent": 92,
-        "week_ending": "2026-06-28",
-        "condition_week": "2026-11-22"
-      },
       "wheat": {
-        "pct_planted": 95,
-        "pct_good_excellent": 94,
+        "pct_planted": 100,
+        "pct_good_excellent": 44,
         "week_ending": "2026-11-22",
         "condition_week": "2026-11-29"
       }
     },
     "CT": {
+      "corn": {
+        "pct_planted": 95,
+        "pct_good_excellent": 95,
+        "week_ending": "2026-06-21",
+        "condition_week": "2026-10-11"
+      }
+    },
+    "NM": {
+      "corn": {
+        "pct_planted": 99,
+        "pct_good_excellent": 24,
+        "week_ending": "2026-06-21",
+        "condition_week": "2026-11-15"
+      },
+      "wheat": {
+        "pct_planted": 82,
+        "pct_good_excellent": 88,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-29"
+      },
+      "cotton": {
+        "pct_planted": 97,
+        "pct_good_excellent": 1,
+        "week_ending": "2026-06-07",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "KY": {
+      "corn": {
+        "pct_planted": 100,
+        "pct_good_excellent": 79,
+        "week_ending": "2026-06-07",
+        "condition_week": "2026-10-25"
+      },
+      "soybeans": {
+        "pct_planted": 95,
+        "pct_good_excellent": 65,
+        "week_ending": "2026-06-21",
+        "condition_week": "2026-10-18"
+      },
+      "wheat": {
+        "pct_planted": 96,
+        "pct_good_excellent": 67,
+        "week_ending": "2026-11-29",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "IL": {
+      "corn": {
+        "pct_planted": 96,
+        "pct_good_excellent": 60,
+        "week_ending": "2026-06-07",
+        "condition_week": "2026-10-25"
+      },
+      "soybeans": {
+        "pct_planted": 95,
+        "pct_good_excellent": 62,
+        "week_ending": "2026-06-14",
+        "condition_week": "2026-10-18"
+      },
+      "wheat": {
+        "pct_planted": 100,
+        "pct_good_excellent": 69,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "MA": {
       "corn": {
         "pct_planted": 95,
         "pct_good_excellent": 95,
@@ -946,94 +866,6 @@
         "condition_week": "2026-10-25"
       }
     },
-    "MT": {
-      "corn": {
-        "pct_planted": 95,
-        "pct_good_excellent": 60,
-        "week_ending": "2026-06-21",
-        "condition_week": "2026-11-01"
-      },
-      "wheat": {
-        "pct_planted": 100,
-        "pct_good_excellent": 57,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-29"
-      }
-    },
-    "OH": {
-      "corn": {
-        "pct_planted": 100,
-        "pct_good_excellent": 74,
-        "week_ending": "2026-06-28",
-        "condition_week": "2026-11-08"
-      },
-      "soybeans": {
-        "pct_planted": 100,
-        "pct_good_excellent": 77,
-        "week_ending": "2026-06-28",
-        "condition_week": "2026-11-01"
-      },
-      "wheat": {
-        "pct_planted": 99,
-        "pct_good_excellent": 74,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-29"
-      }
-    },
-    "IN": {
-      "corn": {
-        "pct_planted": 100,
-        "pct_good_excellent": 64,
-        "week_ending": "2026-06-28",
-        "condition_week": "2026-10-25"
-      },
-      "soybeans": {
-        "pct_planted": 100,
-        "pct_good_excellent": 65,
-        "week_ending": "2026-06-28",
-        "condition_week": "2026-10-18"
-      },
-      "wheat": {
-        "pct_planted": 97,
-        "pct_good_excellent": 66,
-        "week_ending": "2026-11-29",
-        "condition_week": "2026-11-29"
-      }
-    },
-    "UT": {
-      "corn": {
-        "pct_planted": 95,
-        "pct_good_excellent": 73,
-        "week_ending": "2026-06-28",
-        "condition_week": "2026-11-08"
-      },
-      "wheat": {
-        "pct_planted": 95,
-        "pct_good_excellent": 64,
-        "week_ending": "2026-11-01",
-        "condition_week": "2026-11-29"
-      }
-    },
-    "DE": {
-      "corn": {
-        "pct_planted": 96,
-        "pct_good_excellent": 54,
-        "week_ending": "2026-06-07",
-        "condition_week": "2026-10-18"
-      },
-      "soybeans": {
-        "pct_planted": 97,
-        "pct_good_excellent": 60,
-        "week_ending": "2026-07-05",
-        "condition_week": "2026-11-01"
-      },
-      "wheat": {
-        "pct_planted": 95,
-        "pct_good_excellent": 47,
-        "week_ending": "2026-11-29",
-        "condition_week": "2026-11-29"
-      }
-    },
     "LA": {
       "corn": {
         "pct_planted": 100,
@@ -1058,6 +890,294 @@
         "pct_good_excellent": 65,
         "week_ending": "2026-07-05",
         "condition_week": "2026-10-25"
+      }
+    },
+    "DE": {
+      "corn": {
+        "pct_planted": 96,
+        "pct_good_excellent": 54,
+        "week_ending": "2026-06-07",
+        "condition_week": "2026-10-18"
+      },
+      "soybeans": {
+        "pct_planted": 97,
+        "pct_good_excellent": 60,
+        "week_ending": "2026-07-05",
+        "condition_week": "2026-11-01"
+      },
+      "wheat": {
+        "pct_planted": 95,
+        "pct_good_excellent": 47,
+        "week_ending": "2026-11-29",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "NE": {
+      "corn": {
+        "pct_planted": 100,
+        "pct_good_excellent": 41,
+        "week_ending": "2026-06-14",
+        "condition_week": "2026-10-25"
+      },
+      "soybeans": {
+        "pct_planted": 98,
+        "pct_good_excellent": 53,
+        "week_ending": "2026-06-14",
+        "condition_week": "2026-10-18"
+      },
+      "wheat": {
+        "pct_planted": 100,
+        "pct_good_excellent": 63,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "WI": {
+      "corn": {
+        "pct_planted": 97,
+        "pct_good_excellent": 60,
+        "week_ending": "2026-06-07",
+        "condition_week": "2026-10-25"
+      },
+      "soybeans": {
+        "pct_planted": 98,
+        "pct_good_excellent": 55,
+        "week_ending": "2026-06-14",
+        "condition_week": "2026-10-11"
+      },
+      "wheat": {
+        "pct_planted": 95,
+        "pct_good_excellent": 74,
+        "week_ending": "2026-11-01",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "NH": {
+      "corn": {
+        "pct_planted": 99,
+        "pct_good_excellent": 87,
+        "week_ending": "2026-06-21",
+        "condition_week": "2026-09-27"
+      }
+    },
+    "GA": {
+      "corn": {
+        "pct_planted": 95,
+        "pct_good_excellent": 60,
+        "week_ending": "2026-05-10",
+        "condition_week": "2026-08-23"
+      },
+      "soybeans": {
+        "pct_planted": 96,
+        "pct_good_excellent": 52,
+        "week_ending": "2026-06-21",
+        "condition_week": "2026-10-18"
+      },
+      "wheat": {
+        "pct_planted": 69,
+        "pct_good_excellent": 30,
+        "week_ending": "2026-11-29",
+        "condition_week": "2026-05-31"
+      },
+      "cotton": {
+        "pct_planted": 100,
+        "pct_good_excellent": 54,
+        "week_ending": "2026-06-28",
+        "condition_week": "2026-11-01"
+      }
+    },
+    "MD": {
+      "corn": {
+        "pct_planted": 99,
+        "pct_good_excellent": 56,
+        "week_ending": "2026-05-24",
+        "condition_week": "2026-10-04"
+      },
+      "soybeans": {
+        "pct_planted": 95,
+        "pct_good_excellent": 73,
+        "week_ending": "2026-06-14",
+        "condition_week": "2026-11-01"
+      },
+      "wheat": {
+        "pct_planted": 97,
+        "pct_good_excellent": 57,
+        "week_ending": "2026-11-15",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "NC": {
+      "corn": {
+        "pct_planted": 100,
+        "pct_good_excellent": 14,
+        "week_ending": "2026-06-07",
+        "condition_week": "2026-10-25"
+      },
+      "soybeans": {
+        "pct_planted": 95,
+        "pct_good_excellent": 64,
+        "week_ending": "2026-06-21",
+        "condition_week": "2026-11-01"
+      },
+      "wheat": {
+        "pct_planted": 93,
+        "pct_good_excellent": 74,
+        "week_ending": "2026-11-29",
+        "condition_week": "2026-11-29"
+      },
+      "cotton": {
+        "pct_planted": 98,
+        "pct_good_excellent": 72,
+        "week_ending": "2026-06-28",
+        "condition_week": "2026-10-25"
+      }
+    },
+    "RI": {
+      "corn": {
+        "pct_planted": 100,
+        "pct_good_excellent": 100,
+        "week_ending": "2026-06-21",
+        "condition_week": "2026-10-11"
+      }
+    },
+    "WV": {
+      "corn": {
+        "pct_planted": 99,
+        "pct_good_excellent": 61,
+        "week_ending": "2026-06-21",
+        "condition_week": "2026-11-08"
+      },
+      "soybeans": {
+        "pct_planted": 95,
+        "pct_good_excellent": 71,
+        "week_ending": "2026-06-28",
+        "condition_week": "2026-11-08"
+      },
+      "wheat": {
+        "pct_planted": 96,
+        "pct_good_excellent": 54,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "PA": {
+      "corn": {
+        "pct_planted": 99,
+        "pct_good_excellent": 86,
+        "week_ending": "2026-06-21",
+        "condition_week": "2026-10-25"
+      },
+      "soybeans": {
+        "pct_planted": 99,
+        "pct_good_excellent": 90,
+        "week_ending": "2026-07-12",
+        "condition_week": "2026-11-22"
+      },
+      "wheat": {
+        "pct_planted": 87,
+        "pct_good_excellent": 87,
+        "week_ending": "2026-11-29",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "OH": {
+      "corn": {
+        "pct_planted": 100,
+        "pct_good_excellent": 74,
+        "week_ending": "2026-06-28",
+        "condition_week": "2026-11-08"
+      },
+      "soybeans": {
+        "pct_planted": 100,
+        "pct_good_excellent": 77,
+        "week_ending": "2026-06-28",
+        "condition_week": "2026-11-01"
+      },
+      "wheat": {
+        "pct_planted": 99,
+        "pct_good_excellent": 74,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "NY": {
+      "corn": {
+        "pct_planted": 94,
+        "pct_good_excellent": 89,
+        "week_ending": "2026-07-05",
+        "condition_week": "2026-10-25"
+      },
+      "soybeans": {
+        "pct_planted": 96,
+        "pct_good_excellent": 41,
+        "week_ending": "2026-07-12",
+        "condition_week": "2026-11-22"
+      },
+      "wheat": {
+        "pct_planted": 82,
+        "pct_good_excellent": 57,
+        "week_ending": "2026-11-29",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "SD": {
+      "corn": {
+        "pct_planted": 99,
+        "pct_good_excellent": 39,
+        "week_ending": "2026-06-07",
+        "condition_week": "2026-10-25"
+      },
+      "soybeans": {
+        "pct_planted": 97,
+        "pct_good_excellent": 44,
+        "week_ending": "2026-06-14",
+        "condition_week": "2026-10-11"
+      },
+      "wheat": {
+        "pct_planted": 100,
+        "pct_good_excellent": 55,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "MS": {
+      "corn": {
+        "pct_planted": 100,
+        "pct_good_excellent": 73,
+        "week_ending": "2026-05-17",
+        "condition_week": "2026-08-23"
+      },
+      "soybeans": {
+        "pct_planted": 100,
+        "pct_good_excellent": 69,
+        "week_ending": "2026-06-21",
+        "condition_week": "2026-10-11"
+      },
+      "wheat": {
+        "pct_planted": 90,
+        "pct_good_excellent": 47,
+        "week_ending": "2026-11-29",
+        "condition_week": "2026-06-14"
+      },
+      "cotton": {
+        "pct_planted": 100,
+        "pct_good_excellent": 40,
+        "week_ending": "2026-06-28",
+        "condition_week": "2026-10-25"
+      }
+    },
+    "UT": {
+      "corn": {
+        "pct_planted": 95,
+        "pct_good_excellent": 73,
+        "week_ending": "2026-06-28",
+        "condition_week": "2026-11-08"
+      },
+      "wheat": {
+        "pct_planted": 95,
+        "pct_good_excellent": 64,
+        "week_ending": "2026-11-01",
+        "condition_week": "2026-11-29"
       }
     },
     "AR": {
@@ -1086,162 +1206,28 @@
         "condition_week": "2026-10-25"
       }
     },
-    "WY": {
+    "TN": {
       "corn": {
-        "pct_planted": 95,
-        "pct_good_excellent": 45,
-        "week_ending": "2026-06-07",
-        "condition_week": "2026-11-15"
-      },
-      "wheat": {
-        "pct_planted": 95,
-        "pct_good_excellent": 4,
-        "week_ending": "2026-10-11",
-        "condition_week": "2026-11-29"
-      }
-    },
-    "MN": {
-      "corn": {
-        "pct_planted": 99,
-        "pct_good_excellent": 64,
-        "week_ending": "2026-06-07",
-        "condition_week": "2026-10-25"
-      },
-      "soybeans": {
-        "pct_planted": 99,
-        "pct_good_excellent": 61,
-        "week_ending": "2026-06-14",
-        "condition_week": "2026-10-11"
-      },
-      "wheat": {
-        "pct_planted": 99,
-        "pct_good_excellent": 91,
-        "week_ending": "2026-06-07",
-        "condition_week": "2026-08-23"
-      }
-    },
-    "NH": {
-      "corn": {
-        "pct_planted": 99,
-        "pct_good_excellent": 87,
-        "week_ending": "2026-06-21",
-        "condition_week": "2026-09-27"
-      }
-    },
-    "VT": {
-      "corn": {
-        "pct_planted": 100,
-        "pct_good_excellent": 79,
-        "week_ending": "2026-06-21",
-        "condition_week": "2026-10-11"
-      }
-    },
-    "WI": {
-      "corn": {
-        "pct_planted": 97,
-        "pct_good_excellent": 60,
-        "week_ending": "2026-06-07",
-        "condition_week": "2026-10-25"
-      },
-      "soybeans": {
         "pct_planted": 98,
-        "pct_good_excellent": 55,
-        "week_ending": "2026-06-14",
-        "condition_week": "2026-10-11"
+        "pct_good_excellent": 81,
+        "week_ending": "2026-06-07",
+        "condition_week": "2026-10-25"
       },
-      "wheat": {
-        "pct_planted": 95,
-        "pct_good_excellent": 74,
-        "week_ending": "2026-11-01",
-        "condition_week": "2026-11-29"
-      }
-    },
-    "IL": {
-      "corn": {
+      "soybeans": {
         "pct_planted": 96,
-        "pct_good_excellent": 60,
-        "week_ending": "2026-06-07",
-        "condition_week": "2026-10-25"
-      },
-      "soybeans": {
-        "pct_planted": 95,
-        "pct_good_excellent": 62,
-        "week_ending": "2026-06-14",
-        "condition_week": "2026-10-18"
-      },
-      "wheat": {
-        "pct_planted": 100,
-        "pct_good_excellent": 69,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-29"
-      }
-    },
-    "SD": {
-      "corn": {
-        "pct_planted": 99,
-        "pct_good_excellent": 39,
-        "week_ending": "2026-06-07",
-        "condition_week": "2026-10-25"
-      },
-      "soybeans": {
-        "pct_planted": 97,
-        "pct_good_excellent": 44,
-        "week_ending": "2026-06-14",
-        "condition_week": "2026-10-11"
-      },
-      "wheat": {
-        "pct_planted": 100,
-        "pct_good_excellent": 55,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-29"
-      }
-    },
-    "CO": {
-      "corn": {
-        "pct_planted": 98,
-        "pct_good_excellent": 27,
-        "week_ending": "2026-06-07",
-        "condition_week": "2026-10-25"
-      },
-      "wheat": {
-        "pct_planted": 100,
-        "pct_good_excellent": 44,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-29"
-      }
-    },
-    "ME": {
-      "corn": {
-        "pct_planted": 89,
-        "pct_good_excellent": 67,
+        "pct_good_excellent": 71,
         "week_ending": "2026-06-21",
-        "condition_week": "2026-10-25"
-      }
-    },
-    "IA": {
-      "corn": {
-        "pct_planted": 98,
-        "pct_good_excellent": 73,
-        "week_ending": "2026-06-07",
-        "condition_week": "2026-10-25"
-      },
-      "soybeans": {
-        "pct_planted": 98,
-        "pct_good_excellent": 69,
-        "week_ending": "2026-06-14",
         "condition_week": "2026-10-11"
-      }
-    },
-    "AZ": {
+      },
       "wheat": {
-        "pct_planted": 100,
-        "pct_good_excellent": 82,
-        "week_ending": "2026-03-22",
-        "condition_week": "2026-06-07"
+        "pct_planted": 95,
+        "pct_good_excellent": 53,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-29"
       },
       "cotton": {
-        "pct_planted": 100,
-        "pct_good_excellent": 75,
+        "pct_planted": 99,
+        "pct_good_excellent": 57,
         "week_ending": "2026-06-28",
         "condition_week": "2026-10-25"
       }
@@ -1260,6 +1246,20 @@
         "pct_good_excellent": 80,
         "week_ending": "2026-11-22",
         "condition_week": "2026-11-29"
+      }
+    },
+    "AZ": {
+      "wheat": {
+        "pct_planted": 100,
+        "pct_good_excellent": 82,
+        "week_ending": "2026-03-22",
+        "condition_week": "2026-06-07"
+      },
+      "cotton": {
+        "pct_planted": 100,
+        "pct_good_excellent": 75,
+        "week_ending": "2026-06-28",
+        "condition_week": "2026-10-25"
       }
     },
     "CA": {
