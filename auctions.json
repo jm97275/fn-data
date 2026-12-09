@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T01:36:03Z",
+  "fetched_at": "2026-12-09T04:33:05Z",
   "markets": [
     {
       "slug": "1979",
@@ -410,59 +410,41 @@
       "state": "AL",
       "lat": 33.3128,
       "lon": -85.7523,
-      "sale_date": "2026-12-01",
-      "receipts": 347,
+      "sale_date": "2026-12-08",
+      "receipts": 171,
       "feeder_steers": {
-        "6_7": {
-          "avg": 349.37,
-          "low": 348.0,
-          "high": 355.0,
-          "head": 8
-        },
-        "4_5": {
-          "avg": 435.98,
-          "low": 420.0,
-          "high": 445.0,
-          "head": 5
-        },
         "5_6": {
-          "avg": 390.0,
-          "low": 370.0,
-          "high": 410.0,
-          "head": 2
+          "avg": 375.0,
+          "low": 360.0,
+          "high": 405.0,
+          "head": 3
         }
       },
       "feeder_heifers": {
-        "4_5": {
-          "avg": 383.14,
-          "low": 350.0,
-          "high": 405.0,
-          "head": 11
-        },
         "6_7": {
-          "avg": 287.0,
-          "low": 287.0,
-          "high": 287.0,
-          "head": 7
+          "avg": 316.51,
+          "low": 315.0,
+          "high": 318.0,
+          "head": 4
         },
-        "5_6": {
-          "avg": 328.0,
-          "low": 328.0,
-          "high": 328.0,
-          "head": 11
+        "4_5": {
+          "avg": 391.26,
+          "low": 375.0,
+          "high": 400.0,
+          "head": 4
         },
         "3_4": {
-          "avg": 417.92,
-          "low": 410.0,
-          "high": 425.0,
-          "head": 12
+          "avg": 417.0,
+          "low": 415.0,
+          "high": 420.0,
+          "head": 5
         }
       },
       "slaughter_cows": {
-        "avg": 117.0,
+        "avg": 111.0,
         "head": 2
       },
-      "five_wt_steer_avg": 390.0,
+      "five_wt_steer_avg": 375.0,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -638,53 +620,41 @@
       "state": "AL",
       "lat": 32.4466,
       "lon": -87.4873,
-      "sale_date": "2026-12-01",
-      "receipts": 1153,
+      "sale_date": "2026-12-08",
+      "receipts": 1183,
       "feeder_steers": {
+        "3_4": {
+          "avg": 485.0,
+          "low": 485.0,
+          "high": 485.0,
+          "head": 1
+        },
         "5_6": {
-          "avg": 420.72,
-          "low": 413.0,
-          "high": 425.0,
-          "head": 14
+          "avg": 412.0,
+          "low": 412.0,
+          "high": 412.0,
+          "head": 3
         },
         "4_5": {
-          "avg": 444.98,
-          "low": 440.0,
-          "high": 447.0,
-          "head": 8
-        },
-        "3_4": {
-          "avg": 484.97,
-          "low": 470.0,
-          "high": 500.0,
-          "head": 4
-        },
-        "6_7": {
-          "avg": 402.0,
-          "low": 402.0,
-          "high": 402.0,
-          "head": 6
+          "avg": 450.0,
+          "low": 450.0,
+          "high": 450.0,
+          "head": 1
         }
       },
       "feeder_heifers": {
         "5_6": {
-          "avg": 378.0,
-          "low": 378.0,
-          "high": 378.0,
+          "avg": 415.0,
+          "low": 415.0,
+          "high": 415.0,
           "head": 1
-        },
-        "4_5": {
-          "avg": 392.5,
-          "low": 392.5,
-          "high": 392.5,
-          "head": 4
         }
       },
       "slaughter_cows": {
-        "avg": 118.73,
-        "head": 40
+        "avg": 118.02,
+        "head": 51
       },
-      "five_wt_steer_avg": 420.72,
+      "five_wt_steer_avg": 412.0,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -1220,83 +1190,83 @@
       "state": "AR",
       "lat": 35.2411,
       "lon": -91.7352,
-      "sale_date": "2026-12-01",
-      "receipts": 1004,
+      "sale_date": "2026-12-08",
+      "receipts": 687,
       "feeder_steers": {
-        "5_6": {
-          "avg": 427.18,
-          "low": 380.0,
-          "high": 472.5,
-          "head": 82
-        },
-        "4_5": {
-          "avg": 474.76,
-          "low": 440.0,
-          "high": 520.0,
-          "head": 40
-        },
-        "7_8": {
-          "avg": 322.62,
-          "low": 305.0,
-          "high": 347.5,
-          "head": 17
-        },
-        "8_9": {
-          "avg": 312.78,
-          "low": 305.0,
-          "high": 316.0,
-          "head": 11
-        },
         "3_4": {
-          "avg": 505.78,
-          "low": 490.0,
-          "high": 530.0,
-          "head": 9
+          "avg": 492.69,
+          "low": 460.0,
+          "high": 535.0,
+          "head": 6
         },
         "6_7": {
-          "avg": 367.86,
-          "low": 330.0,
-          "high": 395.0,
-          "head": 76
+          "avg": 352.12,
+          "low": 320.0,
+          "high": 377.5,
+          "head": 26
+        },
+        "7_8": {
+          "avg": 323.48,
+          "low": 310.0,
+          "high": 330.0,
+          "head": 14
+        },
+        "8_9": {
+          "avg": 295.31,
+          "low": 291.0,
+          "high": 300.0,
+          "head": 6
+        },
+        "5_6": {
+          "avg": 410.5,
+          "low": 360.0,
+          "high": 432.5,
+          "head": 31
+        },
+        "4_5": {
+          "avg": 436.22,
+          "low": 420.0,
+          "high": 470.0,
+          "head": 17
         }
       },
       "feeder_heifers": {
-        "3_4": {
-          "avg": 446.83,
-          "low": 402.5,
-          "high": 465.0,
-          "head": 13
+        "4_5": {
+          "avg": 404.32,
+          "low": 345.0,
+          "high": 440.0,
+          "head": 60
         },
         "6_7": {
-          "avg": 334.81,
+          "avg": 324.31,
           "low": 315.0,
-          "high": 345.0,
-          "head": 57
-        },
-        "4_5": {
-          "avg": 405.82,
-          "low": 382.0,
-          "high": 445.0,
-          "head": 40
-        },
-        "5_6": {
-          "avg": 372.56,
-          "low": 330.0,
-          "high": 395.0,
-          "head": 80
+          "high": 330.0,
+          "head": 22
         },
         "7_8": {
-          "avg": 306.23,
-          "low": 285.0,
-          "high": 320.0,
-          "head": 8
+          "avg": 289.79,
+          "low": 275.0,
+          "high": 300.0,
+          "head": 15
+        },
+        "3_4": {
+          "avg": 435.68,
+          "low": 400.0,
+          "high": 455.0,
+          "head": 16
+        },
+        "5_6": {
+          "avg": 348.62,
+          "low": 320.0,
+          "high": 385.0,
+          "head": 51
         }
       },
       "slaughter_cows": {
-        "avg": 131.83,
-        "head": 63
+        "avg": 101.69,
+        "head": 27
       },
-      "five_wt_steer_avg": 427.18,
+      "five_wt_steer_avg": 410.5,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -1751,53 +1721,53 @@
       "state": "FL",
       "lat": 30.4715,
       "lon": -83.4135,
-      "sale_date": "2026-12-01",
-      "receipts": 245,
+      "sale_date": "2026-12-08",
+      "receipts": 399,
       "feeder_steers": {
-        "3_4": {
-          "avg": 555.11,
-          "low": 520.0,
-          "high": 600.0,
-          "head": 7
-        },
         "4_5": {
-          "avg": 460.66,
-          "low": 425.0,
-          "high": 540.0,
-          "head": 10
+          "avg": 430.85,
+          "low": 405.0,
+          "high": 480.0,
+          "head": 25
+        },
+        "3_4": {
+          "avg": 584.15,
+          "low": 520.0,
+          "high": 640.0,
+          "head": 20
         },
         "5_6": {
-          "avg": 372.09,
-          "low": 355.0,
-          "high": 395.0,
-          "head": 12
+          "avg": 389.69,
+          "low": 365.0,
+          "high": 415.0,
+          "head": 43
         }
       },
       "feeder_heifers": {
-        "4_5": {
-          "avg": 388.66,
-          "low": 350.0,
-          "high": 460.0,
-          "head": 12
-        },
         "5_6": {
-          "avg": 343.49,
-          "low": 300.0,
-          "high": 375.0,
-          "head": 16
+          "avg": 343.35,
+          "low": 295.0,
+          "high": 530.0,
+          "head": 22
         },
         "3_4": {
-          "avg": 477.39,
-          "low": 435.0,
-          "high": 550.0,
-          "head": 25
+          "avg": 476.58,
+          "low": 430.0,
+          "high": 540.0,
+          "head": 31
+        },
+        "4_5": {
+          "avg": 373.08,
+          "low": 335.0,
+          "high": 425.0,
+          "head": 36
         }
       },
       "slaughter_cows": {
-        "avg": 126.83,
-        "head": 20
+        "avg": 124.94,
+        "head": 23
       },
-      "five_wt_steer_avg": 372.09,
+      "five_wt_steer_avg": 389.69,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -2057,65 +2027,53 @@
       "state": "GA",
       "lat": 34.4998,
       "lon": -84.9331,
-      "sale_date": "2026-12-01",
-      "receipts": 221,
+      "sale_date": "2026-12-08",
+      "receipts": 143,
       "feeder_steers": {
-        "4_5": {
-          "avg": 410.75,
-          "low": 405.0,
-          "high": 420.0,
-          "head": 3
-        },
-        "6_7": {
-          "avg": 321.25,
-          "low": 320.0,
-          "high": 322.5,
-          "head": 2
-        },
-        "7_8": {
-          "avg": 318.0,
-          "low": 318.0,
-          "high": 318.0,
+        "3_4": {
+          "avg": 435.0,
+          "low": 435.0,
+          "high": 435.0,
           "head": 1
+        },
+        "4_5": {
+          "avg": 372.5,
+          "low": 325.0,
+          "high": 420.0,
+          "head": 2
         }
       },
       "feeder_heifers": {
-        "3_4": {
-          "avg": 402.5,
-          "low": 402.5,
-          "high": 402.5,
-          "head": 1
+        "5_6": {
+          "avg": 304.34,
+          "low": 300.0,
+          "high": 316.0,
+          "head": 5
         },
         "6_7": {
-          "avg": 299.39,
-          "low": 290.0,
-          "high": 306.0,
-          "head": 7
+          "avg": 305.0,
+          "low": 305.0,
+          "high": 305.0,
+          "head": 1
         },
-        "4_5": {
-          "avg": 358.9,
+        "3_4": {
+          "avg": 349.19,
           "low": 340.0,
-          "high": 368.0,
-          "head": 8
-        },
-        "5_6": {
-          "avg": 309.22,
-          "low": 302.0,
-          "high": 317.5,
+          "high": 365.0,
           "head": 6
         },
-        "7_8": {
-          "avg": 282.0,
-          "low": 282.0,
-          "high": 282.0,
-          "head": 1
+        "4_5": {
+          "avg": 347.0,
+          "low": 317.5,
+          "high": 357.5,
+          "head": 15
         }
       },
       "slaughter_cows": {
-        "avg": 122.11,
+        "avg": 115.25,
         "head": 22
       },
-      "five_wt_steer_avg": 410.75,
+      "five_wt_steer_avg": 372.5,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -2759,71 +2717,53 @@
       "state": "GA",
       "lat": 30.8394,
       "lon": -83.9788,
-      "sale_date": "2026-12-01",
-      "receipts": 474,
+      "sale_date": "2026-12-08",
+      "receipts": 414,
       "feeder_steers": {
-        "5_6": {
-          "avg": 415.46,
-          "low": 412.5,
-          "high": 425.0,
-          "head": 12
-        },
-        "7_8": {
-          "avg": 320.0,
-          "low": 320.0,
-          "high": 320.0,
-          "head": 1
-        },
-        "6_7": {
-          "avg": 368.52,
-          "low": 350.0,
-          "high": 385.0,
-          "head": 17
-        },
         "4_5": {
-          "avg": 438.35,
-          "low": 435.0,
-          "high": 440.0,
-          "head": 3
+          "avg": 467.5,
+          "low": 450.0,
+          "high": 485.0,
+          "head": 2
         },
         "3_4": {
-          "avg": 530.0,
-          "low": 530.0,
-          "high": 530.0,
-          "head": 1
+          "avg": 505.0,
+          "low": 505.0,
+          "high": 505.0,
+          "head": 2
+        },
+        "5_6": {
+          "avg": 420.74,
+          "low": 417.5,
+          "high": 425.0,
+          "head": 11
         }
       },
       "feeder_heifers": {
-        "6_7": {
-          "avg": 325.0,
-          "low": 325.0,
-          "high": 325.0,
-          "head": 7
+        "4_5": {
+          "avg": 419.59,
+          "low": 365.0,
+          "high": 440.0,
+          "head": 13
         },
         "3_4": {
-          "avg": 458.84,
-          "low": 435.0,
-          "high": 510.0,
-          "head": 17
+          "avg": 491.43,
+          "low": 470.0,
+          "high": 495.0,
+          "head": 7
         },
-        "4_5": {
-          "avg": 410.48,
-          "low": 390.0,
-          "high": 415.0,
-          "head": 27
-        },
-        "5_6": {
-          "avg": 337.73,
-          "low": 330.0,
-          "high": 350.0,
-          "head": 28
+        "7_8": {
+          "avg": 270.0,
+          "low": 270.0,
+          "high": 270.0,
+          "head": 4
         }
       },
       "slaughter_cows": {
-        "avg": 118.59,
-        "head": 34
+        "avg": 119.17,
+        "head": 25
       },
-      "five_wt_steer_avg": 415.46,
+      "five_wt_steer_avg": 420.74,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -4725,89 +4665,89 @@
       "state": "KY",
       "lat": 38.0407,
       "lon": -84.4583,
-      "sale_date": "2026-12-01",
-      "receipts": 1703,
+      "sale_date": "2026-12-08",
+      "receipts": 2117,
       "feeder_steers": {
-        "7_8": {
-          "avg": 349.03,
-          "low": 303.0,
-          "high": 356.0,
-          "head": 270
-        },
-        "8_9": {
-          "avg": 339.4,
-          "low": 291.0,
-          "high": 363.0,
-          "head": 361
-        },
-        "6_7": {
-          "avg": 365.75,
-          "low": 321.0,
-          "high": 390.0,
-          "head": 149
-        },
         "5_6": {
-          "avg": 395.79,
-          "low": 379.0,
-          "high": 420.0,
-          "head": 50
+          "avg": 376.0,
+          "low": 350.0,
+          "high": 395.0,
+          "head": 77
         },
         "3_4": {
-          "avg": 500.78,
-          "low": 485.0,
-          "high": 510.0,
-          "head": 6
+          "avg": 465.89,
+          "low": 450.0,
+          "high": 475.0,
+          "head": 10
         },
         "4_5": {
-          "avg": 483.16,
+          "avg": 449.53,
           "low": 425.0,
           "high": 487.5,
-          "head": 61
+          "head": 30
+        },
+        "6_7": {
+          "avg": 355.6,
+          "low": 310.0,
+          "high": 376.0,
+          "head": 196
+        },
+        "7_8": {
+          "avg": 325.29,
+          "low": 287.5,
+          "high": 341.0,
+          "head": 286
+        },
+        "8_9": {
+          "avg": 320.18,
+          "low": 289.0,
+          "high": 330.0,
+          "head": 96
         }
       },
       "feeder_heifers": {
-        "3_4": {
-          "avg": 455.47,
-          "low": 420.0,
-          "high": 482.5,
-          "head": 13
+        "5_6": {
+          "avg": 336.75,
+          "low": 309.0,
+          "high": 362.5,
+          "head": 112
         },
         "8_9": {
-          "avg": 305.33,
-          "low": 267.0,
-          "high": 306.75,
-          "head": 70
-        },
-        "4_5": {
-          "avg": 365.06,
-          "low": 350.0,
-          "high": 409.0,
-          "head": 29
+          "avg": 299.77,
+          "low": 177.5,
+          "high": 307.0,
+          "head": 26
         },
         "7_8": {
-          "avg": 330.83,
-          "low": 292.5,
-          "high": 340.0,
-          "head": 177
+          "avg": 312.71,
+          "low": 257.5,
+          "high": 334.0,
+          "head": 233
+        },
+        "3_4": {
+          "avg": 408.8,
+          "low": 390.0,
+          "high": 415.0,
+          "head": 5
         },
         "6_7": {
-          "avg": 323.57,
-          "low": 296.0,
-          "high": 332.5,
-          "head": 85
+          "avg": 320.59,
+          "low": 295.0,
+          "high": 338.0,
+          "head": 269
         },
-        "5_6": {
-          "avg": 338.11,
-          "low": 315.0,
-          "high": 360.0,
-          "head": 62
+        "4_5": {
+          "avg": 375.9,
+          "low": 335.0,
+          "high": 397.0,
+          "head": 48
         }
       },
       "slaughter_cows": {
-        "avg": 111.56,
-        "head": 23
+        "avg": 110.17,
+        "head": 21
       },
-      "five_wt_steer_avg": 395.79,
+      "five_wt_steer_avg": 376.0,
       "grade_used": "medium and large 1-2",
       "grade_fallback": true
     },
@@ -5352,6 +5292,51 @@
       "grade_fallback": true
     },
     {
+      "slug": "2199",
+      "name": "Farmers Regional Livestock Auction of Glasgow Dairy Auction",
+      "city": "Smiths Grove",
+      "state": "KY",
+      "lat": 37.0502,
+      "lon": -86.2081,
+      "sale_date": "2026-12-08",
+      "receipts": 326,
+      "feeder_steers": {
+        "5_6": {
+          "avg": 235.0,
+          "low": 235.0,
+          "high": 235.0,
+          "head": 1
+        },
+        "4_5": {
+          "avg": 315.0,
+          "low": 315.0,
+          "high": 315.0,
+          "head": 1
+        },
+        "8_9": {
+          "avg": 170.0,
+          "low": 170.0,
+          "high": 170.0,
+          "head": 1
+        }
+      },
+      "feeder_heifers": {
+        "8_9": {
+          "avg": 135.0,
+          "low": 135.0,
+          "high": 135.0,
+          "head": 1
+        }
+      },
+      "slaughter_cows": {
+        "avg": 125.82,
+        "head": 261
+      },
+      "five_wt_steer_avg": 235.0,
+      "grade_used": "medium and large 1-2",
+      "grade_fallback": true
+    },
+    {
       "slug": "2194",
       "name": "Lake Cumberland Livestock",
       "city": "Somerset",
@@ -5535,95 +5520,185 @@
       "grade_fallback": true
     },
     {
+      "slug": "2224",
+      "name": "KY-TN Livestock Market",
+      "city": "Special Graded Feeder Cattle Sale- Guthrie",
+      "state": "KY",
+      "lat": 36.6513,
+      "lon": -87.1715,
+      "sale_date": "2026-12-08",
+      "receipts": 644,
+      "feeder_steers": {
+        "7_8": {
+          "avg": 332.37,
+          "low": 330.0,
+          "high": 338.0,
+          "head": 213
+        },
+        "6_7": {
+          "avg": 354.52,
+          "low": 340.0,
+          "high": 366.0,
+          "head": 102
+        },
+        "8_9": {
+          "avg": 304.82,
+          "low": 278.5,
+          "high": 310.0,
+          "head": 73
+        },
+        "5_6": {
+          "avg": 389.0,
+          "low": 389.0,
+          "high": 389.0,
+          "head": 22
+        },
+        "3_4": {
+          "avg": 460.0,
+          "low": 460.0,
+          "high": 460.0,
+          "head": 3
+        },
+        "4_5": {
+          "avg": 417.0,
+          "low": 417.0,
+          "high": 417.0,
+          "head": 8
+        }
+      },
+      "feeder_heifers": {
+        "6_7": {
+          "avg": 339.6,
+          "low": 331.5,
+          "high": 353.25,
+          "head": 102
+        },
+        "3_4": {
+          "avg": 417.5,
+          "low": 417.5,
+          "high": 417.5,
+          "head": 2
+        },
+        "8_9": {
+          "avg": 294.21,
+          "low": 274.0,
+          "high": 302.0,
+          "head": 21
+        },
+        "4_5": {
+          "avg": 385.0,
+          "low": 385.0,
+          "high": 385.0,
+          "head": 8
+        },
+        "5_6": {
+          "avg": 367.5,
+          "low": 367.5,
+          "high": 367.5,
+          "head": 22
+        },
+        "7_8": {
+          "avg": 321.5,
+          "low": 321.5,
+          "high": 321.5,
+          "head": 28
+        }
+      },
+      "slaughter_cows": null,
+      "five_wt_steer_avg": 389.0,
+      "grade_used": "medium and large 1-2",
+      "grade_fallback": true
+    },
+    {
       "slug": "2209",
       "name": "Washington Co. Cattle Sale",
       "city": "Springfield",
       "state": "KY",
       "lat": 37.6939,
       "lon": -85.2229,
-      "sale_date": "2026-12-01",
-      "receipts": 1082,
+      "sale_date": "2026-12-08",
+      "receipts": 860,
       "feeder_steers": {
-        "6_7": {
-          "avg": 367.96,
-          "low": 335.0,
-          "high": 395.0,
-          "head": 91
+        "7_8": {
+          "avg": 338.29,
+          "low": 310.0,
+          "high": 346.0,
+          "head": 133
         },
         "3_4": {
-          "avg": 461.63,
+          "avg": 450.33,
           "low": 447.5,
-          "high": 480.0,
-          "head": 16
+          "high": 452.5,
+          "head": 7
         },
         "5_6": {
-          "avg": 408.33,
-          "low": 360.0,
-          "high": 440.0,
-          "head": 66
+          "avg": 373.97,
+          "low": 350.0,
+          "high": 415.0,
+          "head": 68
         },
-        "7_8": {
-          "avg": 348.69,
-          "low": 326.0,
-          "high": 360.0,
-          "head": 141
+        "6_7": {
+          "avg": 356.57,
+          "low": 325.0,
+          "high": 384.0,
+          "head": 75
         },
         "4_5": {
-          "avg": 460.42,
-          "low": 420.0,
-          "high": 475.0,
-          "head": 64
+          "avg": 418.29,
+          "low": 405.0,
+          "high": 425.0,
+          "head": 19
         },
         "8_9": {
-          "avg": 308.78,
-          "low": 308.0,
-          "high": 311.0,
-          "head": 9
+          "avg": 309.25,
+          "low": 299.0,
+          "high": 317.5,
+          "head": 23
         }
       },
       "feeder_heifers": {
-        "3_4": {
-          "avg": 391.37,
-          "low": 350.0,
-          "high": 427.5,
-          "head": 15
-        },
-        "4_5": {
-          "avg": 404.01,
-          "low": 367.5,
-          "high": 432.0,
-          "head": 61
-        },
-        "6_7": {
-          "avg": 313.03,
-          "low": 303.0,
-          "high": 326.5,
-          "head": 75
-        },
         "5_6": {
-          "avg": 336.8,
-          "low": 320.0,
-          "high": 365.0,
-          "head": 73
+          "avg": 331.09,
+          "low": 319.0,
+          "high": 350.0,
+          "head": 78
         },
         "7_8": {
-          "avg": 289.79,
-          "low": 260.0,
-          "high": 302.0,
-          "head": 26
+          "avg": 302.41,
+          "low": 269.0,
+          "high": 315.0,
+          "head": 33
         },
         "8_9": {
-          "avg": 250.0,
-          "low": 250.0,
-          "high": 250.0,
-          "head": 3
+          "avg": 280.0,
+          "low": 280.0,
+          "high": 280.0,
+          "head": 2
+        },
+        "3_4": {
+          "avg": 372.85,
+          "low": 357.5,
+          "high": 390.0,
+          "head": 15
+        },
+        "6_7": {
+          "avg": 311.51,
+          "low": 299.0,
+          "high": 319.0,
+          "head": 45
+        },
+        "4_5": {
+          "avg": 379.77,
+          "low": 352.5,
+          "high": 396.0,
+          "head": 41
         }
       },
       "slaughter_cows": {
-        "avg": 111.87,
-        "head": 25
+        "avg": 115.53,
+        "head": 15
       },
-      "five_wt_steer_avg": 408.33,
+      "five_wt_steer_avg": 373.97,
       "grade_used": "medium and large 1-2",
       "grade_fallback": true
     },
@@ -5727,83 +5802,83 @@
       "state": "KY",
       "lat": 37.4587,
       "lon": -85.9002,
-      "sale_date": "2026-12-01",
-      "receipts": 701,
+      "sale_date": "2026-12-08",
+      "receipts": 1086,
       "feeder_steers": {
-        "8_9": {
-          "avg": 325.72,
-          "low": 322.5,
-          "high": 329.0,
-          "head": 119
-        },
-        "5_6": {
-          "avg": 410.0,
-          "low": 410.0,
-          "high": 410.0,
-          "head": 8
-        },
-        "7_8": {
-          "avg": 333.86,
-          "low": 326.0,
-          "high": 341.0,
-          "head": 21
-        },
-        "3_4": {
-          "avg": 500.0,
-          "low": 500.0,
-          "high": 500.0,
-          "head": 1
-        },
         "6_7": {
-          "avg": 370.58,
-          "low": 340.0,
-          "high": 389.0,
-          "head": 40
+          "avg": 325.4,
+          "low": 301.0,
+          "high": 340.0,
+          "head": 30
+        },
+        "8_9": {
+          "avg": 295.18,
+          "low": 284.5,
+          "high": 309.0,
+          "head": 39
         },
         "4_5": {
-          "avg": 422.73,
-          "low": 417.0,
-          "high": 437.5,
-          "head": 14
+          "avg": 390.0,
+          "low": 390.0,
+          "high": 390.0,
+          "head": 13
+        },
+        "7_8": {
+          "avg": 311.03,
+          "low": 300.0,
+          "high": 321.5,
+          "head": 118
+        },
+        "5_6": {
+          "avg": 342.1,
+          "low": 340.0,
+          "high": 351.0,
+          "head": 26
         }
       },
       "feeder_heifers": {
+        "8_9": {
+          "avg": 283.74,
+          "low": 283.5,
+          "high": 284.0,
+          "head": 137
+        },
         "5_6": {
-          "avg": 322.03,
-          "low": 305.0,
-          "high": 339.0,
-          "head": 56
-        },
-        "6_7": {
-          "avg": 301.63,
-          "low": 301.0,
-          "high": 302.0,
-          "head": 14
-        },
-        "3_4": {
-          "avg": 447.12,
-          "low": 412.5,
-          "high": 462.5,
-          "head": 13
+          "avg": 303.68,
+          "low": 295.0,
+          "high": 310.0,
+          "head": 19
         },
         "4_5": {
-          "avg": 367.64,
-          "low": 367.0,
+          "avg": 343.27,
+          "low": 324.0,
           "high": 370.0,
-          "head": 14
+          "head": 72
         },
-        "8_9": {
-          "avg": 300.0,
-          "low": 300.0,
-          "high": 300.0,
-          "head": 64
+        "7_8": {
+          "avg": 274.0,
+          "low": 265.0,
+          "high": 280.0,
+          "head": 15
+        },
+        "3_4": {
+          "avg": 380.0,
+          "low": 380.0,
+          "high": 380.0,
+          "head": 6
+        },
+        "6_7": {
+          "avg": 283.63,
+          "low": 280.0,
+          "high": 284.5,
+          "head": 31
         }
       },
       "slaughter_cows": {
-        "avg": 125.0,
-        "head": 87
+        "avg": 99.39,
+        "head": 76
       },
-      "five_wt_steer_avg": 410.0,
+      "five_wt_steer_avg": 342.1,
       "grade_used": "medium and large 1-2",
       "grade_fallback": true
     },
@@ -6198,77 +6273,77 @@
       "state": "MO",
       "lat": 38.0671,
       "lon": -91.4057,
-      "sale_date": "2026-12-01",
-      "receipts": 985,
+      "sale_date": "2026-12-08",
+      "receipts": 1350,
       "feeder_steers": {
-        "5_6": {
-          "avg": 413.6,
-          "low": 365.0,
-          "high": 430.0,
-          "head": 111
+        "6_7": {
+          "avg": 368.19,
+          "low": 328.0,
+          "high": 385.0,
+          "head": 195
         },
         "4_5": {
-          "avg": 453.56,
-          "low": 417.5,
-          "high": 475.0,
-          "head": 33
-        },
-        "3_4": {
-          "avg": 536.6,
-          "low": 500.0,
-          "high": 555.0,
-          "head": 10
-        },
-        "6_7": {
-          "avg": 363.95,
-          "low": 350.0,
-          "high": 382.0,
-          "head": 101
+          "avg": 467.64,
+          "low": 430.0,
+          "high": 505.0,
+          "head": 60
         },
         "7_8": {
-          "avg": 336.33,
-          "low": 328.0,
-          "high": 353.0,
-          "head": 6
+          "avg": 330.73,
+          "low": 318.0,
+          "high": 345.75,
+          "head": 66
+        },
+        "8_9": {
+          "avg": 293.91,
+          "low": 276.0,
+          "high": 300.0,
+          "head": 21
+        },
+        "5_6": {
+          "avg": 411.29,
+          "low": 370.0,
+          "high": 450.0,
+          "head": 181
         }
       },
       "feeder_heifers": {
         "4_5": {
-          "avg": 400.18,
-          "low": 372.5,
-          "high": 422.5,
-          "head": 31
-        },
-        "5_6": {
-          "avg": 355.71,
-          "low": 327.5,
-          "high": 375.0,
-          "head": 67
-        },
-        "7_8": {
-          "avg": 297.0,
-          "low": 297.0,
-          "high": 297.0,
-          "head": 5
+          "avg": 386.86,
+          "low": 365.0,
+          "high": 417.5,
+          "head": 58
         },
         "6_7": {
-          "avg": 322.37,
-          "low": 317.5,
-          "high": 325.0,
-          "head": 19
+          "avg": 337.54,
+          "low": 324.0,
+          "high": 362.5,
+          "head": 45
+        },
+        "7_8": {
+          "avg": 306.74,
+          "low": 280.0,
+          "high": 337.5,
+          "head": 7
+        },
+        "5_6": {
+          "avg": 362.59,
+          "low": 331.0,
+          "high": 382.5,
+          "head": 108
         },
         "3_4": {
-          "avg": 432.81,
-          "low": 420.0,
-          "high": 440.0,
+          "avg": 444.29,
+          "low": 440.0,
+          "high": 450.0,
           "head": 7
         }
       },
       "slaughter_cows": {
-        "avg": 112.34,
-        "head": 63
+        "avg": 107.15,
+        "head": 42
       },
-      "five_wt_steer_avg": 413.6,
+      "five_wt_steer_avg": 411.29,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -6432,83 +6507,77 @@
       "state": "MO",
       "lat": 37.3799,
       "lon": -89.6541,
-      "sale_date": "2026-12-01",
-      "receipts": 499,
+      "sale_date": "2026-12-08",
+      "receipts": 287,
       "feeder_steers": {
         "6_7": {
-          "avg": 347.18,
-          "low": 340.0,
-          "high": 350.0,
-          "head": 26
-        },
-        "3_4": {
-          "avg": 513.58,
-          "low": 450.0,
-          "high": 555.0,
-          "head": 30
-        },
-        "4_5": {
-          "avg": 419.73,
-          "low": 385.0,
-          "high": 462.0,
-          "head": 27
+          "avg": 332.49,
+          "low": 325.0,
+          "high": 335.0,
+          "head": 6
         },
         "5_6": {
-          "avg": 388.92,
-          "low": 362.0,
-          "high": 415.0,
-          "head": 66
-        },
-        "7_8": {
-          "avg": 332.39,
-          "low": 320.0,
-          "high": 350.0,
+          "avg": 350.36,
+          "low": 327.0,
+          "high": 387.0,
           "head": 11
-        }
-      },
-      "feeder_heifers": {
-        "6_7": {
-          "avg": 329.52,
-          "low": 305.0,
-          "high": 365.0,
-          "head": 14
         },
         "4_5": {
-          "avg": 382.2,
-          "low": 350.0,
-          "high": 417.0,
-          "head": 48
+          "avg": 406.1,
+          "low": 340.0,
+          "high": 440.0,
+          "head": 24
         },
         "3_4": {
-          "avg": 449.31,
-          "low": 407.0,
-          "high": 500.0,
-          "head": 16
-        },
-        "5_6": {
-          "avg": 367.38,
-          "low": 340.0,
-          "high": 402.0,
-          "head": 59
+          "avg": 461.53,
+          "low": 450.0,
+          "high": 467.0,
+          "head": 7
         },
         "7_8": {
-          "avg": 305.07,
-          "low": 280.0,
-          "high": 312.0,
-          "head": 13
-        },
-        "8_9": {
-          "avg": 287.41,
-          "low": 275.0,
-          "high": 300.0,
+          "avg": 310.0,
+          "low": 310.0,
+          "high": 310.0,
           "head": 3
         }
       },
-      "slaughter_cows": {
-        "avg": 103.63,
-        "head": 74
+      "feeder_heifers": {
+        "5_6": {
+          "avg": 327.62,
+          "low": 300.0,
+          "high": 352.0,
+          "head": 24
+        },
+        "6_7": {
+          "avg": 291.51,
+          "low": 275.0,
+          "high": 310.0,
+          "head": 14
+        },
+        "3_4": {
+          "avg": 357.67,
+          "low": 337.0,
+          "high": 367.0,
+          "head": 3
+        },
+        "8_9": {
+          "avg": 287.0,
+          "low": 287.0,
+          "high": 287.0,
+          "head": 3
+        },
+        "4_5": {
+          "avg": 359.57,
+          "low": 315.0,
+          "high": 387.0,
+          "head": 27
+        }
       },
-      "five_wt_steer_avg": 388.92,
+      "slaughter_cows": {
+        "avg": 99.12,
+        "head": 151
+      },
+      "five_wt_steer_avg": 350.36,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -7182,80 +7251,74 @@
       "state": "MO",
       "lat": 36.7374,
       "lon": -91.868,
-      "sale_date": "2026-12-01",
-      "receipts": 4443,
+      "sale_date": "2026-12-08",
+      "receipts": 2962,
       "feeder_steers": {
-        "6_7": {
-          "avg": 387.22,
-          "low": 355.0,
-          "high": 415.0,
-          "head": 520
-        },
-        "8_9": {
-          "avg": 333.72,
-          "low": 325.0,
-          "high": 348.0,
-          "head": 306
-        },
         "7_8": {
-          "avg": 350.63,
-          "low": 334.0,
-          "high": 368.0,
-          "head": 356
-        },
-        "3_4": {
-          "avg": 540.73,
-          "low": 525.0,
-          "high": 563.0,
-          "head": 31
-        },
-        "4_5": {
-          "avg": 494.65,
-          "low": 465.0,
-          "high": 555.0,
-          "head": 153
+          "avg": 330.27,
+          "low": 327.0,
+          "high": 334.0,
+          "head": 50
         },
         "5_6": {
-          "avg": 431.73,
-          "low": 375.0,
-          "high": 460.0,
-          "head": 275
+          "avg": 403.12,
+          "low": 385.0,
+          "high": 435.0,
+          "head": 115
+        },
+        "6_7": {
+          "avg": 361.45,
+          "low": 337.5,
+          "high": 397.5,
+          "head": 191
+        },
+        "4_5": {
+          "avg": 475.98,
+          "low": 452.5,
+          "high": 510.0,
+          "head": 56
+        },
+        "8_9": {
+          "avg": 326.57,
+          "low": 318.0,
+          "high": 331.0,
+          "head": 375
+        },
+        "3_4": {
+          "avg": 528.25,
+          "low": 495.0,
+          "high": 580.0,
+          "head": 32
         }
       },
       "feeder_heifers": {
-        "3_4": {
-          "avg": 469.48,
-          "low": 455.0,
-          "high": 490.0,
-          "head": 18
+        "4_5": {
+          "avg": 414.5,
+          "low": 395.0,
+          "high": 450.0,
+          "head": 31
         },
         "5_6": {
-          "avg": 379.34,
-          "low": 345.0,
-          "high": 420.0,
-          "head": 322
+          "avg": 369.66,
+          "low": 347.0,
+          "high": 412.5,
+          "head": 97
+        },
+        "3_4": {
+          "avg": 453.79,
+          "low": 445.0,
+          "high": 460.0,
+          "head": 30
         },
         "6_7": {
-          "avg": 344.55,
-          "low": 330.0,
-          "high": 370.0,
-          "head": 273
-        },
-        "7_8": {
-          "avg": 326.24,
-          "low": 319.0,
-          "high": 333.0,
-          "head": 142
-        },
-        "4_5": {
-          "avg": 437.68,
-          "low": 407.5,
-          "high": 490.0,
-          "head": 208
+          "avg": 330.93,
+          "low": 317.5,
+          "high": 333.5,
+          "head": 99
         }
       },
       "slaughter_cows": null,
-      "five_wt_steer_avg": 431.73,
+      "five_wt_steer_avg": 403.12,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -7347,89 +7410,77 @@
       "state": "MS",
       "lat": 31.5806,
       "lon": -90.4434,
-      "sale_date": "2026-12-01",
-      "receipts": 833,
+      "sale_date": "2026-12-08",
+      "receipts": 476,
       "feeder_steers": {
-        "5_6": {
-          "avg": 401.94,
-          "low": 393.0,
-          "high": 425.0,
+        "6_7": {
+          "avg": 369.8,
+          "low": 360.0,
+          "high": 380.0,
+          "head": 4
+        },
+        "3_4": {
+          "avg": 601.47,
+          "low": 580.0,
+          "high": 610.0,
           "head": 4
         },
         "4_5": {
-          "avg": 495.11,
+          "avg": 502.32,
           "low": 490.0,
-          "high": 510.0,
-          "head": 30
-        },
-        "6_7": {
-          "avg": 344.24,
-          "low": 339.0,
-          "high": 349.0,
-          "head": 37
-        },
-        "3_4": {
-          "avg": 586.39,
-          "low": 575.0,
-          "high": 602.0,
-          "head": 8
+          "high": 515.0,
+          "head": 10
         },
         "7_8": {
-          "avg": 329.33,
-          "low": 325.0,
-          "high": 335.0,
-          "head": 3
+          "avg": 316.73,
+          "low": 310.0,
+          "high": 325.0,
+          "head": 4
         },
-        "8_9": {
-          "avg": 304.0,
-          "low": 304.0,
-          "high": 304.0,
-          "head": 1
+        "5_6": {
+          "avg": 431.94,
+          "low": 420.0,
+          "high": 470.0,
+          "head": 9
         }
       },
       "feeder_heifers": {
-        "8_9": {
-          "avg": 281.0,
-          "low": 281.0,
-          "high": 281.0,
-          "head": 1
-        },
-        "4_5": {
-          "avg": 403.9,
-          "low": 395.0,
-          "high": 413.0,
-          "head": 12
-        },
-        "6_7": {
-          "avg": 334.29,
-          "low": 330.0,
-          "high": 343.0,
-          "head": 3
-        },
-        "5_6": {
-          "avg": 345.96,
-          "low": 342.0,
-          "high": 363.0,
-          "head": 26
-        },
-        "7_8": {
-          "avg": 304.29,
-          "low": 300.0,
-          "high": 309.0,
+        "3_4": {
+          "avg": 490.18,
+          "low": 470.0,
+          "high": 505.0,
           "head": 4
         },
-        "3_4": {
-          "avg": 462.48,
-          "low": 455.0,
-          "high": 480.0,
-          "head": 6
+        "4_5": {
+          "avg": 414.56,
+          "low": 410.0,
+          "high": 430.0,
+          "head": 17
+        },
+        "5_6": {
+          "avg": 358.96,
+          "low": 355.0,
+          "high": 365.0,
+          "head": 5
+        },
+        "7_8": {
+          "avg": 271.64,
+          "low": 270.0,
+          "high": 275.0,
+          "head": 3
+        },
+        "6_7": {
+          "avg": 302.86,
+          "low": 300.0,
+          "high": 310.0,
+          "head": 7
         }
       },
       "slaughter_cows": {
-        "avg": 113.91,
-        "head": 71
+        "avg": 117.55,
+        "head": 46
       },
-      "five_wt_steer_avg": 401.94,
+      "five_wt_steer_avg": 431.94,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -8074,65 +8125,77 @@
       "state": "MS",
       "lat": 31.1172,
       "lon": -90.1449,
-      "sale_date": "2026-12-01",
-      "receipts": 489,
+      "sale_date": "2026-12-08",
+      "receipts": 359,
       "feeder_steers": {
-        "5_6": {
-          "avg": 353.64,
-          "low": 332.0,
-          "high": 380.0,
-          "head": 8
-        },
         "4_5": {
-          "avg": 455.0,
-          "low": 455.0,
-          "high": 455.0,
-          "head": 1
+          "avg": 453.67,
+          "low": 430.0,
+          "high": 475.0,
+          "head": 9
         },
         "3_4": {
-          "avg": 493.84,
-          "low": 455.0,
-          "high": 520.0,
-          "head": 10
+          "avg": 519.49,
+          "low": 490.0,
+          "high": 540.0,
+          "head": 9
+        },
+        "6_7": {
+          "avg": 331.19,
+          "low": 325.0,
+          "high": 336.0,
+          "head": 6
+        },
+        "5_6": {
+          "avg": 377.23,
+          "low": 347.5,
+          "high": 400.0,
+          "head": 8
         }
       },
       "feeder_heifers": {
         "4_5": {
-          "avg": 383.32,
-          "low": 350.0,
-          "high": 435.0,
-          "head": 9
-        },
-        "5_6": {
-          "avg": 335.25,
-          "low": 310.0,
-          "high": 362.0,
-          "head": 9
-        },
-        "6_7": {
-          "avg": 295.62,
-          "low": 282.5,
-          "high": 303.0,
-          "head": 5
+          "avg": 384.34,
+          "low": 352.5,
+          "high": 425.0,
+          "head": 8
         },
         "3_4": {
-          "avg": 444.6,
-          "low": 423.0,
-          "high": 480.0,
+          "avg": 435.41,
+          "low": 419.0,
+          "high": 460.0,
+          "head": 6
+        },
+        "6_7": {
+          "avg": 304.53,
+          "low": 285.0,
+          "high": 320.0,
+          "head": 4
+        },
+        "5_6": {
+          "avg": 336.09,
+          "low": 326.0,
+          "high": 350.0,
           "head": 8
         },
         "7_8": {
-          "avg": 289.37,
-          "low": 280.0,
-          "high": 299.0,
+          "avg": 261.03,
+          "low": 245.0,
+          "high": 280.0,
+          "head": 4
+        },
+        "8_9": {
+          "avg": 240.12,
+          "low": 230.0,
+          "high": 250.0,
           "head": 2
         }
       },
       "slaughter_cows": {
-        "avg": 114.85,
-        "head": 39
+        "avg": 117.68,
+        "head": 26
       },
-      "five_wt_steer_avg": 353.64,
+      "five_wt_steer_avg": 377.23,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -10726,86 +10789,86 @@
       "state": "OK",
       "lat": 36.8151,
       "lon": -100.5235,
-      "sale_date": "2026-12-01",
-      "receipts": 5910,
+      "sale_date": "2026-12-08",
+      "receipts": 4694,
       "feeder_steers": {
-        "4_5": {
-          "avg": 530.62,
-          "low": 485.0,
-          "high": 564.0,
-          "head": 41
-        },
-        "6_7": {
-          "avg": 391.48,
-          "low": 360.0,
-          "high": 431.0,
-          "head": 592
-        },
         "3_4": {
-          "avg": 566.35,
+          "avg": 563.7,
           "low": 545.0,
-          "high": 635.0,
-          "head": 44
-        },
-        "7_8": {
-          "avg": 359.05,
-          "low": 356.0,
-          "high": 372.0,
-          "head": 344
-        },
-        "5_6": {
-          "avg": 459.3,
-          "low": 437.0,
-          "high": 502.0,
-          "head": 376
+          "high": 590.0,
+          "head": 19
         },
         "8_9": {
-          "avg": 345.52,
-          "low": 338.0,
-          "high": 349.0,
-          "head": 255
+          "avg": 336.3,
+          "low": 315.0,
+          "high": 345.5,
+          "head": 76
+        },
+        "4_5": {
+          "avg": 513.95,
+          "low": 502.5,
+          "high": 545.0,
+          "head": 143
+        },
+        "6_7": {
+          "avg": 380.56,
+          "low": 349.0,
+          "high": 412.0,
+          "head": 437
+        },
+        "5_6": {
+          "avg": 451.73,
+          "low": 415.0,
+          "high": 507.5,
+          "head": 193
+        },
+        "7_8": {
+          "avg": 342.51,
+          "low": 324.0,
+          "high": 360.0,
+          "head": 405
         }
       },
       "feeder_heifers": {
-        "7_8": {
-          "avg": 325.71,
-          "low": 307.0,
-          "high": 342.0,
-          "head": 70
-        },
-        "3_4": {
-          "avg": 460.8,
-          "low": 440.0,
-          "high": 500.0,
-          "head": 31
-        },
-        "6_7": {
-          "avg": 340.55,
-          "low": 300.0,
-          "high": 369.0,
-          "head": 170
+        "5_6": {
+          "avg": 394.61,
+          "low": 365.0,
+          "high": 418.0,
+          "head": 225
         },
         "4_5": {
-          "avg": 452.48,
-          "low": 407.5,
-          "high": 495.0,
-          "head": 127
-        },
-        "5_6": {
-          "avg": 402.06,
-          "low": 381.0,
-          "high": 420.0,
-          "head": 324
+          "avg": 418.15,
+          "low": 401.0,
+          "high": 460.0,
+          "head": 151
         },
         "8_9": {
-          "avg": 317.5,
-          "low": 317.5,
-          "high": 317.5,
-          "head": 6
+          "avg": 291.61,
+          "low": 274.0,
+          "high": 307.0,
+          "head": 200
+        },
+        "3_4": {
+          "avg": 474.45,
+          "low": 460.0,
+          "high": 486.0,
+          "head": 63
+        },
+        "6_7": {
+          "avg": 333.53,
+          "low": 312.5,
+          "high": 349.0,
+          "head": 373
+        },
+        "7_8": {
+          "avg": 317.39,
+          "low": 305.0,
+          "high": 327.5,
+          "head": 279
         }
       },
       "slaughter_cows": null,
-      "five_wt_steer_avg": 459.3,
+      "five_wt_steer_avg": 451.73,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -11929,89 +11992,89 @@
       "state": "TN",
       "lat": 35.4568,
       "lon": -84.6045,
-      "sale_date": "2026-12-01",
-      "receipts": 765,
+      "sale_date": "2026-12-08",
+      "receipts": 675,
       "feeder_steers": {
         "6_7": {
-          "avg": 322.92,
-          "low": 300.0,
-          "high": 350.0,
-          "head": 41
-        },
-        "4_5": {
-          "avg": 425.17,
-          "low": 380.0,
-          "high": 495.0,
-          "head": 28
-        },
-        "3_4": {
-          "avg": 461.13,
-          "low": 445.0,
-          "high": 480.0,
-          "head": 19
+          "avg": 332.26,
+          "low": 305.0,
+          "high": 360.0,
+          "head": 36
         },
         "5_6": {
-          "avg": 377.11,
-          "low": 335.0,
-          "high": 415.0,
-          "head": 44
-        },
-        "8_9": {
-          "avg": 286.8,
-          "low": 270.0,
-          "high": 291.0,
-          "head": 10
+          "avg": 389.81,
+          "low": 360.0,
+          "high": 420.0,
+          "head": 26
         },
         "7_8": {
-          "avg": 312.82,
-          "low": 300.0,
-          "high": 322.5,
-          "head": 14
+          "avg": 306.47,
+          "low": 280.0,
+          "high": 332.0,
+          "head": 70
+        },
+        "4_5": {
+          "avg": 435.43,
+          "low": 370.0,
+          "high": 455.0,
+          "head": 12
+        },
+        "3_4": {
+          "avg": 483.34,
+          "low": 470.0,
+          "high": 530.0,
+          "head": 6
+        },
+        "8_9": {
+          "avg": 288.6,
+          "low": 265.0,
+          "high": 302.5,
+          "head": 11
         }
       },
       "feeder_heifers": {
         "5_6": {
-          "avg": 316.31,
-          "low": 260.0,
-          "high": 355.0,
-          "head": 48
-        },
-        "7_8": {
-          "avg": 250.48,
-          "low": 225.0,
-          "high": 295.0,
-          "head": 13
-        },
-        "3_4": {
-          "avg": 377.84,
-          "low": 340.0,
-          "high": 440.0,
-          "head": 38
-        },
-        "6_7": {
-          "avg": 283.16,
-          "low": 250.0,
-          "high": 310.0,
-          "head": 31
+          "avg": 289.6,
+          "low": 255.0,
+          "high": 345.0,
+          "head": 28
         },
         "4_5": {
-          "avg": 356.0,
-          "low": 300.0,
-          "high": 385.0,
-          "head": 53
+          "avg": 344.34,
+          "low": 320.0,
+          "high": 390.0,
+          "head": 30
+        },
+        "7_8": {
+          "avg": 277.89,
+          "low": 235.0,
+          "high": 291.5,
+          "head": 55
+        },
+        "6_7": {
+          "avg": 256.99,
+          "low": 230.0,
+          "high": 280.0,
+          "head": 30
+        },
+        "3_4": {
+          "avg": 394.13,
+          "low": 365.0,
+          "high": 430.0,
+          "head": 19
         },
         "8_9": {
-          "avg": 230.03,
-          "low": 215.0,
-          "high": 250.0,
-          "head": 3
+          "avg": 225.0,
+          "low": 225.0,
+          "high": 225.0,
+          "head": 1
         }
       },
       "slaughter_cows": {
-        "avg": 109.41,
-        "head": 121
+        "avg": 110.31,
+        "head": 113
       },
-      "five_wt_steer_avg": 377.11,
+      "five_wt_steer_avg": 389.81,
       "grade_used": "medium and large 1-2",
       "grade_fallback": true
     },
@@ -13594,89 +13657,83 @@
       "state": "UT",
       "lat": 38.9388,
       "lon": -111.8652,
-      "sale_date": "2026-12-01",
-      "receipts": 1389,
+      "sale_date": "2026-12-08",
+      "receipts": 1190,
       "feeder_steers": {
-        "3_4": {
-          "avg": 472.46,
-          "low": 455.0,
-          "high": 510.0,
-          "head": 20
-        },
-        "7_8": {
-          "avg": 329.0,
-          "low": 317.5,
-          "high": 346.0,
-          "head": 88
-        },
         "4_5": {
-          "avg": 464.44,
-          "low": 430.0,
-          "high": 510.0,
-          "head": 51
-        },
-        "8_9": {
-          "avg": 329.29,
-          "low": 310.0,
-          "high": 330.5,
-          "head": 61
-        },
-        "5_6": {
-          "avg": 413.93,
-          "low": 375.0,
-          "high": 446.0,
-          "head": 52
+          "avg": 475.89,
+          "low": 461.0,
+          "high": 500.0,
+          "head": 53
         },
         "6_7": {
-          "avg": 365.2,
-          "low": 340.0,
-          "high": 406.0,
-          "head": 146
+          "avg": 356.49,
+          "low": 335.0,
+          "high": 400.0,
+          "head": 195
+        },
+        "7_8": {
+          "avg": 334.84,
+          "low": 307.5,
+          "high": 343.0,
+          "head": 79
+        },
+        "3_4": {
+          "avg": 395.92,
+          "low": 240.0,
+          "high": 485.0,
+          "head": 10
+        },
+        "5_6": {
+          "avg": 404.99,
+          "low": 385.0,
+          "high": 440.0,
+          "head": 155
         }
       },
       "feeder_heifers": {
         "3_4": {
-          "avg": 471.05,
-          "low": 400.0,
-          "high": 550.0,
-          "head": 34
-        },
-        "6_7": {
-          "avg": 343.56,
-          "low": 320.0,
-          "high": 365.0,
-          "head": 118
-        },
-        "5_6": {
-          "avg": 387.72,
-          "low": 350.0,
-          "high": 420.0,
-          "head": 94
+          "avg": 480.79,
+          "low": 465.0,
+          "high": 525.0,
+          "head": 44
         },
         "4_5": {
-          "avg": 455.26,
-          "low": 405.0,
-          "high": 490.0,
-          "head": 42
+          "avg": 429.59,
+          "low": 395.0,
+          "high": 465.0,
+          "head": 99
         },
-        "8_9": {
-          "avg": 307.0,
-          "low": 307.0,
-          "high": 307.0,
-          "head": 4
+        "6_7": {
+          "avg": 342.42,
+          "low": 325.0,
+          "high": 351.0,
+          "head": 150
+        },
+        "5_6": {
+          "avg": 378.49,
+          "low": 350.0,
+          "high": 407.0,
+          "head": 66
         },
         "7_8": {
-          "avg": 321.18,
-          "low": 307.5,
-          "high": 338.0,
-          "head": 47
+          "avg": 324.09,
+          "low": 312.5,
+          "high": 330.0,
+          "head": 6
+        },
+        "8_9": {
+          "avg": 244.18,
+          "low": 240.0,
+          "high": 265.0,
+          "head": 6
         }
       },
       "slaughter_cows": {
-        "avg": 126.11,
-        "head": 281
+        "avg": 148.36,
+        "head": 219
       },
-      "five_wt_steer_avg": 413.93,
+      "five_wt_steer_avg": 404.99,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
