@@ -1,29 +1,29 @@
 {
-  "fetched": "2026-12-10T08:38:33Z",
+  "fetched": "2026-12-11T09:54:45Z",
   "note": "Public AMS PDFs parsed via pdftotext. Sorghum from TX/KS daily grain bids; barley from MT daily; DDGs from weekly national grain co-products report; rice from weekly national rice summary. Closes freshness audit items 8-9.",
   "sorghum_tx": {
     "slug": "2711",
     "source": "Texas Daily Grain Bids",
     "frequency": "daily",
     "unit": "$/bu",
-    "report_date": "2026-12-09",
-    "avg": 4.455,
+    "report_date": "2026-12-10",
+    "avg": 4.365,
     "rows": [
       {
         "region": "North Panhandle",
-        "price": 4.03
+        "price": 3.94
       },
       {
         "region": "Central Panhandle",
-        "price": 4.355
+        "price": 4.265
       },
       {
         "region": "South Panhandle",
-        "price": 4.405
+        "price": 4.315
       },
       {
         "region": "South Plains",
-        "price": 5.03
+        "price": 4.94
       }
     ]
   },
@@ -32,40 +32,40 @@
     "source": "Kansas Daily Grain Bids",
     "frequency": "daily",
     "unit": "$/bu",
-    "report_date": "2026-12-09",
-    "avg": 3.8105,
+    "report_date": "2026-12-10",
+    "avg": 3.7214,
     "rows": [
       {
         "region": "Northwest",
-        "price": 3.8237
+        "price": 3.7412
       },
       {
         "region": "Southwest",
-        "price": 3.93
+        "price": 3.84
       },
       {
         "region": "South",
-        "price": 3.855
+        "price": 3.765
       },
       {
         "region": "West",
-        "price": 3.855
+        "price": 3.765
       },
       {
         "region": "Central",
-        "price": 3.805
+        "price": 3.715
       },
       {
         "region": "Southeast",
-        "price": 3.705
+        "price": 3.615
       },
       {
         "region": "North",
-        "price": 3.655
+        "price": 3.565
       },
       {
         "region": "East",
-        "price": 3.855
+        "price": 3.765
       }
     ]
   },
