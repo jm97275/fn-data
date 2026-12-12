@@ -1,59 +1,59 @@
 {
-  "fetched": "2026-12-11T10:02:49Z",
-  "report_date": "2026-12-01",
+  "fetched": "2026-12-12T07:59:04Z",
+  "report_date": "2026-12-08",
   "commodities": {
     "live_cattle": {
-      "spec_net": 40732,
-      "spec_net_prior": 44208,
-      "spec_net_change": -3476,
-      "commercial_net": -27555,
-      "open_interest": 414469,
-      "spec_pct_of_oi": 9.8,
+      "spec_net": 30361,
+      "spec_net_prior": 40732,
+      "spec_net_change": -10371,
+      "commercial_net": -19265,
+      "open_interest": 396811,
+      "spec_pct_of_oi": 7.7,
       "signal": "specs trimming longs"
     },
     "feeder_cattle": {
-      "spec_net": 3057,
-      "spec_net_prior": 3959,
-      "spec_net_change": -902,
-      "commercial_net": -248,
-      "open_interest": 84277,
-      "spec_pct_of_oi": 3.6,
-      "signal": "specs trimming longs"
+      "spec_net": -2777,
+      "spec_net_prior": 3057,
+      "spec_net_change": -5834,
+      "commercial_net": 3901,
+      "open_interest": 89721,
+      "spec_pct_of_oi": -3.1,
+      "signal": "specs adding shorts"
     },
     "corn": {
-      "spec_net": -72186,
-      "spec_net_prior": -85319,
-      "spec_net_change": 13133,
-      "commercial_net": 25528,
-      "open_interest": 2231256,
-      "spec_pct_of_oi": -3.2,
-      "signal": "specs covering shorts"
+      "spec_net": -95516,
+      "spec_net_prior": -72186,
+      "spec_net_change": -23330,
+      "commercial_net": 49214,
+      "open_interest": 2233534,
+      "spec_pct_of_oi": -4.3,
+      "signal": "specs adding shorts"
     },
     "soybeans": {
-      "spec_net": 145616,
-      "spec_net_prior": 130441,
-      "spec_net_change": 15175,
-      "commercial_net": -130234,
-      "open_interest": 1186724,
-      "spec_pct_of_oi": 12.3,
-      "signal": "specs adding longs"
+      "spec_net": 131786,
+      "spec_net_prior": 145616,
+      "spec_net_change": -13830,
+      "commercial_net": -122020,
+      "open_interest": 1174205,
+      "spec_pct_of_oi": 11.2,
+      "signal": "specs trimming longs"
     },
     "wheat": {
-      "spec_net": -72479,
-      "spec_net_prior": -77649,
-      "spec_net_change": 5170,
-      "commercial_net": 69949,
-      "open_interest": 552292,
-      "spec_pct_of_oi": -13.1,
-      "signal": "specs covering shorts"
+      "spec_net": -75552,
+      "spec_net_prior": -72479,
+      "spec_net_change": -3073,
+      "commercial_net": 70317,
+      "open_interest": 581560,
+      "spec_pct_of_oi": -13.0,
+      "signal": "specs adding shorts"
     },
     "lean_hogs": {
-      "spec_net": -55622,
-      "spec_net_prior": -60259,
-      "spec_net_change": 4637,
-      "commercial_net": 54050,
-      "open_interest": 482109,
-      "spec_pct_of_oi": -11.5,
+      "spec_net": -54691,
+      "spec_net_prior": -55622,
+      "spec_net_change": 931,
+      "commercial_net": 52495,
+      "open_interest": 470799,
+      "spec_pct_of_oi": -11.6,
       "signal": "specs covering shorts"
     }
   }

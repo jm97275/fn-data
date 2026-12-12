@@ -1,29 +1,29 @@
 {
-  "fetched": "2026-12-11T09:54:45Z",
+  "fetched": "2026-12-12T07:49:56Z",
   "note": "Public AMS PDFs parsed via pdftotext. Sorghum from TX/KS daily grain bids; barley from MT daily; DDGs from weekly national grain co-products report; rice from weekly national rice summary. Closes freshness audit items 8-9.",
   "sorghum_tx": {
     "slug": "2711",
     "source": "Texas Daily Grain Bids",
     "frequency": "daily",
     "unit": "$/bu",
-    "report_date": "2026-12-10",
-    "avg": 4.365,
+    "report_date": "2026-12-11",
+    "avg": 4.34,
     "rows": [
       {
         "region": "North Panhandle",
-        "price": 3.94
+        "price": 3.915
       },
       {
         "region": "Central Panhandle",
-        "price": 4.265
+        "price": 4.24
       },
       {
         "region": "South Panhandle",
-        "price": 4.315
+        "price": 4.29
       },
       {
         "region": "South Plains",
-        "price": 4.94
+        "price": 4.915
       }
     ]
   },
@@ -32,40 +32,54 @@
     "source": "Kansas Daily Grain Bids",
     "frequency": "daily",
     "unit": "$/bu",
-    "report_date": "2026-12-10",
-    "avg": 3.7214,
+    "report_date": "2026-12-11",
+    "avg": 3.7014,
     "rows": [
       {
         "region": "Northwest",
-        "price": 3.7412
+        "price": 3.7062
       },
       {
         "region": "Southwest",
-        "price": 3.84
+        "price": 3.815
       },
       {
         "region": "South",
-        "price": 3.765
+        "price": 3.79
       },
       {
         "region": "West",
-        "price": 3.765
+        "price": 3.74
       },
       {
         "region": "Central",
-        "price": 3.715
+        "price": 3.69
       },
       {
         "region": "Southeast",
-        "price": 3.615
+        "price": 3.59
       },
       {
         "region": "North",
-        "price": 3.565
+        "price": 3.54
       },
       {
         "region": "East",
-        "price": 3.765
+        "price": 3.74
+      }
+    ]
+  },
+  "barley_mt": {
+    "slug": "2771",
+    "source": "Montana Daily Elevator Grain Bids",
+    "frequency": "daily",
+    "unit": "$/bu",
+    "report_date": "2026-12-11",
+    "avg": 3.49,
+    "rows": [
+      {
+        "region": "Golden Triangle",
+        "price": 3.49
       }
     ]
   },
@@ -192,20 +206,6 @@
       {
         "region": "Texas",
         "price": 41.0
-      }
-    ]
-  },
-  "barley_mt": {
-    "slug": "2771",
-    "source": "Montana Daily Elevator Grain Bids",
-    "frequency": "daily",
-    "unit": "$/bu",
-    "report_date": "2026-10-30",
-    "avg": 3.64,
-    "rows": [
-      {
-        "region": "Golden Triangle",
-        "price": 3.64
       }
     ]
   }
