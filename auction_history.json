@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-12",
-  "latest_sale": "2026-12-11",
+  "updated": "2026-12-13",
+  "latest_sale": "2026-12-12",
   "windows": {
     "this_week": [
-      "2026-12-06",
-      "2026-12-12"
+      "2026-12-07",
+      "2026-12-13"
     ],
     "avg_4wk": [
-      "2026-11-15",
-      "2026-12-12"
+      "2026-11-16",
+      "2026-12-13"
     ],
     "year_ago": [
-      "2025-12-07",
-      "2025-12-13"
+      "2025-12-08",
+      "2025-12-14"
     ]
   },
   "method": "$/cwt, head-weighted across market sales in each window; Medium and Large 1 rows only (no fallback grades), captured since 2026-10-10T15:27:56Z. Regions: all_markets, then states.",
@@ -22,21 +22,21 @@
   "regions": {
     "all_markets": {
       "this_week": {
-        "steers_500_600": 426.01,
-        "steers_600_700": 378.81,
-        "heifers_500_600": 371.46
+        "steers_500_600": 425.97,
+        "steers_600_700": 378.79,
+        "heifers_500_600": 371.15
       },
       "avg_4wk": {
-        "steers_500_600": 434.47,
-        "steers_600_700": 387.68,
-        "heifers_500_600": 379.52
+        "steers_500_600": 434.46,
+        "steers_600_700": 387.67,
+        "heifers_500_600": 379.43
       },
       "year_ago": {
         "steers_500_600": null,
         "steers_600_700": null,
         "heifers_500_600": null
       },
-      "markets": 128
+      "markets": 130
     },
     "al": {
       "this_week": {
@@ -346,21 +346,21 @@
     },
     "tn": {
       "this_week": {
-        "steers_500_600": 385.74,
-        "steers_600_700": 352.25,
-        "heifers_500_600": 338.37
+        "steers_500_600": 386.27,
+        "steers_600_700": 351.88,
+        "heifers_500_600": 336.01
       },
       "avg_4wk": {
-        "steers_500_600": 383.93,
-        "steers_600_700": 348.76,
-        "heifers_500_600": 334.45
+        "steers_500_600": 384.18,
+        "steers_600_700": 348.62,
+        "heifers_500_600": 333.48
       },
       "year_ago": {
         "steers_500_600": null,
         "steers_600_700": null,
         "heifers_500_600": null
       },
-      "markets": 7
+      "markets": 9
     },
     "tx": {
       "this_week": {
