@@ -1,29 +1,29 @@
 {
-  "fetched": "2026-12-13T08:18:03Z",
+  "fetched": "2026-12-15T12:11:18Z",
   "note": "Public AMS PDFs parsed via pdftotext. Sorghum from TX/KS daily grain bids; barley from MT daily; DDGs from weekly national grain co-products report; rice from weekly national rice summary. Closes freshness audit items 8-9.",
   "sorghum_tx": {
     "slug": "2711",
     "source": "Texas Daily Grain Bids",
     "frequency": "daily",
     "unit": "$/bu",
-    "report_date": "2026-12-11",
-    "avg": 4.34,
+    "report_date": "2026-12-14",
+    "avg": 4.275,
     "rows": [
       {
         "region": "North Panhandle",
-        "price": 3.915
+        "price": 3.925
       },
       {
         "region": "Central Panhandle",
-        "price": 4.24
+        "price": 4.05
       },
       {
         "region": "South Panhandle",
-        "price": 4.29
+        "price": 4.2
       },
       {
         "region": "South Plains",
-        "price": 4.915
+        "price": 4.925
       }
     ]
   },
@@ -32,40 +32,40 @@
     "source": "Kansas Daily Grain Bids",
     "frequency": "daily",
     "unit": "$/bu",
-    "report_date": "2026-12-11",
-    "avg": 3.7014,
+    "report_date": "2026-12-14",
+    "avg": 3.7158,
     "rows": [
       {
         "region": "Northwest",
-        "price": 3.7062
+        "price": 3.7012
       },
       {
         "region": "Southwest",
-        "price": 3.815
+        "price": 3.825
       },
       {
         "region": "South",
-        "price": 3.79
+        "price": 3.8
       },
       {
         "region": "West",
-        "price": 3.74
+        "price": 3.75
       },
       {
         "region": "Central",
-        "price": 3.69
+        "price": 3.7
       },
       {
         "region": "Southeast",
-        "price": 3.59
+        "price": 3.6
       },
       {
         "region": "North",
-        "price": 3.54
+        "price": 3.6
       },
       {
         "region": "East",
-        "price": 3.74
+        "price": 3.75
       }
     ]
   },
@@ -74,7 +74,7 @@
     "source": "Montana Daily Elevator Grain Bids",
     "frequency": "daily",
     "unit": "$/bu",
-    "report_date": "2026-12-11",
+    "report_date": "2026-12-14",
     "avg": 3.49,
     "rows": [
       {
@@ -88,44 +88,44 @@
     "source": "National Weekly Grain Co-Products Report",
     "frequency": "weekly",
     "unit": "$/ton",
-    "report_date": "2026-11-30",
-    "avg_dried": 186.32,
+    "report_date": "2026-12-07",
+    "avg_dried": 187.93,
     "rows_dried": [
       {
         "region": "Illinois",
-        "price": 214.0
+        "price": 208.5
       },
       {
         "region": "Indiana",
-        "price": 178.5
+        "price": 179.88
       },
       {
         "region": "Iowa",
-        "price": 160.15
+        "price": 161.54
       },
       {
         "region": "Kansas",
-        "price": 230.0
+        "price": 240.0
       },
       {
         "region": "Michigan",
-        "price": 177.63
+        "price": 179.25
       },
       {
         "region": "Minnesota",
-        "price": 165.0
+        "price": 167.0
       },
       {
         "region": "Missouri",
-        "price": 207.5
+        "price": 210.0
       },
       {
         "region": "Nebraska",
-        "price": 186.67
+        "price": 190.33
       },
       {
         "region": "Ohio",
-        "price": 183.25
+        "price": 183.88
       },
       {
         "region": "South Dakota",
@@ -136,11 +136,11 @@
         "price": 168.5
       }
     ],
-    "avg_wet": 62.14,
+    "avg_wet": 59.83,
     "rows_wet": [
       {
         "region": "Iowa",
-        "price": 70.0
+        "price": 55.0
       },
       {
         "region": "Kansas",
@@ -156,7 +156,7 @@
       },
       {
         "region": "Nebraska",
-        "price": 58.5
+        "price": 59.67
       },
       {
         "region": "South Dakota",
@@ -169,7 +169,7 @@
     "source": "Weekly National Rice Summary",
     "frequency": "weekly",
     "unit": "$/cwt",
-    "report_date": "2026-12-07",
+    "report_date": "2026-12-14",
     "avg_long": 34.56,
     "rows_long": [
       {
