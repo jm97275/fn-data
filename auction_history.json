@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-16",
-  "latest_sale": "2026-12-15",
+  "latest_sale": "2026-12-16",
   "windows": {
     "this_week": [
       "2026-12-10",
@@ -22,21 +22,21 @@
   "regions": {
     "all_markets": {
       "this_week": {
-        "steers_500_600": 424.38,
-        "steers_600_700": 375.36,
-        "heifers_500_600": 368.33
+        "steers_500_600": 423.46,
+        "steers_600_700": 374.45,
+        "heifers_500_600": 368.45
       },
       "avg_4wk": {
-        "steers_500_600": 433.17,
-        "steers_600_700": 386.44,
-        "heifers_500_600": 377.91
+        "steers_500_600": 432.9,
+        "steers_600_700": 386.08,
+        "heifers_500_600": 377.77
       },
       "year_ago": {
         "steers_500_600": null,
         "steers_600_700": null,
         "heifers_500_600": null
       },
-      "markets": 97
+      "markets": 111
     },
     "al": {
       "this_week": {
@@ -58,12 +58,12 @@
     },
     "ar": {
       "this_week": {
-        "steers_500_600": 382.58,
-        "steers_600_700": 337.8,
+        "steers_500_600": 385.14,
+        "steers_600_700": 339.06,
         "heifers_500_600": 349.96
       },
       "avg_4wk": {
-        "steers_500_600": 415.23,
+        "steers_500_600": 415.12,
         "steers_600_700": 360.07,
         "heifers_500_600": 361.78
       },
@@ -72,7 +72,7 @@
         "steers_600_700": null,
         "heifers_500_600": null
       },
-      "markets": 2
+      "markets": 3
     },
     "co": {
       "this_week": {
@@ -112,39 +112,39 @@
     },
     "ga": {
       "this_week": {
-        "steers_500_600": 399.02,
-        "steers_600_700": 352.37,
-        "heifers_500_600": 316.77
+        "steers_500_600": 395.76,
+        "steers_600_700": 351.18,
+        "heifers_500_600": 316.71
       },
       "avg_4wk": {
-        "steers_500_600": 386.98,
-        "steers_600_700": 351.02,
-        "heifers_500_600": 330.16
+        "steers_500_600": 386.6,
+        "steers_600_700": 350.64,
+        "heifers_500_600": 329.84
       },
       "year_ago": {
         "steers_500_600": null,
         "steers_600_700": null,
         "heifers_500_600": null
       },
-      "markets": 8
+      "markets": 9
     },
     "ia": {
       "this_week": {
-        "steers_500_600": 413.4,
-        "steers_600_700": 369.57,
-        "heifers_500_600": 373.94
+        "steers_500_600": 411.4,
+        "steers_600_700": 366.41,
+        "heifers_500_600": 372.46
       },
       "avg_4wk": {
-        "steers_500_600": 423.08,
-        "steers_600_700": 378.64,
-        "heifers_500_600": 380.38
+        "steers_500_600": 422.6,
+        "steers_600_700": 377.74,
+        "heifers_500_600": 379.96
       },
       "year_ago": {
         "steers_500_600": null,
         "steers_600_700": null,
         "heifers_500_600": null
       },
-      "markets": 4
+      "markets": 5
     },
     "ks": {
       "this_week": {
@@ -166,31 +166,31 @@
     },
     "mo": {
       "this_week": {
-        "steers_500_600": 411.98,
-        "steers_600_700": 368.57,
-        "heifers_500_600": 364.67
+        "steers_500_600": 411.02,
+        "steers_600_700": 367.83,
+        "heifers_500_600": 363.83
       },
       "avg_4wk": {
-        "steers_500_600": 421.78,
-        "steers_600_700": 375.05,
-        "heifers_500_600": 376.29
+        "steers_500_600": 421.46,
+        "steers_600_700": 374.79,
+        "heifers_500_600": 375.87
       },
       "year_ago": {
         "steers_500_600": null,
         "steers_600_700": null,
         "heifers_500_600": null
       },
-      "markets": 14
+      "markets": 18
     },
     "ms": {
       "this_week": {
-        "steers_500_600": 365.78,
-        "steers_600_700": 329.73,
-        "heifers_500_600": 320.04
+        "steers_500_600": 364.4,
+        "steers_600_700": 329.11,
+        "heifers_500_600": 320.17
       },
       "avg_4wk": {
-        "steers_500_600": 369.34,
-        "steers_600_700": 332.69,
+        "steers_500_600": 369.04,
+        "steers_600_700": 332.56,
         "heifers_500_600": 327.57
       },
       "year_ago": {
@@ -198,7 +198,7 @@
         "steers_600_700": null,
         "heifers_500_600": null
       },
-      "markets": 10
+      "markets": 11
     },
     "mt": {
       "this_week": {
@@ -220,39 +220,39 @@
     },
     "nc": {
       "this_week": {
-        "steers_500_600": 355.12,
-        "steers_600_700": 326.94,
-        "heifers_500_600": 293.86
+        "steers_500_600": 353.6,
+        "steers_600_700": 326.51,
+        "heifers_500_600": 295.77
       },
       "avg_4wk": {
-        "steers_500_600": 356.07,
-        "steers_600_700": 326.63,
-        "heifers_500_600": 309.94
+        "steers_500_600": 355.8,
+        "steers_600_700": 326.56,
+        "heifers_500_600": 310.11
       },
       "year_ago": {
         "steers_500_600": null,
         "steers_600_700": null,
         "heifers_500_600": null
       },
-      "markets": 5
+      "markets": 6
     },
     "nd": {
       "this_week": {
-        "steers_500_600": 430.82,
-        "steers_600_700": 392.56,
-        "heifers_500_600": 390.01
+        "steers_500_600": 430.93,
+        "steers_600_700": 388.42,
+        "heifers_500_600": 388.09
       },
       "avg_4wk": {
-        "steers_500_600": 438.56,
-        "steers_600_700": 400.57,
-        "heifers_500_600": 396.7
+        "steers_500_600": 438.16,
+        "steers_600_700": 398.52,
+        "heifers_500_600": 395.66
       },
       "year_ago": {
         "steers_500_600": null,
         "steers_600_700": null,
         "heifers_500_600": null
       },
-      "markets": 2
+      "markets": 3
     },
     "ne": {
       "this_week": {
@@ -292,21 +292,21 @@
     },
     "ok": {
       "this_week": {
-        "steers_500_600": 416.84,
-        "steers_600_700": 370.7,
-        "heifers_500_600": 358.57
+        "steers_500_600": 415.29,
+        "steers_600_700": 369.78,
+        "heifers_500_600": 358.15
       },
       "avg_4wk": {
-        "steers_500_600": 435.89,
-        "steers_600_700": 376.67,
-        "heifers_500_600": 370.63
+        "steers_500_600": 435.4,
+        "steers_600_700": 376.35,
+        "heifers_500_600": 370.45
       },
       "year_ago": {
         "steers_500_600": null,
         "steers_600_700": null,
         "heifers_500_600": null
       },
-      "markets": 6
+      "markets": 7
     },
     "sc": {
       "this_week": {
@@ -346,21 +346,21 @@
     },
     "tn": {
       "this_week": {
-        "steers_500_600": 369.58,
-        "steers_600_700": 338.87,
-        "heifers_500_600": 325.39
+        "steers_500_600": 370.1,
+        "steers_600_700": 338.89,
+        "heifers_500_600": 325.46
       },
       "avg_4wk": {
         "steers_500_600": 380.95,
-        "steers_600_700": 349.22,
-        "heifers_500_600": 333.44
+        "steers_600_700": 348.83,
+        "heifers_500_600": 333.28
       },
       "year_ago": {
         "steers_500_600": null,
         "steers_600_700": null,
         "heifers_500_600": null
       },
-      "markets": 7
+      "markets": 10
     },
     "tx": {
       "this_week": {

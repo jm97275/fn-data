@@ -1,59 +1,59 @@
 {
-  "fetched": "2026-12-16T09:11:46Z",
-  "report_date": "2026-12-08",
+  "fetched": "2026-12-16T22:57:29Z",
+  "report_date": "2026-12-14",
   "commodities": {
     "live_cattle": {
-      "spec_net": 30361,
-      "spec_net_prior": 40732,
-      "spec_net_change": -10371,
-      "commercial_net": -19265,
-      "open_interest": 396811,
-      "spec_pct_of_oi": 7.7,
-      "signal": "specs trimming longs"
+      "spec_net": 31781,
+      "spec_net_prior": 30361,
+      "spec_net_change": 1420,
+      "commercial_net": -22319,
+      "open_interest": 403401,
+      "spec_pct_of_oi": 7.9,
+      "signal": "specs adding longs"
     },
     "feeder_cattle": {
-      "spec_net": -2777,
-      "spec_net_prior": 3057,
-      "spec_net_change": -5834,
-      "commercial_net": 3901,
-      "open_interest": 89721,
-      "spec_pct_of_oi": -3.1,
-      "signal": "specs adding shorts"
+      "spec_net": -1506,
+      "spec_net_prior": -2777,
+      "spec_net_change": 1271,
+      "commercial_net": 3308,
+      "open_interest": 92288,
+      "spec_pct_of_oi": -1.6,
+      "signal": "specs covering shorts"
     },
     "corn": {
-      "spec_net": -95516,
-      "spec_net_prior": -72186,
-      "spec_net_change": -23330,
-      "commercial_net": 49214,
-      "open_interest": 2233534,
-      "spec_pct_of_oi": -4.3,
+      "spec_net": -146152,
+      "spec_net_prior": -95516,
+      "spec_net_change": -50636,
+      "commercial_net": 95920,
+      "open_interest": 2305298,
+      "spec_pct_of_oi": -6.3,
       "signal": "specs adding shorts"
     },
     "soybeans": {
-      "spec_net": 131786,
-      "spec_net_prior": 145616,
-      "spec_net_change": -13830,
-      "commercial_net": -122020,
-      "open_interest": 1174205,
+      "spec_net": 134804,
+      "spec_net_prior": 131786,
+      "spec_net_change": 3018,
+      "commercial_net": -123157,
+      "open_interest": 1206841,
       "spec_pct_of_oi": 11.2,
-      "signal": "specs trimming longs"
+      "signal": "specs adding longs"
     },
     "wheat": {
-      "spec_net": -75552,
-      "spec_net_prior": -72479,
-      "spec_net_change": -3073,
-      "commercial_net": 70317,
-      "open_interest": 581560,
-      "spec_pct_of_oi": -13.0,
+      "spec_net": -75649,
+      "spec_net_prior": -75552,
+      "spec_net_change": -97,
+      "commercial_net": 71585,
+      "open_interest": 615764,
+      "spec_pct_of_oi": -12.3,
       "signal": "specs adding shorts"
     },
     "lean_hogs": {
-      "spec_net": -54691,
-      "spec_net_prior": -55622,
-      "spec_net_change": 931,
-      "commercial_net": 52495,
-      "open_interest": 470799,
-      "spec_pct_of_oi": -11.6,
+      "spec_net": -48287,
+      "spec_net_prior": -54691,
+      "spec_net_change": 6404,
+      "commercial_net": 47751,
+      "open_interest": 469705,
+      "spec_pct_of_oi": -10.3,
       "signal": "specs covering shorts"
     }
   }
