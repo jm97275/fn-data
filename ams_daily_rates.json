@@ -1,31 +1,31 @@
 {
-  "effective_date": "2026-12-16",
-  "fetched": "2026-12-17T01:13:17Z",
+  "effective_date": "2026-12-17",
+  "fetched": "2026-12-17T19:56:42Z",
   "source": "USDA AMS Daily Market Rates (ams_3420, FSA PCP reference)",
   "source_url": "https://www.ams.usda.gov/mnreports/ams_3420.txt",
   "note": "Daily grain terminal cash rates published by USDA AMS Warehouse & Commodity Management Division. Used by FSA to compute Posted County Prices for loan redemption. Interior avg excludes export terminals (Gulf, PNW, West Coast, LA) which carry freight-to-port.",
   "commodities": {
     "wheat": {
-      "interior_avg": 6.01,
+      "interior_avg": 5.86,
       "interior_n": 11,
-      "export_avg": 7.96,
+      "export_avg": 7.82,
       "export_n": 10,
-      "all_avg": 6.94,
+      "all_avg": 6.8,
       "all_n": 21,
-      "price": 6.01,
-      "change": 0.12,
-      "prior_date": "2026-12-15"
+      "price": 5.86,
+      "change": -0.15,
+      "prior_date": "2026-12-16"
     },
     "corn": {
-      "interior_avg": 4.56,
+      "interior_avg": 4.5,
       "interior_n": 7,
-      "export_avg": 5.2,
+      "export_avg": 5.12,
       "export_n": 3,
-      "all_avg": 4.75,
+      "all_avg": 4.68,
       "all_n": 10,
-      "price": 4.56,
-      "change": 0.08,
-      "prior_date": "2026-12-15"
+      "price": 4.5,
+      "change": -0.06,
+      "prior_date": "2026-12-16"
     },
     "barley": {
       "interior_avg": 4.08,
@@ -36,40 +36,40 @@
       "all_n": 5,
       "price": 4.08,
       "change": 0.0,
-      "prior_date": "2026-12-15"
+      "prior_date": "2026-12-16"
     },
     "soybeans": {
-      "interior_avg": 12.51,
+      "interior_avg": 12.52,
       "interior_n": 6,
       "export_avg": 13.38,
       "export_n": 2,
       "all_avg": 12.73,
       "all_n": 8,
-      "price": 12.51,
-      "change": -0.13,
-      "prior_date": "2026-12-15"
+      "price": 12.52,
+      "change": 0.01,
+      "prior_date": "2026-12-16"
     },
     "sorghum": {
-      "interior_avg": 7.77,
+      "interior_avg": 7.63,
       "interior_n": 4,
-      "export_avg": 9.71,
+      "export_avg": 9.55,
       "export_n": 2,
-      "all_avg": 8.42,
+      "all_avg": 8.27,
       "all_n": 6,
-      "price": 7.77,
-      "change": 0.25,
-      "prior_date": "2026-12-15"
+      "price": 7.63,
+      "change": -0.14,
+      "prior_date": "2026-12-16"
     },
     "oats": {
-      "interior_avg": 4.1,
+      "interior_avg": 4.08,
       "interior_n": 1,
-      "export_avg": 5.33,
+      "export_avg": 5.26,
       "export_n": 1,
-      "all_avg": 4.71,
+      "all_avg": 4.67,
       "all_n": 2,
-      "price": 4.1,
-      "change": 0.0,
-      "prior_date": "2026-12-15"
+      "price": 4.08,
+      "change": -0.02,
+      "prior_date": "2026-12-16"
     }
   }
 }
