@@ -1,29 +1,29 @@
 {
-  "fetched": "2026-12-17T23:15:31Z",
+  "fetched": "2026-12-18T23:14:31Z",
   "note": "Public AMS PDFs parsed via pdftotext. Sorghum from TX/KS daily grain bids; barley from MT daily; DDGs from weekly national grain co-products report; rice from weekly national rice summary. Closes freshness audit items 8-9.",
   "sorghum_tx": {
     "slug": "2711",
     "source": "Texas Daily Grain Bids",
     "frequency": "daily",
     "unit": "$/bu",
-    "report_date": "2026-12-17",
-    "avg": 4.24,
+    "report_date": "2026-12-18",
+    "avg": 4.2375,
     "rows": [
       {
         "region": "North Panhandle",
-        "price": 3.89
+        "price": 3.8875
       },
       {
         "region": "Central Panhandle",
-        "price": 4.015
+        "price": 4.0125
       },
       {
         "region": "South Panhandle",
-        "price": 4.165
+        "price": 4.1625
       },
       {
         "region": "South Plains",
-        "price": 4.89
+        "price": 4.8875
       }
     ]
   },
@@ -32,40 +32,40 @@
     "source": "Kansas Daily Grain Bids",
     "frequency": "daily",
     "unit": "$/bu",
-    "report_date": "2026-12-17",
-    "avg": 3.6931,
+    "report_date": "2026-12-18",
+    "avg": 3.6906,
     "rows": [
       {
         "region": "Northwest",
-        "price": 3.765
+        "price": 3.7625
       },
       {
         "region": "Southwest",
-        "price": 3.79
+        "price": 3.7875
       },
       {
         "region": "South",
-        "price": 3.765
+        "price": 3.7625
       },
       {
         "region": "West",
-        "price": 3.715
+        "price": 3.7125
       },
       {
         "region": "Central",
-        "price": 3.665
+        "price": 3.6625
       },
       {
         "region": "Southeast",
-        "price": 3.565
+        "price": 3.5625
       },
       {
         "region": "North",
-        "price": 3.565
+        "price": 3.5625
       },
       {
         "region": "East",
-        "price": 3.715
+        "price": 3.7125
       }
     ]
   },
@@ -74,7 +74,7 @@
     "source": "Montana Daily Elevator Grain Bids",
     "frequency": "daily",
     "unit": "$/bu",
-    "report_date": "2026-12-17",
+    "report_date": "2026-12-18",
     "avg": 3.49,
     "rows": [
       {
