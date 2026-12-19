@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T19:25:43Z",
+  "fetched_at": "2026-12-19T22:47:16Z",
   "markets": [
     {
       "slug": "1979",
@@ -5739,75 +5739,6 @@
       },
       "slaughter_cows": null,
       "five_wt_steer_avg": 412.59,
-      "grade_used": "Medium and Large 1",
-      "grade_fallback": false
-    },
-    {
-      "slug": "3916",
-      "name": "Four State Stockyards \u2013 Cattle Auction",
-      "city": "Cattle Auction - Exeter",
-      "state": "MO",
-      "lat": 36.6707,
-      "lon": -93.9399,
-      "sale_date": "2026-12-15",
-      "receipts": 799,
-      "feeder_steers": {
-        "3_4": {
-          "avg": 500.0,
-          "low": 500.0,
-          "high": 500.0,
-          "head": 3
-        },
-        "5_6": {
-          "avg": 408.08,
-          "low": 391.0,
-          "high": 427.0,
-          "head": 94
-        },
-        "8_9": {
-          "avg": 320.0,
-          "low": 320.0,
-          "high": 320.0,
-          "head": 8
-        },
-        "4_5": {
-          "avg": 458.79,
-          "low": 428.0,
-          "high": 500.0,
-          "head": 28
-        },
-        "6_7": {
-          "avg": 352.0,
-          "low": 352.0,
-          "high": 352.0,
-          "head": 4
-        },
-        "7_8": {
-          "avg": 328.0,
-          "low": 328.0,
-          "high": 328.0,
-          "head": 7
-        }
-      },
-      "feeder_heifers": {
-        "5_6": {
-          "avg": 373.07,
-          "low": 365.0,
-          "high": 375.0,
-          "head": 26
-        },
-        "4_5": {
-          "avg": 415.0,
-          "low": 415.0,
-          "high": 415.0,
-          "head": 3
-        }
-      },
-      "slaughter_cows": {
-        "avg": 98.36,
-        "head": 70
-      },
-      "five_wt_steer_avg": 408.08,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
