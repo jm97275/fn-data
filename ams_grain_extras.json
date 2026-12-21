@@ -1,29 +1,29 @@
 {
-  "fetched": "2026-12-19T22:39:21Z",
+  "fetched": "2026-12-21T22:44:17Z",
   "note": "Public AMS PDFs parsed via pdftotext. Sorghum from TX/KS daily grain bids; barley from MT daily; DDGs from weekly national grain co-products report; rice from weekly national rice summary. Closes freshness audit items 8-9.",
   "sorghum_tx": {
     "slug": "2711",
     "source": "Texas Daily Grain Bids",
     "frequency": "daily",
     "unit": "$/bu",
-    "report_date": "2026-12-18",
-    "avg": 4.2375,
+    "report_date": "2026-12-21",
+    "avg": 4.3125,
     "rows": [
       {
         "region": "North Panhandle",
-        "price": 3.8875
+        "price": 3.9625
       },
       {
         "region": "Central Panhandle",
-        "price": 4.0125
+        "price": 4.0875
       },
       {
         "region": "South Panhandle",
-        "price": 4.1625
+        "price": 4.2375
       },
       {
         "region": "South Plains",
-        "price": 4.8875
+        "price": 4.9625
       }
     ]
   },
@@ -32,40 +32,40 @@
     "source": "Kansas Daily Grain Bids",
     "frequency": "daily",
     "unit": "$/bu",
-    "report_date": "2026-12-18",
-    "avg": 3.6906,
+    "report_date": "2026-12-21",
+    "avg": 3.7656,
     "rows": [
       {
         "region": "Northwest",
-        "price": 3.7625
+        "price": 3.8375
       },
       {
         "region": "Southwest",
-        "price": 3.7875
+        "price": 3.8625
       },
       {
         "region": "South",
-        "price": 3.7625
+        "price": 3.8375
       },
       {
         "region": "West",
-        "price": 3.7125
+        "price": 3.7875
       },
       {
         "region": "Central",
-        "price": 3.6625
+        "price": 3.7375
       },
       {
         "region": "Southeast",
-        "price": 3.5625
+        "price": 3.6375
       },
       {
         "region": "North",
-        "price": 3.5625
+        "price": 3.6375
       },
       {
         "region": "East",
-        "price": 3.7125
+        "price": 3.7875
       }
     ]
   },
@@ -74,7 +74,7 @@
     "source": "Montana Daily Elevator Grain Bids",
     "frequency": "daily",
     "unit": "$/bu",
-    "report_date": "2026-12-18",
+    "report_date": "2026-12-21",
     "avg": 3.49,
     "rows": [
       {
@@ -88,12 +88,12 @@
     "source": "National Weekly Grain Co-Products Report",
     "frequency": "weekly",
     "unit": "$/ton",
-    "report_date": "2026-12-07",
-    "avg_dried": 187.93,
+    "report_date": "2026-12-14",
+    "avg_dried": 185.93,
     "rows_dried": [
       {
         "region": "Illinois",
-        "price": 208.5
+        "price": 187.5
       },
       {
         "region": "Indiana",
@@ -101,7 +101,7 @@
       },
       {
         "region": "Iowa",
-        "price": 161.54
+        "price": 161.43
       },
       {
         "region": "Kansas",
@@ -121,7 +121,7 @@
       },
       {
         "region": "Nebraska",
-        "price": 190.33
+        "price": 192.75
       },
       {
         "region": "Ohio",
@@ -129,14 +129,14 @@
       },
       {
         "region": "South Dakota",
-        "price": 178.33
+        "price": 175.0
       },
       {
         "region": "Wisconsin",
         "price": 168.5
       }
     ],
-    "avg_wet": 59.83,
+    "avg_wet": 59.88,
     "rows_wet": [
       {
         "region": "Iowa",
@@ -144,7 +144,7 @@
       },
       {
         "region": "Kansas",
-        "price": 68.33
+        "price": 66.0
       },
       {
         "region": "Minnesota",
@@ -156,7 +156,7 @@
       },
       {
         "region": "Nebraska",
-        "price": 59.67
+        "price": 62.25
       },
       {
         "region": "South Dakota",
@@ -169,8 +169,8 @@
     "source": "Weekly National Rice Summary",
     "frequency": "weekly",
     "unit": "$/cwt",
-    "report_date": "2026-12-14",
-    "avg_long": 34.56,
+    "report_date": "2026-12-21",
+    "avg_long": 36.0,
     "rows_long": [
       {
         "region": "Arkansas",
@@ -183,13 +183,9 @@
       {
         "region": "Louisiana",
         "price": 34.0
-      },
-      {
-        "region": "Texas",
-        "price": 30.25
       }
     ],
-    "avg_medium": 39.5,
+    "avg_medium": 39.0,
     "rows_medium": [
       {
         "region": "Arkansas",
@@ -202,10 +198,6 @@
       {
         "region": "Louisiana",
         "price": 40.0
-      },
-      {
-        "region": "Texas",
-        "price": 41.0
       }
     ]
   }
