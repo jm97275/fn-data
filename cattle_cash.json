@@ -1,18 +1,15 @@
 {
-  "report_date": "2026-12-21",
-  "fetched": "2026-12-21T22:43:47Z",
+  "report_date": "2026-12-22",
+  "fetched": "2026-12-22T21:00:22Z",
   "five_area": {
-    "live_weighted_avg": 207.94,
+    "live_weighted_avg": 207.03,
     "live_range": [
-      207.0,
+      206.0,
       208.0
     ],
-    "dressed_weighted_avg": 327.43,
-    "dressed_range": [
-      324.0,
-      328.0
-    ],
-    "head_count": 1735
+    "dressed_weighted_avg": null,
+    "dressed_range": null,
+    "head_count": 413
   },
-  "prior_week_live_avg": 211.11
+  "prior_week_live_avg": 207.94
 }

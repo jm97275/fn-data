@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T02:10:08Z",
+  "fetched_at": "2026-12-22T21:16:02Z",
   "markets": [
     {
       "slug": "1979",
@@ -761,6 +761,87 @@
         "head": 62
       },
       "five_wt_steer_avg": 378.13,
+      "grade_used": "Medium and Large 1",
+      "grade_fallback": false
+    },
+    {
+      "slug": "2055",
+      "name": "Cleburne County Livestock Auction",
+      "city": "Heber Springs",
+      "state": "AR",
+      "lat": 35.4996,
+      "lon": -92.0293,
+      "sale_date": "2026-12-21",
+      "receipts": 573,
+      "feeder_steers": {
+        "3_4": {
+          "avg": 497.38,
+          "low": 485.0,
+          "high": 515.0,
+          "head": 4
+        },
+        "5_6": {
+          "avg": 398.72,
+          "low": 385.0,
+          "high": 420.0,
+          "head": 10
+        },
+        "6_7": {
+          "avg": 333.57,
+          "low": 325.0,
+          "high": 340.0,
+          "head": 17
+        },
+        "4_5": {
+          "avg": 462.59,
+          "low": 425.0,
+          "high": 495.0,
+          "head": 10
+        }
+      },
+      "feeder_heifers": {
+        "7_8": {
+          "avg": 309.73,
+          "low": 280.0,
+          "high": 311.0,
+          "head": 73
+        },
+        "3_4": {
+          "avg": 421.0,
+          "low": 405.0,
+          "high": 445.0,
+          "head": 5
+        },
+        "6_7": {
+          "avg": 304.88,
+          "low": 280.0,
+          "high": 325.0,
+          "head": 8
+        },
+        "4_5": {
+          "avg": 390.73,
+          "low": 365.0,
+          "high": 415.0,
+          "head": 12
+        },
+        "5_6": {
+          "avg": 336.87,
+          "low": 310.0,
+          "high": 360.0,
+          "head": 5
+        },
+        "8_9": {
+          "avg": 270.0,
+          "low": 270.0,
+          "high": 270.0,
+          "head": 2
+        }
+      },
+      "slaughter_cows": {
+        "avg": 131.26,
+        "head": 42
+      },
+      "five_wt_steer_avg": 398.72,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -6181,71 +6262,83 @@
       "state": "MO",
       "lat": 39.5379,
       "lon": -93.4413,
-      "sale_date": "2026-12-14",
-      "receipts": 1515,
+      "sale_date": "2026-12-21",
+      "receipts": 1561,
       "feeder_steers": {
-        "7_8": {
-          "avg": 350.75,
-          "low": 338.0,
-          "high": 363.5,
-          "head": 92
-        },
         "4_5": {
-          "avg": 469.98,
-          "low": 440.0,
-          "high": 512.5,
-          "head": 54
-        },
-        "3_4": {
-          "avg": 555.0,
-          "low": 555.0,
-          "high": 555.0,
-          "head": 2
-        },
-        "5_6": {
-          "avg": 419.97,
-          "low": 370.0,
-          "high": 444.0,
-          "head": 89
-        },
-        "6_7": {
-          "avg": 374.48,
-          "low": 339.0,
-          "high": 402.5,
-          "head": 176
+          "avg": 476.29,
+          "low": 455.0,
+          "high": 527.5,
+          "head": 68
         },
         "8_9": {
-          "avg": 322.25,
-          "low": 322.25,
-          "high": 322.25,
-          "head": 63
+          "avg": 329.58,
+          "low": 325.5,
+          "high": 335.0,
+          "head": 143
+        },
+        "6_7": {
+          "avg": 388.38,
+          "low": 367.0,
+          "high": 401.5,
+          "head": 166
+        },
+        "7_8": {
+          "avg": 350.0,
+          "low": 335.0,
+          "high": 359.0,
+          "head": 32
+        },
+        "5_6": {
+          "avg": 427.17,
+          "low": 420.0,
+          "high": 439.0,
+          "head": 97
+        },
+        "3_4": {
+          "avg": 540.0,
+          "low": 540.0,
+          "high": 540.0,
+          "head": 9
         }
       },
       "feeder_heifers": {
-        "3_4": {
-          "avg": 463.51,
-          "low": 422.5,
-          "high": 475.0,
-          "head": 11
-        },
-        "5_6": {
-          "avg": 370.72,
-          "low": 343.0,
-          "high": 404.0,
-          "head": 112
+        "6_7": {
+          "avg": 348.9,
+          "low": 344.5,
+          "high": 350.25,
+          "head": 105
         },
         "4_5": {
-          "avg": 414.86,
-          "low": 380.0,
-          "high": 445.0,
-          "head": 73
+          "avg": 416.5,
+          "low": 403.0,
+          "high": 458.0,
+          "head": 101
+        },
+        "5_6": {
+          "avg": 374.34,
+          "low": 360.0,
+          "high": 403.0,
+          "head": 125
+        },
+        "7_8": {
+          "avg": 318.0,
+          "low": 318.0,
+          "high": 318.0,
+          "head": 4
+        },
+        "3_4": {
+          "avg": 457.82,
+          "low": 446.0,
+          "high": 495.0,
+          "head": 19
         }
       },
       "slaughter_cows": {
-        "avg": 118.75,
-        "head": 84
+        "avg": 119.69,
+        "head": 54
       },
-      "five_wt_steer_avg": 419.97,
+      "five_wt_steer_avg": 427.17,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -12823,6 +12916,32 @@
       "five_wt_steer_avg": 365.24,
       "grade_used": "medium and large 1-2",
       "grade_fallback": true
+    },
+    {
+      "slug": "1872",
+      "name": "Buckhannon Stockyards Livestock Auction",
+      "city": "Buckhannon",
+      "state": "WV",
+      "lat": 38.9927,
+      "lon": -80.2282,
+      "sale_date": "2026-12-16",
+      "receipts": 17,
+      "feeder_steers": {
+        "4_5": {
+          "avg": 245.0,
+          "low": 245.0,
+          "high": 245.0,
+          "head": 1
+        }
+      },
+      "feeder_heifers": {},
+      "slaughter_cows": {
+        "avg": 91.74,
+        "head": 15
+      },
+      "five_wt_steer_avg": 245.0,
+      "grade_used": "Medium and Large 1",
+      "grade_fallback": false
     },
     {
       "slug": "1878",

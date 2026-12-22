@@ -1,10 +1,10 @@
 {
-  "fetched": "2026-12-22T01:56:09Z",
+  "fetched": "2026-12-22T21:01:49Z",
   "region": "U.S. Average",
   "current": {
-    "price": 5.015,
-    "date": "2026-12-14",
-    "change": -0.271
+    "price": 4.786,
+    "date": "2026-12-21",
+    "change": -0.229
   },
   "history": [
     {
@@ -1062,9 +1062,13 @@
     {
       "date": "2026-12-14",
       "price": 5.015
+    },
+    {
+      "date": "2026-12-21",
+      "price": 4.786
     }
   ],
-  "avg5yr": 4.343,
+  "avg5yr": 4.345,
   "yearAgoPrice": 3.544,
   "wholesale_ulsd_nyh": null
 }
