@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T22:54:08Z",
+  "fetched_at": "2026-12-22T02:10:08Z",
   "markets": [
     {
       "slug": "1979",
@@ -836,78 +836,6 @@
         "head": 7
       },
       "five_wt_steer_avg": 381.36,
-      "grade_used": "Medium and Large 1",
-      "grade_fallback": false
-    },
-    {
-      "slug": "3662",
-      "name": "I-40 Livestock Feeder Cattle Pot Load Sale",
-      "city": "Ozark",
-      "state": "AR",
-      "lat": 35.5019,
-      "lon": -93.8484,
-      "sale_date": "2026-12-08",
-      "receipts": 917,
-      "feeder_steers": {
-        "7_8": {
-          "avg": 328.77,
-          "low": 315.0,
-          "high": 341.0,
-          "head": 299
-        },
-        "6_7": {
-          "avg": 366.24,
-          "low": 330.0,
-          "high": 377.0,
-          "head": 99
-        },
-        "5_6": {
-          "avg": 413.49,
-          "low": 370.0,
-          "high": 445.0,
-          "head": 108
-        },
-        "8_9": {
-          "avg": 310.75,
-          "low": 300.0,
-          "high": 318.0,
-          "head": 51
-        },
-        "4_5": {
-          "avg": 455.19,
-          "low": 450.0,
-          "high": 475.0,
-          "head": 23
-        }
-      },
-      "feeder_heifers": {
-        "4_5": {
-          "avg": 382.44,
-          "low": 352.5,
-          "high": 391.0,
-          "head": 18
-        },
-        "6_7": {
-          "avg": 339.78,
-          "low": 310.0,
-          "high": 344.0,
-          "head": 100
-        },
-        "5_6": {
-          "avg": 376.51,
-          "low": 340.0,
-          "high": 388.5,
-          "head": 67
-        },
-        "7_8": {
-          "avg": 305.0,
-          "low": 305.0,
-          "high": 305.0,
-          "head": 67
-        }
-      },
-      "slaughter_cows": null,
-      "five_wt_steer_avg": 413.49,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
@@ -4989,96 +4917,6 @@
       },
       "slaughter_cows": null,
       "five_wt_steer_avg": 380.36,
-      "grade_used": "medium and large 1-2",
-      "grade_fallback": true
-    },
-    {
-      "slug": "2224",
-      "name": "KY-TN Livestock Market",
-      "city": "Special Graded Feeder Cattle Sale- Guthrie",
-      "state": "KY",
-      "lat": 36.6513,
-      "lon": -87.1715,
-      "sale_date": "2026-12-08",
-      "receipts": 644,
-      "feeder_steers": {
-        "7_8": {
-          "avg": 332.37,
-          "low": 330.0,
-          "high": 338.0,
-          "head": 213
-        },
-        "6_7": {
-          "avg": 354.52,
-          "low": 340.0,
-          "high": 366.0,
-          "head": 102
-        },
-        "8_9": {
-          "avg": 304.82,
-          "low": 278.5,
-          "high": 310.0,
-          "head": 73
-        },
-        "5_6": {
-          "avg": 389.0,
-          "low": 389.0,
-          "high": 389.0,
-          "head": 22
-        },
-        "3_4": {
-          "avg": 460.0,
-          "low": 460.0,
-          "high": 460.0,
-          "head": 3
-        },
-        "4_5": {
-          "avg": 417.0,
-          "low": 417.0,
-          "high": 417.0,
-          "head": 8
-        }
-      },
-      "feeder_heifers": {
-        "6_7": {
-          "avg": 339.6,
-          "low": 331.5,
-          "high": 353.25,
-          "head": 102
-        },
-        "3_4": {
-          "avg": 417.5,
-          "low": 417.5,
-          "high": 417.5,
-          "head": 2
-        },
-        "8_9": {
-          "avg": 294.21,
-          "low": 274.0,
-          "high": 302.0,
-          "head": 21
-        },
-        "4_5": {
-          "avg": 385.0,
-          "low": 385.0,
-          "high": 385.0,
-          "head": 8
-        },
-        "5_6": {
-          "avg": 367.5,
-          "low": 367.5,
-          "high": 367.5,
-          "head": 22
-        },
-        "7_8": {
-          "avg": 321.5,
-          "low": 321.5,
-          "high": 321.5,
-          "head": 28
-        }
-      },
-      "slaughter_cows": null,
-      "five_wt_steer_avg": 389.0,
       "grade_used": "medium and large 1-2",
       "grade_fallback": true
     },
