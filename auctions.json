@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T00:16:54Z",
+  "fetched_at": "2026-12-23T15:07:54Z",
   "markets": [
     {
       "slug": "1979",
@@ -2905,32 +2905,6 @@
       "grade_fallback": false
     },
     {
-      "slug": "3415",
-      "name": "Topeka Livestock Auction",
-      "city": "Topeka",
-      "state": "IN",
-      "lat": 41.5394,
-      "lon": -85.5475,
-      "sale_date": "2026-12-15",
-      "receipts": 231,
-      "feeder_steers": {},
-      "feeder_heifers": {
-        "3_4": {
-          "avg": 270.0,
-          "low": 270.0,
-          "high": 270.0,
-          "head": 2
-        }
-      },
-      "slaughter_cows": {
-        "avg": 94.05,
-        "head": 54
-      },
-      "five_wt_steer_avg": null,
-      "grade_used": "Medium and Large 1",
-      "grade_fallback": false
-    },
-    {
       "slug": "1889",
       "name": "Winter Livestock",
       "city": "Dodge City",
@@ -4637,32 +4611,20 @@
       "state": "KY",
       "lat": 37.0502,
       "lon": -86.2081,
-      "sale_date": "2026-12-15",
-      "receipts": 341,
+      "sale_date": "2026-12-22",
+      "receipts": 335,
       "feeder_steers": {},
       "feeder_heifers": {
         "8_9": {
-          "avg": 180.0,
-          "low": 180.0,
-          "high": 180.0,
-          "head": 2
-        },
-        "6_7": {
-          "avg": 270.0,
-          "low": 270.0,
-          "high": 270.0,
-          "head": 1
-        },
-        "4_5": {
-          "avg": 305.0,
-          "low": 305.0,
-          "high": 305.0,
-          "head": 1
+          "avg": 207.31,
+          "low": 206.0,
+          "high": 210.0,
+          "head": 3
         }
       },
       "slaughter_cows": {
-        "avg": 127.34,
-        "head": 302
+        "avg": 120.07,
+        "head": 290
       },
       "five_wt_steer_avg": null,
       "grade_used": "medium and large 1-2",
