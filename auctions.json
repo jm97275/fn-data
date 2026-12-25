@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T00:03:07Z",
+  "fetched_at": "2026-12-25T21:04:08Z",
   "markets": [
     {
       "slug": "1979",
@@ -1160,72 +1160,6 @@
         "head": 50
       },
       "five_wt_steer_avg": 393.41,
-      "grade_used": "Medium and Large 1",
-      "grade_fallback": false
-    },
-    {
-      "slug": "1906",
-      "name": "Livestock Exchange Feeder Cattle Auction (Friday)",
-      "city": "Brush",
-      "state": "CO",
-      "lat": 40.2593,
-      "lon": -103.6363,
-      "sale_date": "2026-12-11",
-      "receipts": 1178,
-      "feeder_steers": {
-        "6_7": {
-          "avg": 378.07,
-          "low": 360.0,
-          "high": 389.0,
-          "head": 79
-        },
-        "7_8": {
-          "avg": 337.67,
-          "low": 328.5,
-          "high": 351.0,
-          "head": 27
-        },
-        "8_9": {
-          "avg": 312.38,
-          "low": 310.0,
-          "high": 315.0,
-          "head": 29
-        },
-        "4_5": {
-          "avg": 474.96,
-          "low": 465.0,
-          "high": 510.0,
-          "head": 15
-        }
-      },
-      "feeder_heifers": {
-        "7_8": {
-          "avg": 309.0,
-          "low": 309.0,
-          "high": 309.0,
-          "head": 19
-        },
-        "5_6": {
-          "avg": 390.04,
-          "low": 355.0,
-          "high": 414.0,
-          "head": 28
-        },
-        "6_7": {
-          "avg": 339.41,
-          "low": 332.5,
-          "high": 342.5,
-          "head": 50
-        },
-        "4_5": {
-          "avg": 455.0,
-          "low": 455.0,
-          "high": 455.0,
-          "head": 3
-        }
-      },
-      "slaughter_cows": null,
-      "five_wt_steer_avg": 474.96,
       "grade_used": "Medium and Large 1",
       "grade_fallback": false
     },
