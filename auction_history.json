@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "latest_sale": "2026-12-23",
   "windows": {
     "this_week": [
-      "2026-12-19",
-      "2026-12-25"
+      "2026-12-20",
+      "2026-12-26"
     ],
     "avg_4wk": [
-      "2026-11-28",
-      "2026-12-25"
+      "2026-11-29",
+      "2026-12-26"
     ],
     "year_ago": [
-      "2025-12-20",
-      "2025-12-26"
+      "2025-12-21",
+      "2025-12-27"
     ]
   },
   "method": "$/cwt, head-weighted across market sales in each window; Medium and Large 1 rows only (no fallback grades), captured since 2026-10-10T15:27:56Z. Regions: all_markets, then states.",
@@ -22,21 +22,21 @@
   "regions": {
     "all_markets": {
       "this_week": {
-        "steers_500_600": 441.85,
-        "steers_600_700": 390.04,
-        "heifers_500_600": 385.41
+        "steers_500_600": 425.17,
+        "steers_600_700": 381.78,
+        "heifers_500_600": 368.42
       },
       "avg_4wk": {
-        "steers_500_600": 430.79,
-        "steers_600_700": 384.0,
-        "heifers_500_600": 376.31
+        "steers_500_600": 430.4,
+        "steers_600_700": 382.4,
+        "heifers_500_600": 376.01
       },
       "year_ago": {
         "steers_500_600": null,
         "steers_600_700": null,
         "heifers_500_600": null
       },
-      "markets": 10
+      "markets": 7
     },
     "ar": {
       "this_week": {
@@ -112,39 +112,21 @@
     },
     "ne": {
       "this_week": {
-        "steers_500_600": 450.65,
-        "steers_600_700": 395.11,
-        "heifers_500_600": 397.31
+        "steers_500_600": 430.37,
+        "steers_600_700": 386.9,
+        "heifers_500_600": 374.9
       },
       "avg_4wk": {
-        "steers_500_600": 457.67,
-        "steers_600_700": 403.86,
-        "heifers_500_600": 399.34
+        "steers_500_600": 456.76,
+        "steers_600_700": 399.6,
+        "heifers_500_600": 399.06
       },
       "year_ago": {
         "steers_500_600": null,
         "steers_600_700": null,
         "heifers_500_600": null
       },
-      "markets": 2
-    },
-    "va": {
-      "this_week": {
-        "steers_500_600": 354.34,
-        "steers_600_700": 306.0,
-        "heifers_500_600": 285.43
-      },
-      "avg_4wk": {
-        "steers_500_600": 396.86,
-        "steers_600_700": 353.57,
-        "heifers_500_600": 326.34
-      },
-      "year_ago": {
-        "steers_500_600": null,
-        "steers_600_700": null,
-        "heifers_500_600": null
-      },
-      "markets": 2
+      "markets": 1
     }
   }
 }
