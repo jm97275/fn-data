@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-26T23:13:47Z",
-  "report_date": "2026-12-24",
+  "fetched": "2026-12-29T00:17:58Z",
+  "report_date": "2026-12-28",
   "source": "USDA AMS Daily Spot Cotton Quotations (slug 3804)",
   "source_url": "https://www.ams.usda.gov/mnreports/ams_3804.pdf",
   "unit": "cents/lb",
@@ -8,37 +8,37 @@
   "regions": [
     {
       "region": "Southeast",
-      "price_cents_lb": 87.69
+      "price_cents_lb": 83.69
     },
     {
       "region": "North Delta",
-      "price_cents_lb": 85.94
+      "price_cents_lb": 81.94
     },
     {
       "region": "South Delta",
-      "price_cents_lb": 85.94
+      "price_cents_lb": 81.94
     },
     {
       "region": "East TX-South TX",
-      "price_cents_lb": 82.69
+      "price_cents_lb": 78.69
     },
     {
       "region": "West TX-KS-OK",
-      "price_cents_lb": 84.69
+      "price_cents_lb": 80.69
     },
     {
       "region": "Desert SW",
-      "price_cents_lb": 80.94
+      "price_cents_lb": 76.94
     },
     {
       "region": "SJ Valley",
-      "price_cents_lb": 81.19
+      "price_cents_lb": 77.19
     }
   ],
-  "seven_market_cents_lb": 84.15,
-  "seven_market_usd_lb": 0.8415,
-  "seven_market_avg_printed_cents_lb": 84.15,
-  "previous_day_avg_cents_lb": 85.41,
-  "day_over_day_change_cents_lb": -1.26,
+  "seven_market_cents_lb": 80.15,
+  "seven_market_usd_lb": 0.8015,
+  "seven_market_avg_printed_cents_lb": 80.15,
+  "previous_day_avg_cents_lb": 84.15,
+  "day_over_day_change_cents_lb": -4.0,
   "region_count": 7
 }
