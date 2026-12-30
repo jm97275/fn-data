@@ -1,32 +1,21 @@
 {
-  "fetched": "2026-12-30T01:01:06Z",
+  "fetched": "2026-12-30T21:40:04Z",
   "source": "USDA AMS National Dairy Products Sales Report (DYWDAIRYPRODUCTSSALES)",
   "source_slug": "2993",
   "note": "Class III/IV nowcast computed from weekly NDPSR component prices (butter, 40-lb block cheddar, dry whey, NDM) using the current 7 CFR 1000.50 formula. Nowcast lag is typically 7-14 days vs. the monthly official Class III/IV release at 5-35 day lag. Not a substitute for CME Class III futures but the freshest formula-based Class III estimate available from public data.",
-  "latest_week_ending": "2026-12-19",
-  "age_days": 11,
-  "class3_nowcast": 16.93,
-  "class4_nowcast": 20.17,
+  "latest_week_ending": "2026-12-26",
+  "age_days": 4,
+  "class3_nowcast": 16.9,
+  "class4_nowcast": 19.64,
   "components": {
-    "butter": 1.2874,
-    "cheddar_40": 1.5774,
+    "butter": 1.2347,
+    "cheddar_40": 1.565,
     "cheddar_500": null,
-    "cheese_weighted": 1.5774,
-    "dry_whey": 0.7878,
-    "nonfat_dry_milk": 2.0034
+    "cheese_weighted": 1.565,
+    "dry_whey": 0.8049,
+    "nonfat_dry_milk": 1.969
   },
   "weekly_history": [
-    {
-      "week_ending": "2026-11-21",
-      "butter": 1.3275,
-      "cheddar_40": 1.6956,
-      "cheddar_500": null,
-      "cheese_weighted": 1.6956,
-      "dry_whey": 0.757,
-      "nonfat_dry_milk": 2.0608,
-      "class3_nowcast": 17.97,
-      "class4_nowcast": 20.85
-    },
     {
       "week_ending": "2026-11-28",
       "butter": 1.3229,
@@ -56,20 +45,31 @@
       "cheddar_500": null,
       "cheese_weighted": 1.5948,
       "dry_whey": 0.7727,
-      "nonfat_dry_milk": 2.0222,
+      "nonfat_dry_milk": 2.0229,
       "class3_nowcast": 17.02,
       "class4_nowcast": 20.36
     },
     {
       "week_ending": "2026-12-19",
-      "butter": 1.2874,
-      "cheddar_40": 1.5774,
+      "butter": 1.2868,
+      "cheddar_40": 1.5786,
       "cheddar_500": null,
-      "cheese_weighted": 1.5774,
-      "dry_whey": 0.7878,
-      "nonfat_dry_milk": 2.0034,
-      "class3_nowcast": 16.93,
-      "class4_nowcast": 20.17
+      "cheese_weighted": 1.5786,
+      "dry_whey": 0.7901,
+      "nonfat_dry_milk": 2.0028,
+      "class3_nowcast": 16.96,
+      "class4_nowcast": 20.16
+    },
+    {
+      "week_ending": "2026-12-26",
+      "butter": 1.2347,
+      "cheddar_40": 1.565,
+      "cheddar_500": null,
+      "cheese_weighted": 1.565,
+      "dry_whey": 0.8049,
+      "nonfat_dry_milk": 1.969,
+      "class3_nowcast": 16.9,
+      "class4_nowcast": 19.64
     }
   ]
 }

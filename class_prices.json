@@ -1,16 +1,16 @@
 {
-  "report_month": "Nov",
+  "report_month": "Dec",
   "report_year": 2026,
-  "report_date": "2026-11-01",
-  "fetched": "2026-12-03T17:46:05Z",
+  "report_date": "2026-12-01",
+  "fetched": "2026-12-30T21:54:46Z",
   "class3": {
-    "price": 17.75,
-    "change": 2.59,
+    "price": 17.07,
+    "change": -0.68,
     "source": "USDA AMS Federal Milk Order Class Prices"
   },
   "class4": {
-    "price": 20.93,
-    "change": 0.39,
+    "price": 20.33,
+    "change": -0.6,
     "source": "USDA AMS Federal Milk Order Class Prices"
   }
 }
