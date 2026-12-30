@@ -1,60 +1,23 @@
 {
-  "updated": "2026-12-29",
-  "latest_sale": "2026-12-23",
+  "updated": "2026-12-30",
+  "latest_sale": null,
   "windows": {
     "this_week": [
-      "2026-12-23",
-      "2026-12-29"
+      "2026-12-24",
+      "2026-12-30"
     ],
     "avg_4wk": [
-      "2026-12-02",
-      "2026-12-29"
+      "2026-12-03",
+      "2026-12-30"
     ],
     "year_ago": [
-      "2025-12-24",
-      "2025-12-30"
+      "2025-12-25",
+      "2025-12-31"
     ]
   },
   "method": "$/cwt, head-weighted across market sales in each window; Medium and Large 1 rows only (no fallback grades), captured since 2026-10-10T15:27:56Z. Regions: all_markets, then states.",
   "source": "USDA AMS Market News, livestock auction reports (MARS API)",
   "source_url": "https://www.ams.usda.gov/market-news",
   "archive": "https://github.com/jm97275/fn-data/tree/main/auction_archive",
-  "regions": {
-    "all_markets": {
-      "this_week": {
-        "steers_500_600": 325.0,
-        "steers_600_700": 240.0,
-        "heifers_500_600": 242.36
-      },
-      "avg_4wk": {
-        "steers_500_600": 429.93,
-        "steers_600_700": 382.42,
-        "heifers_500_600": 375.57
-      },
-      "year_ago": {
-        "steers_500_600": null,
-        "steers_600_700": null,
-        "heifers_500_600": null
-      },
-      "markets": 1
-    },
-    "in": {
-      "this_week": {
-        "steers_500_600": 325.0,
-        "steers_600_700": 240.0,
-        "heifers_500_600": 242.36
-      },
-      "avg_4wk": {
-        "steers_500_600": 307.86,
-        "steers_600_700": 266.67,
-        "heifers_500_600": 242.36
-      },
-      "year_ago": {
-        "steers_500_600": null,
-        "steers_600_700": null,
-        "heifers_500_600": null
-      },
-      "markets": 1
-    }
-  }
+  "regions": {}
 }
