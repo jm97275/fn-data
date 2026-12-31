@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-24T22:21:22Z",
+  "fetched": "2026-12-31T22:46:30Z",
   "valid_period": "January 2027",
   "lead": "month1",
   "temperature": {
@@ -11,7 +11,7 @@
       },
       "AK": {
         "category": "above_normal",
-        "probability": 40
+        "probability": 33
       },
       "AZ": {
         "category": "equal_chances",
@@ -51,26 +51,26 @@
       },
       "ID": {
         "category": "above_normal",
-        "probability": 40
+        "probability": 50
       },
       "IL": {
         "category": "above_normal",
-        "probability": 40
+        "probability": 50
       },
       "IN": {
         "category": "above_normal",
-        "probability": 40
+        "probability": 50
       },
       "IA": {
         "category": "above_normal",
-        "probability": 40
+        "probability": 60
       },
       "KS": {
-        "category": "equal_chances",
-        "probability": 33
+        "category": "above_normal",
+        "probability": 40
       },
       "KY": {
-        "category": "equal_chances",
+        "category": "above_normal",
         "probability": 33
       },
       "LA": {
@@ -91,27 +91,27 @@
       },
       "MI": {
         "category": "above_normal",
-        "probability": 50
+        "probability": 70
       },
       "MN": {
         "category": "above_normal",
-        "probability": 50
+        "probability": 70
       },
       "MS": {
         "category": "equal_chances",
         "probability": 33
       },
       "MO": {
-        "category": "equal_chances",
-        "probability": 33
+        "category": "above_normal",
+        "probability": 50
       },
       "MT": {
         "category": "above_normal",
-        "probability": 40
+        "probability": 50
       },
       "NE": {
-        "category": "equal_chances",
-        "probability": 33
+        "category": "above_normal",
+        "probability": 50
       },
       "NV": {
         "category": "equal_chances",
@@ -123,7 +123,7 @@
       },
       "NJ": {
         "category": "above_normal",
-        "probability": 50
+        "probability": 60
       },
       "NM": {
         "category": "equal_chances",
@@ -139,11 +139,11 @@
       },
       "ND": {
         "category": "above_normal",
-        "probability": 40
+        "probability": 70
       },
       "OH": {
         "category": "above_normal",
-        "probability": 40
+        "probability": 50
       },
       "OK": {
         "category": "equal_chances",
@@ -155,7 +155,7 @@
       },
       "PA": {
         "category": "above_normal",
-        "probability": 50
+        "probability": 60
       },
       "RI": {
         "category": "above_normal",
@@ -167,7 +167,7 @@
       },
       "SD": {
         "category": "above_normal",
-        "probability": 33
+        "probability": 60
       },
       "TN": {
         "category": "equal_chances",
@@ -178,7 +178,7 @@
         "probability": 33
       },
       "UT": {
-        "category": "equal_chances",
+        "category": "above_normal",
         "probability": 33
       },
       "VT": {
@@ -195,15 +195,15 @@
       },
       "WV": {
         "category": "above_normal",
-        "probability": 33
+        "probability": 40
       },
       "WI": {
         "category": "above_normal",
-        "probability": 50
+        "probability": 70
       },
       "WY": {
-        "category": "equal_chances",
-        "probability": 33
+        "category": "above_normal",
+        "probability": 40
       }
     }
   },
@@ -212,15 +212,15 @@
     "states": {
       "AL": {
         "category": "above_normal",
-        "probability": 40
+        "probability": 33
       },
       "AK": {
-        "category": "below_normal",
+        "category": "equal_chances",
         "probability": 33
       },
       "AZ": {
         "category": "above_normal",
-        "probability": 40
+        "probability": 50
       },
       "AR": {
         "category": "equal_chances",
@@ -228,27 +228,27 @@
       },
       "CA": {
         "category": "above_normal",
-        "probability": 50
+        "probability": 70
       },
       "CO": {
-        "category": "equal_chances",
+        "category": "above_normal",
         "probability": 33
       },
       "CT": {
         "category": "above_normal",
-        "probability": 40
+        "probability": 33
       },
       "DE": {
         "category": "above_normal",
-        "probability": 40
+        "probability": 33
       },
       "FL": {
         "category": "above_normal",
-        "probability": 70
+        "probability": 60
       },
       "GA": {
         "category": "above_normal",
-        "probability": 50
+        "probability": 40
       },
       "HI": {
         "category": "equal_chances",
@@ -288,14 +288,14 @@
       },
       "MD": {
         "category": "above_normal",
-        "probability": 40
+        "probability": 33
       },
       "MA": {
         "category": "above_normal",
-        "probability": 40
+        "probability": 33
       },
       "MI": {
-        "category": "equal_chances",
+        "category": "below_normal",
         "probability": 33
       },
       "MN": {
@@ -312,15 +312,15 @@
       },
       "MT": {
         "category": "below_normal",
-        "probability": 40
+        "probability": 33
       },
       "NE": {
         "category": "above_normal",
-        "probability": 33
+        "probability": 50
       },
       "NV": {
         "category": "above_normal",
-        "probability": 50
+        "probability": 80
       },
       "NH": {
         "category": "above_normal",
@@ -328,7 +328,7 @@
       },
       "NJ": {
         "category": "above_normal",
-        "probability": 40
+        "probability": 33
       },
       "NM": {
         "category": "above_normal",
@@ -340,10 +340,10 @@
       },
       "NC": {
         "category": "above_normal",
-        "probability": 60
+        "probability": 40
       },
       "ND": {
-        "category": "below_normal",
+        "category": "equal_chances",
         "probability": 33
       },
       "OH": {
@@ -355,24 +355,24 @@
         "probability": 33
       },
       "OR": {
-        "category": "equal_chances",
-        "probability": 33
+        "category": "above_normal",
+        "probability": 40
       },
       "PA": {
-        "category": "above_normal",
+        "category": "equal_chances",
         "probability": 33
       },
       "RI": {
         "category": "above_normal",
-        "probability": 40
+        "probability": 33
       },
       "SC": {
         "category": "above_normal",
-        "probability": 60
+        "probability": 50
       },
       "SD": {
-        "category": "equal_chances",
-        "probability": 33
+        "category": "above_normal",
+        "probability": 50
       },
       "TN": {
         "category": "equal_chances",
@@ -383,7 +383,7 @@
         "probability": 33
       },
       "UT": {
-        "category": "equal_chances",
+        "category": "above_normal",
         "probability": 33
       },
       "VT": {
@@ -392,10 +392,10 @@
       },
       "VA": {
         "category": "above_normal",
-        "probability": 50
+        "probability": 40
       },
       "WA": {
-        "category": "equal_chances",
+        "category": "above_normal",
         "probability": 33
       },
       "WV": {
