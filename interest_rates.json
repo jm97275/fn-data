@@ -1,10 +1,10 @@
 {
-  "fetched": "2026-12-31T00:57:48Z",
+  "fetched": "2026-12-31T21:49:52Z",
   "fed_funds": {
     "rate": 4.14,
     "prior_rate": 4.14,
     "change": 0.0,
-    "as_of": "2026-12-29"
+    "as_of": "2026-12-30"
   },
   "prime": {
     "rate": 7.25,
@@ -13,17 +13,12 @@
     "as_of": "2026-12-14"
   },
   "mortgage_30yr": {
-    "rate": 7.21,
-    "prior_rate": 7.15,
-    "change": 0.06,
-    "as_of": "2026-12-24"
+    "rate": 7.25,
+    "prior_rate": 7.21,
+    "change": 0.04,
+    "as_of": "2026-12-31"
   },
   "history": [
-    {
-      "date": "2026-04-14",
-      "fed_funds": 3.64,
-      "prime": 6.75
-    },
     {
       "date": "2026-04-15",
       "fed_funds": 3.64,
@@ -1316,6 +1311,11 @@
     },
     {
       "date": "2026-12-29",
+      "fed_funds": 4.14,
+      "prime": 7.25
+    },
+    {
+      "date": "2026-12-30",
       "fed_funds": 4.14,
       "prime": 7.25
     }

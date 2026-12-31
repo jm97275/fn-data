@@ -1221,5 +1221,39 @@
         "WA"
       ]
     }
+  },
+  {
+    "date": "2027-01-01",
+    "prices": {
+      "alfalfa": 262,
+      "grass": 181
+    },
+    "method": "ams_direct_hay_latest_week_v2",
+    "source": "USDA AMS Direct Hay Reports, per-ton quotes, latest report week",
+    "states": {
+      "alfalfa": [
+        "CA",
+        "CO",
+        "ID",
+        "KS",
+        "MO",
+        "MT",
+        "NE",
+        "OK",
+        "OR",
+        "WA",
+        "WY"
+      ],
+      "grass": [
+        "CA",
+        "KS",
+        "MO",
+        "MT",
+        "NE",
+        "OK",
+        "OR",
+        "WA"
+      ]
+    }
   }
 ]

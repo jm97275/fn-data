@@ -1,17 +1,13 @@
 {
-  "fetched": "2026-12-31T00:57:47Z",
-  "week_ending": "2026-12-18",
-  "production_kbd": 1190.0,
-  "prior_week_kbd": 1205.0,
-  "year_ago_kbd": 1095.0,
-  "pct_change_week": -1.2,
-  "pct_change_year": 8.7,
+  "fetched": "2026-12-31T21:49:52Z",
+  "week_ending": "2026-12-25",
+  "production_kbd": 1125.0,
+  "prior_week_kbd": 1190.0,
+  "year_ago_kbd": 1120.0,
+  "pct_change_week": -5.5,
+  "pct_change_year": 0.4,
   "stocks_mb": 25288.0,
   "history": [
-    {
-      "date": "2024-12-27",
-      "value": 1111.0
-    },
     {
       "date": "2025-01-03",
       "value": 1102.0
@@ -423,6 +419,10 @@
     {
       "date": "2026-12-18",
       "value": 1190.0
+    },
+    {
+      "date": "2026-12-25",
+      "value": 1125.0
     }
   ]
 }
