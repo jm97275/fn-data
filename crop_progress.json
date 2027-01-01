@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T21:32:42.840358",
-  "year": 2026,
+  "updated": "2027-01-01T01:02:06.766080",
+  "year": 2027,
   "pasture": {
     "WY": {
       "pct_good_excellent": 1,
@@ -703,9 +703,9 @@
       },
       "wheat": {
         "pct_planted": 62,
-        "pct_good_excellent": 35,
+        "pct_good_excellent": null,
         "week_ending": "2026-11-29",
-        "condition_week": "2026-06-14"
+        "condition_week": null
       },
       "cotton": {
         "pct_planted": 100,
@@ -937,9 +937,9 @@
       },
       "wheat": {
         "pct_planted": 60,
-        "pct_good_excellent": 39,
+        "pct_good_excellent": null,
         "week_ending": "2026-11-29",
-        "condition_week": "2026-06-07"
+        "condition_week": null
       },
       "cotton": {
         "pct_planted": 100,
@@ -986,12 +986,6 @@
         "pct_good_excellent": 61,
         "week_ending": "2026-06-14",
         "condition_week": "2026-10-11"
-      },
-      "wheat": {
-        "pct_planted": 99,
-        "pct_good_excellent": 91,
-        "week_ending": "2026-06-07",
-        "condition_week": "2026-08-23"
       }
     },
     "CO": {
@@ -1023,9 +1017,9 @@
       },
       "wheat": {
         "pct_planted": 69,
-        "pct_good_excellent": 30,
+        "pct_good_excellent": null,
         "week_ending": "2026-11-29",
-        "condition_week": "2026-05-31"
+        "condition_week": null
       },
       "cotton": {
         "pct_planted": 100,
@@ -1179,9 +1173,9 @@
       },
       "wheat": {
         "pct_planted": 90,
-        "pct_good_excellent": 47,
+        "pct_good_excellent": null,
         "week_ending": "2026-11-29",
-        "condition_week": "2026-06-14"
+        "condition_week": null
       },
       "cotton": {
         "pct_planted": 100,
@@ -1232,22 +1226,6 @@
         "condition_week": "2026-10-11"
       }
     },
-    "ID": {
-      "wheat": {
-        "pct_planted": 100,
-        "pct_good_excellent": 80,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-29"
-      }
-    },
-    "OR": {
-      "wheat": {
-        "pct_planted": 100,
-        "pct_good_excellent": 56,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-29"
-      }
-    },
     "CA": {
       "wheat": {
         "pct_planted": 80,
@@ -1270,13 +1248,23 @@
         "condition_week": "2026-11-29"
       }
     },
-    "AZ": {
+    "ID": {
       "wheat": {
         "pct_planted": 100,
-        "pct_good_excellent": 82,
-        "week_ending": "2026-03-22",
-        "condition_week": "2026-06-07"
-      },
+        "pct_good_excellent": 80,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "OR": {
+      "wheat": {
+        "pct_planted": 100,
+        "pct_good_excellent": 56,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "AZ": {
       "cotton": {
         "pct_planted": 100,
         "pct_good_excellent": 75,
