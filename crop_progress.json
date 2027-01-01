@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:02:06.766080",
+  "updated": "2027-01-01T21:49:35.457424",
   "year": 2027,
   "pasture": {
     "WY": {
@@ -1248,18 +1248,18 @@
         "condition_week": "2026-11-29"
       }
     },
-    "ID": {
-      "wheat": {
-        "pct_planted": 100,
-        "pct_good_excellent": 80,
-        "week_ending": "2026-11-22",
-        "condition_week": "2026-11-29"
-      }
-    },
     "OR": {
       "wheat": {
         "pct_planted": 100,
         "pct_good_excellent": 56,
+        "week_ending": "2026-11-22",
+        "condition_week": "2026-11-29"
+      }
+    },
+    "ID": {
+      "wheat": {
+        "pct_planted": 100,
+        "pct_good_excellent": 80,
         "week_ending": "2026-11-22",
         "condition_week": "2026-11-29"
       }

@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T01:01:23Z",
+  "fetched": "2027-01-01T21:49:09Z",
   "region": "U.S. Average",
   "current": {
     "price": 4.708,
@@ -1071,28 +1071,12 @@
   "avg5yr": 4.349,
   "yearAgoPrice": 3.5,
   "wholesale_ulsd_nyh": {
-    "price": 3.388,
-    "date": "2026-12-22",
-    "change": 0.054,
-    "year_ago_price": 2.206,
+    "price": 2.985,
+    "date": "2026-12-29",
+    "change": -0.091,
+    "year_ago_price": 2.159,
     "region": "NY Harbor ULSD spot",
     "history": [
-      {
-        "date": "2026-04-08",
-        "price": 3.928
-      },
-      {
-        "date": "2026-04-09",
-        "price": 3.981
-      },
-      {
-        "date": "2026-04-10",
-        "price": 3.775
-      },
-      {
-        "date": "2026-04-13",
-        "price": 3.838
-      },
       {
         "date": "2026-04-14",
         "price": 3.696
@@ -1796,6 +1780,22 @@
       {
         "date": "2026-12-22",
         "price": 3.388
+      },
+      {
+        "date": "2026-12-23",
+        "price": 3.099
+      },
+      {
+        "date": "2026-12-24",
+        "price": 2.98
+      },
+      {
+        "date": "2026-12-28",
+        "price": 3.076
+      },
+      {
+        "date": "2026-12-29",
+        "price": 2.985
       }
     ],
     "source": "EIA daily petroleum spot prices (EER_EPD2DXL0_PF4_Y35NY_DPG)",
